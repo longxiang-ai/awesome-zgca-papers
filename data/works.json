@@ -18215,6 +18215,75 @@
   },
   {
     "type": "article",
+    "title": "Efficient Discrete Position Design for Movable Antenna Systems: Low Complexity and Robustness",
+    "authors": [
+      {
+        "name": "Haonan Wang"
+      },
+      {
+        "name": "Xianghao Yu"
+      },
+      {
+        "name": "Rui Wang",
+        "institutions": [
+          "zgci"
+        ]
+      },
+      {
+        "name": "Ang Li"
+      },
+      {
+        "name": "Ying-Jun Angela Zhang"
+      }
+    ],
+    "institutions": [
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "City University of Hong Kong",
+      "Zhongguancun Institute of Artificial Intelligence",
+      "Xi’an Jiaotong University",
+      "The Chinese University of Hong Kong"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "IEEE Journal on Selected Areas in Communications",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/jsac.2026.3757823"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/jsac.2026.3757823"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/jsac.2026.3757823"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Zhongguancun Institute of Artificial Intelligence",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/jsac.2026.3757823"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-jsac-2026-3757823",
+    "updatedAt": "2026-11-30T08:49:45Z"
+  },
+  {
+    "type": "article",
     "title": "GraMeRL: A Graph-Aware Meta-Reinforcement Learning Framework for Restoration in Multi-Band Optical Networks",
     "authors": [
       {
@@ -20739,6 +20808,169 @@
   },
   {
     "type": "preprint",
+    "title": "Fine-Tuning Flow Matching via Maximum Likelihood Estimation of Reconstructions",
+    "authors": [
+      {
+        "name": "Zhaoyi Li"
+      },
+      {
+        "name": "Jingtao Ding"
+      },
+      {
+        "name": "Yong Li"
+      },
+      {
+        "name": "Shihua Li"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Yong Li Affiliation: Beijing Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-10-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG"
+    ],
+    "abstract": "Flow Matching (FM) models achieve remarkable results in generative tasks. Building upon diffusion models, FM's simulation-free training paradigm enables simplicity and efficiency but introduces a train-inference gap: model outputs cannot be assessed during training. Moreover, the straight flow assumption suffers from some inherent limitations. To address this, we propose to fine-tune FM via Maximum Likelihood Estimation (MLE) of reconstructions -- enabled by FM's smooth ODE formulation, unlike the stochastic differential equations (SDEs) in diffusion models. We first theoretically analyze the relationship between training loss and inference error in FM under numerical precision constraints. We then propose an easy-to-implement fine-tuning framework based on MLE of reconstructions, with flexibility for sophisticated extensions. Building on this, we incorporate a generalized artificial viscosity term that enhances flow stability and robustness, accompanied by a direct parameterization method and rigorous theoretical guarantees. Experiments demonstrate our method's effectiveness across diverse settings: a toy example provides mechanistic insights into the fine-tuning process, while large-scale evaluations on meteorological forecasting and robotic manipulation policies validate reliable performance improvements.",
+    "identifiers": {
+      "arxiv": "2510.02081",
+      "doi": "10.48550/arXiv.2510.02081"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.02081"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2510.02081v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2510.02081"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2510.02081v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yong Li Affiliation: Beijing Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2510.02081v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2510-02081",
+    "updatedAt": "2026-11-30T09:32:27Z"
+  },
+  {
+    "type": "preprint",
+    "title": "PolySim: Bridging the Sim-to-Real Gap for Humanoid Control via Multi-Simulator Dynamics Randomization",
+    "authors": [
+      {
+        "name": "Zixing Lei"
+      },
+      {
+        "name": "Zibo Zhou"
+      },
+      {
+        "name": "Sheng Yin"
+      },
+      {
+        "name": "Yueru Chen"
+      },
+      {
+        "name": "Qingyao Xu"
+      },
+      {
+        "name": "Weixin Li"
+      },
+      {
+        "name": "Yunhong Wang"
+      },
+      {
+        "name": "Bowei Tang"
+      },
+      {
+        "name": "Wei Jing"
+      },
+      {
+        "name": "Siheng Chen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Zixing Lei Affiliation: The authors from Shanghai Jiao Tong University. Affiliation: The authors from Zhongguancun Academy."
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-10-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract": "Humanoid whole-body control (WBC) policies trained in simulation often suffer from the sim-to-real gap, which fundamentally arises from simulator inductive bias, the inherent assumptions and limitations of any single simulator. These biases lead to nontrivial discrepancies both across simulators and between simulation and the real world. To mitigate the effect of simulator inductive bias, the key idea is to train policies jointly across multiple simulators, encouraging the learned controller to capture dynamics that generalize beyond any single simulator's assumptions. We thus introduce PolySim, a WBC training platform that integrates multiple heterogeneous simulators. PolySim can launch parallel environments from different engines simultaneously within a single training run, thereby realizing dynamics-level domain randomization. Theoretically, we show that PolySim yields a tighter upper bound on simulator inductive bias than single-simulator training. In experiments, PolySim substantially reduces motion-tracking error in sim-to-sim evaluations; for example, on MuJoCo, it improves execution success by 52.8 over an IsaacSim baseline. PolySim further enables zero-shot deployment on a real Unitree G1 without additional fine-tuning, showing effective transfer from simulation to the real world. We will release the PolySim code upon acceptance of this work.",
+    "identifiers": {
+      "arxiv": "2510.01708",
+      "doi": "10.48550/arXiv.2510.01708"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.01708"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2510.01708v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2510.01708"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2510.01708v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zixing Lei Affiliation: The authors from Shanghai Jiao Tong University. Affiliation: The authors from Zhongguancun Academy.",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2510.01708v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2510-01708",
+    "updatedAt": "2026-11-30T09:32:27Z"
+  },
+  {
+    "type": "preprint",
     "title": "RLinf: Flexible and Efficient Large-scale Reinforcement Learning via Macro-to-Micro Flow Transformation",
     "authors": [
       {
@@ -20991,6 +21223,93 @@
       "Publisher"
     ],
     "updatedAt": "2026-08-08T00:00:00Z"
+  },
+  {
+    "type": "preprint",
+    "title": "DeFacto: Counterfactual Thinking with Images for Enforcing Evidence-Grounded and Faithful Reasoning",
+    "authors": [
+      {
+        "name": "Tianrun Xu"
+      },
+      {
+        "name": "Haoda Jing"
+      },
+      {
+        "name": "Ye Li"
+      },
+      {
+        "name": "Yuquan Wei"
+      },
+      {
+        "name": "Jun Feng"
+      },
+      {
+        "name": "Guanyu Chen"
+      },
+      {
+        "name": "Haichuan Gao"
+      },
+      {
+        "name": "Tianren Zhang"
+      },
+      {
+        "name": "Feng Chen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Tianrun Xu Affiliation: Department of Automation, Tsinghua University Affiliation: Zhongguancun Academy Email: xtr24@mails.tsinghua.edu.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-09-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI"
+    ],
+    "abstract": "Recent advances in multimodal language models (MLLMs) have made thinking with images a dominant paradigm for multimodal reasoning. However, existing methods still fail to ensure evidence-answer consistency, where correct answers must be supported by correct visual evidence. To address this issue, we propose DeFacto, a counterfactual reasoning framework that explicitly aligns visual evidence with final answers. Our approach integrates three complementary training paradigms: positive, counterfactual, and random-masking. We further develop a language-guided evidence construction pipeline that automatically localizes question-relevant regions and generates counterfactual variants, resulting in DeFacto-100K. Building on this dataset, we train MLLMs with GRPO-based reinforcement learning and design three complementary rewards to promote correct answering, structured reasoning, and consistent evidence selection. Moreover, we introduce DeFacto-1.5K, a human-annotated benchmark for systematically evaluating evidence-grounded consistency beyond answer accuracy. Experiments on diverse benchmarks demonstrate that DeFacto substantially improves both answer accuracy and evidence-answer consistency over strong baselines.",
+    "identifiers": {
+      "arxiv": "2509.20912",
+      "doi": "10.48550/arXiv.2509.20912"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.20912"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2509.20912v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2509.20912"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2509.20912v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Tianrun Xu Affiliation: Department of Automation, Tsinghua University Affiliation: Zhongguancun Academy Email: xtr24@mails.tsinghua.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2509.20912v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2509-20912",
+    "updatedAt": "2026-11-30T09:32:27Z"
   },
   {
     "type": "preprint",
