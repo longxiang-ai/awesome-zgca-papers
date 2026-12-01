@@ -20808,6 +20808,205 @@
   },
   {
     "type": "preprint",
+    "title": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
+    "authors": [
+      {
+        "name": "Hongzhi Zang"
+      },
+      {
+        "name": "Mingjie Wei"
+      },
+      {
+        "name": "Si Xu"
+      },
+      {
+        "name": "Yongji Wu"
+      },
+      {
+        "name": "Zhen Guo"
+      },
+      {
+        "name": "Yuanqing Wang"
+      },
+      {
+        "name": "Hao Lin"
+      },
+      {
+        "name": "Peihong Wang"
+      },
+      {
+        "name": "Liangzhi Shi"
+      },
+      {
+        "name": "Yuqing Xie"
+      },
+      {
+        "name": "Zhexuan Xu"
+      },
+      {
+        "name": "Zhihao Liu"
+      },
+      {
+        "name": "Kang Chen"
+      },
+      {
+        "name": "Wenhao Tang"
+      },
+      {
+        "name": "Quanlu Zhang"
+      },
+      {
+        "name": "Weinan Zhang"
+      },
+      {
+        "name": "Chao Yu"
+      },
+      {
+        "name": "Yu Wang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Mingjie Wei Affiliation: Zhongguancun Academy Affiliation: Harbin Institute of Technology"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-10-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.RO"
+    ],
+    "abstract": "Recent studies have demonstrated the potential of reinforcement learning (RL) to improve the task performance of vision-language-action (VLA) models through interaction. However, current efforts remain fragmented, lacking a unified platform for fair comparison across architectures and algorithms, as well as an efficient system design for scalable training. Therefore, we present RLinf-VLA, a unified and efficient framework for scalable RL training of VLA models. RLinf-VLA standardizes the integration of diverse VLA architectures, RL algorithms, and heterogeneous simulators through a unified interface, enabling extensibility and reproducibility. To improve efficiency, the framework adopts a flexible resource allocation architecture for rendering, inference, and training in RL pipelines. In particular, RLinf-VLA introduces a hybrid fine-grained pipeline allocation strategy that achieves a 1.61$\\times$-1.88$\\times$ training speedup on ManiSkill. Using this framework, RL-trained models achieve strong performance across embodied benchmarks, including 98.11% success on 130 LIBERO tasks, 97.66% success on 25 ManiSkill tasks, and 84.63% average success across 6 RoboTwin tasks. In addition, RLinf-VLA distills a set of effective practices for RL-based VLA training. We envision RLinf-VLA as a foundational framework for efficient, unified, and reproducible research in embodied intelligence.",
+    "identifiers": {
+      "arxiv": "2510.06710",
+      "doi": "10.48550/arXiv.2510.06710"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.06710"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2510.06710v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2510.06710"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2510.06710v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Mingjie Wei Affiliation: Zhongguancun Academy Affiliation: Harbin Institute of Technology",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2510.06710v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2510-06710",
+    "updatedAt": "2026-12-01T17:06:02Z"
+  },
+  {
+    "type": "preprint",
+    "title": "MCCE: A Framework for Multi-LLM Collaborative Search in Discrete Spaces with Similarity-Filtered Preference Learning",
+    "authors": [
+      {
+        "name": "Nian Ran"
+      },
+      {
+        "name": "Zhongzheng Li"
+      },
+      {
+        "name": "Yue Wang"
+      },
+      {
+        "name": "Qingsong Ran"
+      },
+      {
+        "name": "Xiaoyuan Zhang"
+      },
+      {
+        "name": "Shikun Feng"
+      },
+      {
+        "name": "Richard Allmendinger"
+      },
+      {
+        "name": "Xiaoguang Zhao"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Nian Ran † † thanks: Equal contribution Affiliation: Zhongguancun Academy Affiliation: University of Manchester"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-10-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Multi-objective discrete optimization problems, such as molecular design, pose significant challenges due to their vast and unstructured combinatorial spaces. Traditional evolutionary algorithms often get trapped in local optima, while expert knowledge can provide crucial guidance for accelerating convergence. Large language models (LLMs) offer powerful priors and reasoning ability, making them natural optimizers when expert knowledge matters. However, closed-source LLMs, though strong in exploration, cannot update their parameters and thus cannot internalize experience. Conversely, smaller open models can be continually fine-tuned but lack broad knowledge and reasoning strength. We introduce Multi-LLM Collaborative Co-evolution (MCCE), a hybrid framework that unites a frozen closed-source LLM with a lightweight trainable model. The system maintains a trajectory memory of past search processes; the small model is progressively refined via reinforcement learning, with the two models jointly supporting and complementing each other in global exploration. Unlike model distillation, this process enhances the capabilities of both models through mutual inspiration. Experiments on multi-objective drug design benchmarks show that MCCE achieves state-of-the-art Pareto front quality and consistently outperforms baselines. These results highlight a new paradigm for enabling continual evolution in hybrid LLM systems, combining knowledge-driven exploration with experience-driven learning.",
+    "identifiers": {
+      "arxiv": "2510.06270",
+      "doi": "10.48550/arXiv.2510.06270"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.06270"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2510.06270v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2510.06270"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2510.06270v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Nian Ran † † thanks: Equal contribution Affiliation: Zhongguancun Academy Affiliation: University of Manchester",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2510.06270v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2510-06270",
+    "updatedAt": "2026-12-01T17:06:02Z"
+  },
+  {
+    "type": "preprint",
     "title": "Fine-Tuning Flow Matching via Maximum Likelihood Estimation of Reconstructions",
     "authors": [
       {
