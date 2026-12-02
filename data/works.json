@@ -20808,6 +20808,100 @@
   },
   {
     "type": "preprint",
+    "title": "EmboMatrix: A Scalable Training-Ground for Embodied Decision-Making",
+    "authors": [
+      {
+        "name": "Zixing Lei"
+      },
+      {
+        "name": "Sheng Yin"
+      },
+      {
+        "name": "Yichen Xiong"
+      },
+      {
+        "name": "Yuanzhuo Ding"
+      },
+      {
+        "name": "Wenhao Huang"
+      },
+      {
+        "name": "Yuxi Wei"
+      },
+      {
+        "name": "Qingyao Xu"
+      },
+      {
+        "name": "Yiming Li"
+      },
+      {
+        "name": "Weixin Li"
+      },
+      {
+        "name": "Yunhong Wang"
+      },
+      {
+        "name": "Siheng Chen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Zixing Lei Affiliation: Shanghai Jiao Tong University Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-10-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "abstract": "Embodied decision-making enables agents to translate high-level goals into executable actions through continuous interactions within the physical world, forming a cornerstone of general-purpose embodied intelligence. Large language models (LLMs), with their general decision-making capabilities, offer a promising path to realize this potential; however, LLMs trained solely on language lack exposure to physical environments, limiting their true embodied understanding. To bridge this gap, we propose the concept of a training ground: a comprehensive infrastructure that provides task and scene simulation, embodied interaction, and feedback signals, offering a one-stop solution for LLM acquire genuine embodied decision-making skills. In this work, we present EmboMatrix, the first training ground of its kind, providing massive and diverse tasks with efficient simulation and precise rewards. EmboMatrix incorporates a series of novel techniques: a multi-agent data engine for large-scale task and scene generation, a distributed heterogeneous-hardware system for scalable simulation, and a multi-level reward architecture for precise supervision. Leveraging EmboMatrix, we cultivate EmboBrain, an LLM whose embodied decision-making abilities emerge from extensive embodied interactions. Experiments show that EmboBrain-7B surpasses the 671B DeepSeek-R1 baseline by 9.5\\% on two challenging embodied decision-making benchmarks, demonstrating the power of interactive, environment-grounded learning for building truly intelligent embodied agents.",
+    "identifiers": {
+      "arxiv": "2510.12072",
+      "doi": "10.48550/arXiv.2510.12072"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2510.12072"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2510.12072v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2510.12072"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2510.12072v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zixing Lei Affiliation: Shanghai Jiao Tong University Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2510.12072v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2510-12072",
+    "updatedAt": "2026-12-02T22:33:27Z"
+  },
+  {
+    "type": "preprint",
     "title": "RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models",
     "authors": [
       {
