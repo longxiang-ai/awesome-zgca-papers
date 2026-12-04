@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:33:27Z",
+  "generatedAt": "2026-12-04T02:02:12Z",
   "mode": "automatic",
   "sources": {
     "crossref": "unavailable (HTTPError)",
@@ -12,6 +12,6 @@
     "semantic_scholar": "optional key",
     "core": "optional key",
     "lens": "optional key",
-    "arxiv_html_backfill": "checked 42804/55230; 153 exact affiliation matches; 9552 pending; 2874 retry; last check 2026-12-02T21:50:56Z; discovery unavailable (HTTPError)"
+    "arxiv_html_backfill": "checked 43104/55231; 154 exact affiliation matches; 9253 pending; 2874 retry; last check 2026-12-04T01:19:45Z; discovery unavailable (HTTPError)"
   }
 }
