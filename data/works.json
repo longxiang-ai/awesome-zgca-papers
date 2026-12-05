@@ -20588,6 +20588,216 @@
   },
   {
     "type": "preprint",
+    "title": "MSGNav: Unleashing the Power of Multi-modal 3D Scene Graph for Zero-Shot Embodied Navigation",
+    "authors": [
+      {
+        "name": "Xun Huang"
+      },
+      {
+        "name": "Shijia Zhao"
+      },
+      {
+        "name": "Yunxiang Wang"
+      },
+      {
+        "name": "Xin Lu"
+      },
+      {
+        "name": "Wanfa Zhang"
+      },
+      {
+        "name": "Rongsheng Qu"
+      },
+      {
+        "name": "Weixin Li"
+      },
+      {
+        "name": "Yunhong Wang"
+      },
+      {
+        "name": "Chenglu Wen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xun Huang Affiliation: Xiamen University Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-11-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "Embodied navigation is a fundamental capability for robotic agents operating. Real-world deployment requires open vocabulary generalization and low training overhead, motivating zero-shot methods rather than task-specific RL training. However, existing zero-shot methods that build explicit 3D scene graphs often compress rich visual observations into text-only relations, leading to high construction cost, irreversible loss of visual evidence, and constrained vocabularies. To address these limitations, we introduce the Multi-modal 3D Scene Graph (M3DSG), which preserves visual cues by replacing textual relational edges with dynamically assigned images. Built on M3DSG, we propose MSGNav, a zero-shot navigation system that includes a Key Subgraph Selection module for efficient reasoning, an Adaptive Vocabulary Update module for open vocabulary support, and a Closed-Loop Reasoning module for accurate exploration reasoning. Additionally, we further identify the last mile problem in zero-shot navigation determining the feasible target location with a suitable final viewpoint, and propose a Visibility-based Viewpoint Decision module to explicitly resolve it. Comprehensive experimental results demonstrate that MSGNav achieves state-of-the-art performance on the challenging GOAT-Bench and HM3D-ObjNav benchmark. The code will be publicly available at https://github.com/ylwhxht/MSGNav.",
+    "identifiers": {
+      "arxiv": "2511.10376",
+      "doi": "10.48550/arXiv.2511.10376"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2511.10376"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2511.10376v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2511.10376"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2511.10376v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xun Huang Affiliation: Xiamen University Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2511.10376v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2511-10376",
+    "updatedAt": "2026-12-05T08:56:50Z"
+  },
+  {
+    "type": "preprint",
+    "title": "SciAgent: A Unified Multi-Agent System for Generalistic Scientific Reasoning",
+    "authors": [
+      {
+        "name": "Xuchen Li"
+      },
+      {
+        "name": "Ruitao Wu"
+      },
+      {
+        "name": "Xuanbo Liu"
+      },
+      {
+        "name": "Xukai Wang"
+      },
+      {
+        "name": "Jinbo Hu"
+      },
+      {
+        "name": "Zhixin Bai"
+      },
+      {
+        "name": "Bohan Zeng"
+      },
+      {
+        "name": "Hao Liang"
+      },
+      {
+        "name": "Leheng Chen"
+      },
+      {
+        "name": "Mingrui Chen"
+      },
+      {
+        "name": "Haitian Zhong"
+      },
+      {
+        "name": "Xuanlin Yang"
+      },
+      {
+        "name": "Xu-Yao Zhang"
+      },
+      {
+        "name": "Liu Liu"
+      },
+      {
+        "name": "Jia Li"
+      },
+      {
+        "name": "Kaiqi Huang"
+      },
+      {
+        "name": "Jiahao Xu"
+      },
+      {
+        "name": "Haitao Mi"
+      },
+      {
+        "name": "Wentao Zhang"
+      },
+      {
+        "name": "Bin Dong"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xuchen Li † † thanks: Contributed equally. Affiliation: Zhongguancun Academy Affiliation: Tencent AI Lab, Institute of Automation, Chinese Academy of Sciences Email: s-lxc24@bjzgca.edu.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-11-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI",
+      "cs.CL",
+      "cs.MA"
+    ],
+    "abstract": "Recent advances in large language models have enabled AI systems to achieve expert-level performance on domain-specific scientific tasks, yet these systems remain narrow and handcrafted. We introduce SciAgent, a unified multi-agent system designed for generalistic scientific reasoning-the ability to adapt reasoning strategies across disciplines and difficulty levels. SciAgent organizes problem solving as a hierarchical process: a Coordinator Agent interprets each problem's domain and complexity, dynamically orchestrating specialized Worker Systems, each composed of interacting reasoning Sub-agents for symbolic deduction, conceptual modeling, numerical computation, and verification. These agents collaboratively assemble and refine reasoning pipelines tailored to each task. Across mathematics and physics Olympiads (IMO, IMC, IPhO, CPhO), SciAgent consistently attains or surpasses human gold-medalist performance, demonstrating both domain generality and reasoning adaptability. Additionally, SciAgent has been tested on the International Chemistry Olympiad (IChO) and selected problems from the Humanity's Last Exam (HLE) benchmark, further confirming the system's ability to generalize across diverse scientific domains. This work establishes SciAgent as a concrete step toward generalistic scientific intelligence-AI systems capable of coherent, cross-disciplinary reasoning at expert levels.",
+    "identifiers": {
+      "arxiv": "2511.08151",
+      "doi": "10.48550/arXiv.2511.08151"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2511.08151"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2511.08151v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2511.08151"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2511.08151v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xuchen Li † † thanks: Contributed equally. Affiliation: Zhongguancun Academy Affiliation: Tencent AI Lab, Institute of Automation, Chinese Academy of Sciences Email: s-lxc24@bjzgca.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2511.08151v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2511-08151",
+    "updatedAt": "2026-12-05T08:56:50Z"
+  },
+  {
+    "type": "preprint",
     "title": "Block Rotation is All You Need for MXFP4 Quantization",
     "authors": [
       {
