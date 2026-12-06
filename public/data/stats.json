@@ -1,19 +1,19 @@
 {
-  "total": 287,
+  "total": 288,
   "thisYear": 230,
   "institutions": {
-    "zgca": 275,
+    "zgca": 276,
     "zgci": 45
   },
   "byType": {
     "article": 35,
     "conference": 57,
-    "preprint": 189,
+    "preprint": 190,
     "dataset": 5,
     "report": 0,
     "whitepaper": 1,
     "patent": 0
   },
-  "lastUpdated": "2026-12-06T08:40:30Z",
+  "lastUpdated": "2026-12-06T09:33:05Z",
   "sourceCount": 11
 }

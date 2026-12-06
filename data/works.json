@@ -20341,6 +20341,87 @@
   },
   {
     "type": "preprint",
+    "title": "GTM: Simulating the World of Tools for AI Agents",
+    "authors": [
+      {
+        "name": "Zhenzhen Ren"
+      },
+      {
+        "name": "Xinpeng Zhang"
+      },
+      {
+        "name": "Zhenxing Qian"
+      },
+      {
+        "name": "Yan Gao"
+      },
+      {
+        "name": "Yu Shi"
+      },
+      {
+        "name": "Shuxin Zheng"
+      },
+      {
+        "name": "Jiyan He"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Zhenzhen Ren Affiliation: Zhongguancun Academy, Beijing, China Affiliation: School of Computer Science, Fudan University, Shanghai, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-12-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI"
+    ],
+    "abstract": "The integration of external tools is pivotal for empowering Large Language Model (LLM) agents with real-world capabilities. However, training these agents through direct, continuous interaction with diverse tools is often prohibitively expensive, slow, and introduces additional development and maintenance overhead. To address this challenge, we introduce the Generalist Tool Model (GTM), a 1.5-billion-parameter model that learns to act as a universal tool simulator. With only prompt-level configuration, GTM accesses tool functionalities along with input arguments and generates outputs that faithfully mimic real tool execution, providing a fast and cost-effective solution that eliminates development overhead. To build GTM, we propose the Context-Aware Response Generation (CARG) pipeline, which synthesizes comprehensive training data covering over 20,000 tools across 300 domains including physics, medicine, robotics, and finance. Through this pipeline, GTM learns to produce not only syntactically correct outputs but also logically coherent and contextually appropriate responses. Experiments demonstrate that GTM produces high-quality outputs with strong consistency and reliability. Besides when used in real reinforcement learning scenarios for agent training, GTM exhibits significantly faster simulation speed compared to real tools while maintaining comparable output quality, along with remarkable generalization and domain adaptability. Our results establish GTM as a foundational component for developing future AI agents, enabling efficient and scalable training of tool-augmented systems.",
+    "identifiers": {
+      "arxiv": "2512.04535",
+      "doi": "10.48550/arXiv.2512.04535"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.04535"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2512.04535v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2512.04535"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2512.04535v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhenzhen Ren Affiliation: Zhongguancun Academy, Beijing, China Affiliation: School of Computer Science, Fudan University, Shanghai, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2512.04535v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2512-04535",
+    "updatedAt": "2026-12-06T09:33:05Z"
+  },
+  {
+    "type": "preprint",
     "title": "Red Teaming Large Reasoning Models",
     "authors": [
       {
