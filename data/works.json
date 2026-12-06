@@ -20588,6 +20588,78 @@
   },
   {
     "type": "preprint",
+    "title": "VOPE: Revisiting Hallucination of Vision-Language Models in Voluntary Imagination Task",
+    "authors": [
+      {
+        "name": "Xingming Long"
+      },
+      {
+        "name": "Jie Zhang"
+      },
+      {
+        "name": "Shiguang Shan"
+      },
+      {
+        "name": "Xilin Chen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xingming Long Affiliation: Key Laboratory of AI Safety of CAS, Institute of Computing TechnologyChinese Academy of Sciences (CAS), Beijing, China Affiliation: University of Chinese Academy of Sciences, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-11-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "Most research on hallucinations in Large Vision-Language Models (LVLMs) focuses on factual description tasks that prohibit any output absent from the image. However, little attention has been paid to hallucinations in voluntary imagination tasks, such as story writing, despite this human-like cognitive ability being essential for real-world generative applications. To address this limitation, we introduce Voluntary-imagined Object Presence Evaluation (VOPE) -- a recheck-based evaluation benchmark for assessing LVLMs' grounding behavior in voluntary imagination tasks. Specifically, VOPE poses recheck-based questions to evaluate how an LVLM interprets the presence of the imagined objects in its own response. Rather than penalizing the imagined content itself, VOPE identifies hallucinations based on the correctness of the model's presence judgments for the generated objects. Built on this idea, we construct a dataset covering captioning, reasoning, and writing tasks with different levels of voluntary imagination. We apply VOPE to several mainstream LVLMs and hallucination mitigation methods, revealing two key findings: (1) most LVLMs hallucinate heavily during voluntary imagination, and their performance in presence evaluation is notably poor on imagined objects; (2) existing hallucination mitigation methods show limited effect in voluntary imagination tasks, making this an important direction for future research.",
+    "identifiers": {
+      "arxiv": "2511.13420",
+      "doi": "10.48550/arXiv.2511.13420"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2511.13420"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2511.13420v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2511.13420"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2511.13420v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xingming Long Affiliation: Key Laboratory of AI Safety of CAS, Institute of Computing TechnologyChinese Academy of Sciences (CAS), Beijing, China Affiliation: University of Chinese Academy of Sciences, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2511.13420v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2511-13420",
+    "updatedAt": "2026-12-06T08:40:30Z"
+  },
+  {
+    "type": "preprint",
     "title": "MSGNav: Unleashing the Power of Multi-modal 3D Scene Graph for Zero-Shot Embodied Navigation",
     "authors": [
       {
