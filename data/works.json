@@ -1,5 +1,89 @@
 [
   {
+    "type": "article",
+    "title": "VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory",
+    "authors": [
+      {
+        "name": "Shaoan Wang"
+      },
+      {
+        "name": "Yuanfei Luo"
+      },
+      {
+        "name": "Xingyu Chen",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Aocheng Luo"
+      },
+      {
+        "name": "Dongyue Li"
+      },
+      {
+        "name": "Chang Liu"
+      },
+      {
+        "name": "Sheng Chen"
+      },
+      {
+        "name": "Yangang Zhang"
+      },
+      {
+        "name": "Fanchen Meng"
+      },
+      {
+        "name": "Junzhi Yu"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Peking University",
+      "ByteDance Seed",
+      "Zhongguancun Academy",
+      "Beijing Institute of Aerospace Control Devices"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2027-01-01",
+    "year": 2027,
+    "venue": "IEEE Transactions on Robotics",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/tro.2026.3747248"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/tro.2026.3747248"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/tro.2026.3747248"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/tro.2026.3747248"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-tro-2026-3747248",
+    "updatedAt": "2026-12-07T08:45:28Z"
+  },
+  {
     "type": "preprint",
     "title": "Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models",
     "authors": [
@@ -18638,8 +18722,11 @@
     "year": 2026,
     "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition- FINDINGS Track (CVPRF)",
     "status": "published",
-    "topics": [],
-    "abstract": "",
+    "topics": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "With their high information density and intuitive readability, charts have become the de facto medium for data analysis and communication across disciplines. Recent multimodal large language models (MLLMs) have made notable progress in automated chart understanding, yet they remain heavily dependent on explicit textual annotations and the performance degrades markedly when key numerals are absent. To address this limitation, we introduce ChartAgent, a chart understanding framework grounded in Tool-Integrated Reasoning (TIR). Inspired by human cognition, ChartAgent decomposes complex chart analysis into a sequence of observable, replayable steps. Supporting this architecture is an extensible, modular tool library comprising more than a dozen core tools, such as keyelement detection, instance segmentation, and optical character recognition (OCR), which the agent dynamically orchestrates to achieve systematic visual parsing across diverse chart types. Leveraging TIRs transparency and verifiability, ChartAgent moves beyond the black box paradigm by standardizing and consolidating intermediate outputs into a structured Evidence Package, providing traceable and reproducible support for final conclusions. Experiments show that ChartAgent substantially improves robustness under sparse annotation settings, offering a practical path toward trustworthy and extensible systems for chart understanding.",
     "identifiers": {
       "doi": "10.1109/cvprf71909.2026.00270"
     },
@@ -18647,12 +18734,32 @@
       {
         "label": "DOI",
         "url": "https://doi.org/10.1109/cvprf71909.2026.00270"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.14040"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2512.14040v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2512.14040"
       }
     ],
     "versions": [
       {
         "label": "Publisher version",
         "url": "https://doi.org/10.1109/cvprf71909.2026.00270"
+      },
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2512.14040v1"
+      },
+      {
+        "label": "DOI 10.48550/arXiv.2512.14040",
+        "url": "https://doi.org/10.48550/arXiv.2512.14040"
       }
     ],
     "evidence": [
@@ -18662,10 +18769,19 @@
         "matchedText": "Zhongguancun Academy",
         "source": "Crossref",
         "sourceUrl": "https://doi.org/10.1109/cvprf71909.2026.00270"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Boran Wang 1 4 , Xinming Wang 2 3 4 , Yi Chen 2 3 4 , Xiang Li 5 , Jian Xu 2 3 , Jing Yuan 1 , Chenglin Liu 2 3 Affiliation: Affiliation: 1 College of Artificial Intelligence, Nankai University, Tianjin 300350, China Affiliation: Affiliation: 2 University of Chinese Academy of Sciences, Beijing 100049, China Affiliation: 3 State Key Laboratory of Multimodal Artificial Intelligence Systems (MAIS), Institution of Automation, Chinese Academy of Sciences, Beijing 100190, China Affiliation: 4 Zhongguancun Academy, Beijing 100094, China Affiliation: Affiliation: 5 State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing 210023, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2512.14040v1"
       }
     ],
     "sources": [
-      "Crossref"
+      "Crossref",
+      "arXiv",
+      "arXiv HTML"
     ],
     "id": "doi-10-1109-cvprf71909-2026-00270",
     "updatedAt": "2026-10-23T05:09:40Z"
@@ -20264,6 +20380,88 @@
   },
   {
     "type": "preprint",
+    "title": "QE-Catalytic: A Graph-Language Multimodal Base Model for Relaxed-Energy Prediction in Catalytic Adsorption",
+    "authors": [
+      {
+        "name": "Yanjie Li"
+      },
+      {
+        "name": "Jian Xu"
+      },
+      {
+        "name": "Xueqing Chen"
+      },
+      {
+        "name": "Lina Yu"
+      },
+      {
+        "name": "Shiming Xiang"
+      },
+      {
+        "name": "Weijun Li"
+      },
+      {
+        "name": "Cheng-lin Liu"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Yanjie Li Email: liyanjie@semi.ac.cn Affiliation: AnnLab, Institute of Semiconductors, Chinese Academy of Sciences, Beijing, China Affiliation: Zhongguancun Academy, Zhongguancun Academy, Beijing, China Affiliation: School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-12-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Adsorption energy is a key descriptor of catalytic reactivity. It is fundamentally defined as the difference between the relaxed total energy of the adsorbate-surface system and that of an appropriate reference state; therefore, the accuracy of relaxed-energy prediction directly determines the reliability of machine-learning-driven catalyst screening. E(3)-equivariant graph neural networks (GNNs) can natively operate on three-dimensional atomic coordinates under periodic boundary conditions and have demonstrated strong performance on such tasks. In contrast, language-model-based approaches, while enabling human-readable textual descriptions and reducing reliance on explicit graph -- thereby broadening applicability -- remain insufficient in both adsorption-configuration energy prediction accuracy and in distinguishing ``the same system with different configurations,'' even with graph-assisted pretraining in the style of GAP-CATBERTa. To this end, we propose QE-Catalytic, a multimodal framework that deeply couples a large language model (\\textbf{Q}wen) with an E(3)-equivariant graph Transformer (\\textbf{E}quiformer-V2), enabling unified support for adsorption-configuration property prediction and inverse design on complex catalytic surfaces. During prediction, QE-Catalytic jointly leverages three-dimensional structures and structured configuration text, and injects ``3D geometric information'' into the language channel via graph-text alignment, allowing it to function as a high-performance text-based predictor when precise coordinates are unavailable, while also autoregressively generating CIF files for target-energy-driven structure design and information completion. On OC20, QE-Catalytic reduces the MAE of relaxed adsorption energy from 0.713~eV to 0.486~eV, and consistently outperforms baseline models such as CatBERTa and GAP-CATBERTa across multiple evaluation protocols.",
+    "identifiers": {
+      "arxiv": "2512.20084",
+      "doi": "10.48550/arXiv.2512.20084"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.20084"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2512.20084v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2512.20084"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2512.20084v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yanjie Li Email: liyanjie@semi.ac.cn Affiliation: AnnLab, Institute of Semiconductors, Chinese Academy of Sciences, Beijing, China Affiliation: Zhongguancun Academy, Zhongguancun Academy, Beijing, China Affiliation: School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2512.20084v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2512-20084",
+    "updatedAt": "2026-12-07T09:27:57Z"
+  },
+  {
+    "type": "preprint",
     "title": "Understanding Generalization in Role-Playing Models via Information Theory",
     "authors": [
       {
@@ -20338,6 +20536,94 @@
     ],
     "id": "doi-10-48550-arxiv-2512-17270",
     "updatedAt": "2026-08-24T02:51:25Z"
+  },
+  {
+    "type": "preprint",
+    "title": "ADHint: Adaptive Hints with Difficulty Priors for Reinforcement Learning",
+    "authors": [
+      {
+        "name": "Feng Zhang"
+      },
+      {
+        "name": "Zezhong Tan"
+      },
+      {
+        "name": "Xinhong Ma"
+      },
+      {
+        "name": "Ziqiang Dong"
+      },
+      {
+        "name": "Xi Leng"
+      },
+      {
+        "name": "Jianfei Zhao"
+      },
+      {
+        "name": "Xin Sun"
+      },
+      {
+        "name": "Yang Yang"
+      },
+      {
+        "name": "Guanjun Jiang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jianfei Zhao Affiliation: School of Computer Science and Technology, Beijing Institute of Technology Affiliation: Zhongguancun Academy Email: sunxin@bit.edu.cn-0.3em"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2025-12-01",
+    "year": 2025,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV",
+      "cs.LG"
+    ],
+    "abstract": "To address the limited capability expansion and low sample efficiency of Reinforcement Learning (RL), recent methods have integrated ''hints'' into post-training, which are prefix segments of complete reasoning trajectories, aiming for powerful knowledge expansion and reasoning generalization. However, existing hint-based RL methods often neglect the role of difficulty in the hint-ratio schedule and relative-advantage estimation, resulting in unstable learning and excessive imitation of off-policy hints. To address this, we propose ADHint, which explicitly integrates difficulty into both processes to achieve a better trade-off between exploration and imitation. Specifically, we propose Adaptive Hint with Sample Difficulty Prior, which evaluates the difficulty of each sample under the current policy to schedule an appropriate hint ratio for rollout generation. Furthermore, we introduce Consistency-based Gradient Modulation alongside Selective Masking for Hint Preservation, which jointly modulate token-level gradients within hints to prevent biased and destructive updates. Additionally, we propose Advantage Estimation with Rollout Difficulty Posterior, which leverages the relative difficulty of rollouts with and without hints to compute their respective advantages, yielding more balanced updates. Extensive experiments across diverse modalities, scales, model families, and domains show that ADHint achieves superior reasoning capabilities and out-of-distribution generalization. Code will be released upon paper acceptance.",
+    "identifiers": {
+      "arxiv": "2512.13095",
+      "doi": "10.48550/arXiv.2512.13095"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2512.13095"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2512.13095v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2512.13095"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2512.13095v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Jianfei Zhao Affiliation: School of Computer Science and Technology, Beijing Institute of Technology Affiliation: Zhongguancun Academy Email: sunxin@bit.edu.cn-0.3em",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2512.13095v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2512-13095",
+    "updatedAt": "2026-12-07T09:27:57Z"
   },
   {
     "type": "preprint",

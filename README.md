@@ -16,6 +16,7 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 
 ## Latest outputs
 
+- [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
 - [How Many Thoughts Can a Vector Hold? The Capacity of Reasoning by Superposition](https://arxiv.org/abs/2609.13747) — arXiv (2026)
@@ -23,19 +24,18 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 - [Trace, Verify, and Correct: A Training-Free Framework for Spatial Reasoning in Multimodal LLMs](https://arxiv.org/abs/2608.04759) — arXiv (2026)
 - [EmbodiedVAE: Disentangled Video VAE for Efficient and Controllable Embodied Manipulation](https://arxiv.org/abs/2608.02990) — arXiv (2026)
 - [RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?](https://arxiv.org/abs/2608.02039) — arXiv (2026)
-- [CLBench-V: Evaluating Multimodal Context Learning from Grounding to Knowledge Acquisition](https://arxiv.org/abs/2607.25294) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 44004/55239; 158 exact affiliation matches; 8361 pending; 2874 retry; last check 2026-12-06T08:51:08Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 44304/55239; 161 exact affiliation matches; 8061 pending; 2874 retry; last check 2026-12-07T08:45:32Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (74 matched) |
+| crossref | ok (7 matched) |
 | datacite | ok (36 matched) |
-| europe_pmc | ok (0 matched) |
+| europe_pmc | unavailable (TimeoutError) |
 | github_projects | ok (9 matched) |
 | lens | optional key |
 | openalex | ok (0 matched) |
