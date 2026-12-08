@@ -13742,7 +13742,8 @@
     "rawAffiliations": [
       "Beijing Institute of Technolegy",
       "Zhongguancun Academy",
-      "Renmin University of China"
+      "Renmin University of China",
+      "Zhaochun Li Affiliation: Beijing Institute of Technology Affiliation: Zhongguancun Academy"
     ],
     "relationType": "affiliation",
     "publishedAt": "2026-01-01",
@@ -13751,7 +13752,8 @@
     "status": "preprint",
     "topics": [
       "Machine Learning (cs.LG)",
-      "FOS: Computer and information sciences"
+      "FOS: Computer and information sciences",
+      "cs.LG"
     ],
     "abstract": "Reinforcement Learning from Human Feedback (RLHF) and its variants have emerged as the dominant approaches for aligning Large Language Models with human intent. While empirically effective, the theoretical generalization properties of these methods in high-dimensional settings remain to be explored. To this end, we build the generalization theory on RLHF of LLMs under the linear reward model, through the framework of algorithmic stability. In contrast to the existing works built upon the consistency of maximum likelihood estimations on reward model, our analysis is presented under an end-to-end learning framework, which is consistent with practice. Concretely, we prove that under a key \\textbf{feature coverage} condition, the empirical optima of policy model have a generalization bound of order $\\mathcal{O}(n^{-\\frac{1}{2}})$. Moreover, the results can be extrapolated to parameters obtained by gradient-based learning algorithms, i.e., Gradient Ascent (GA) and Stochastic Gradient Ascent (SGA). Thus, we argue that our results provide new theoretical evidence for the empirically observed generalization of LLMs after RLHF.",
     "identifiers": {
@@ -13761,9 +13763,30 @@
       {
         "label": "DOI",
         "url": "https://arxiv.org/abs/2601.16403"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.16403"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2601.16403v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2601.16403"
       }
     ],
-    "versions": [],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2601.16403v1"
+      },
+      {
+        "label": "DOI 10.48550/arXiv.2601.16403",
+        "url": "https://doi.org/10.48550/arXiv.2601.16403"
+      }
+    ],
     "evidence": [
       {
         "level": "structured",
@@ -13771,10 +13794,19 @@
         "matchedText": "Zhongguancun Academy",
         "source": "DataCite",
         "sourceUrl": "https://arxiv.org/abs/2601.16403"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhaochun Li Affiliation: Beijing Institute of Technology Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2601.16403v1"
       }
     ],
     "sources": [
-      "DataCite"
+      "DataCite",
+      "arXiv",
+      "arXiv HTML"
     ],
     "id": "doi-10-48550-arxiv-2601-16403",
     "updatedAt": "2026-08-08T11:35:31Z"
@@ -13944,6 +13976,96 @@
   },
   {
     "type": "preprint",
+    "title": "Generation-Augmented Generation: A Plug-and-Play Framework for Private Knowledge Injection in Large Language Models",
+    "authors": [
+      {
+        "name": "Rongji Li"
+      },
+      {
+        "name": "Jian Xu"
+      },
+      {
+        "name": "Yi Chen"
+      },
+      {
+        "name": "Xueqing Chen"
+      },
+      {
+        "name": "Yisheng Yang"
+      },
+      {
+        "name": "Jiayi Wang"
+      },
+      {
+        "name": "Xingyu Chen"
+      },
+      {
+        "name": "Chunyu Xie"
+      },
+      {
+        "name": "Dawei Leng"
+      },
+      {
+        "name": "Xu-Yao Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Rongji Li Affiliation: MAIS, Institute of Automation, Chinese Academy of Sciences Affiliation: School of Artificial Intelligence, University of Chinese Academy of Sciences Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CL"
+    ],
+    "abstract": "In domains such as materials science, biomedicine, and finance, high-stakes deployment of large language models (LLMs) requires injecting private, domain-specific knowledge that is proprietary, fast-evolving, and under-represented in public pretraining. However, the two dominant paradigms for private knowledge injection each have clear drawbacks: fine-tuning is expensive to iterate under continual updates that can induce catastrophic forgetting and general-capability regression; retrieval-augmented generation (RAG) keeps the base model intact but remains brittle in specialized private corpora due to chunk-induced evidence fragmentation, retrieval mismatch, and long-context pressure. Inspired by how multimodal LLMs align heterogeneous modalities into a shared semantic space, we propose Generation-Augmented Generation (GAG), which treats private expertise as an auxiliary modality and injects it into a frozen base model through a compact, constant-budget latent interface. Concretely, GAG distills question-conditioned specialist knowledge from lightweight domain experts into multi-slot latent memories, integrates multi-layer expert signals via per-slot cross-layer fusion, and aligns them to the frozen base model through gated residual projection, while supporting scalable mixed-domain deployment with reliable selective activation. In a unified mixed-domain evaluation spanning two scientific private-domain QA benchmarks (catalytic materials and immunology adjuvant) together with general-domain queries, GAG consistently outperforms strong retrieval-based and parameter-efficient fine-tuning baselines on specialist QA, while preserving general-domain capability, achieving highly reliable routing, and offering a favorable efficiency--effectiveness trade-off. Code and datasets are provided in the supplementary material. Code is publicly available at https://github.com/360CVGroup/GAG.",
+    "identifiers": {
+      "arxiv": "2601.08209",
+      "doi": "10.48550/arXiv.2601.08209"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.08209"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2601.08209v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2601.08209"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2601.08209v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Rongji Li Affiliation: MAIS, Institute of Automation, Chinese Academy of Sciences Affiliation: School of Artificial Intelligence, University of Chinese Academy of Sciences Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2601.08209v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2601-08209",
+    "updatedAt": "2026-12-08T11:50:50Z"
+  },
+  {
+    "type": "preprint",
     "title": "Controlling Multimodal Conversational Agents with Coverage-Enhanced Latent Actions",
     "authors": [
       {
@@ -14015,6 +14137,90 @@
     ],
     "id": "doi-10-48550-arxiv-2601-07516",
     "updatedAt": "2026-08-26T02:54:30Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Low-Altitude Satellite-AAV Collaborative Joint Mobile Edge Computing and Data Collection via Diffusion-based Deep Reinforcement Learning",
+    "authors": [
+      {
+        "name": "Boxiong Wang"
+      },
+      {
+        "name": "Hui Kang"
+      },
+      {
+        "name": "Jiahui Li"
+      },
+      {
+        "name": "Geng Sun"
+      },
+      {
+        "name": "Zemin Sun"
+      },
+      {
+        "name": "Jiacheng Wang"
+      },
+      {
+        "name": "Dusit Niyato"
+      },
+      {
+        "name": "Shiwen Mao"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Shiwen Mao ID † † thanks: This work is supported in part by the National Natural Science Foundation of China (62272194, 62471200), in part by the Science and Technology Development Plan Project of Jilin Province (20250102210JC, 20250101027JJ), in part by the Seatrium New Energy Laboratory, Singapore Ministry of Education (MOE) Tier 1 (RT5/23 and RG24/24), the Nanyang Technological University (NTU) Centre for Computational Technologies in Finance (NTU-CCTF), and the Research Innovation and Enterprise (RIE) 2025 Industry Alignment Fund - Industry Collaboration Projects (IAF-ICP) (Award I2301E0026), administered by Agency for Science, Technology and Research (A*STAR), in part by the Postdoctoral Fellowship Program of China Postdoctoral Science Foundation (GZC20240592), in part by the China Postdoctoral Science Foundation General Fund (2024M761123), in part by the Scientific Research Project"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.NI"
+    ],
+    "abstract": "The integration of satellite and autonomous aerial vehicle (AAV) communications has become essential for the scenarios requiring both wide coverage and rapid deployment, particularly in remote or disaster-stricken areas where the terrestrial infrastructure is unavailable. Furthermore, emerging applications increasingly demand simultaneous mobile edge computing (MEC) and data collection (DC) capabilities within the same aerial network. However, jointly optimizing these operations in heterogeneous satellite-AAV systems presents significant challenges due to limited on-board resources and competing demands under dynamic channel conditions. In this work, we investigate a satellite-AAV-enabled joint MEC-DC system where these platforms collaborate to serve ground devices (GDs). Specifically, we formulate a joint optimization problem to minimize the average MEC end-to-end delay and AAV energy consumption while maximizing the collected data. Since the formulated optimization problem is a non-convex mixed-integer nonlinear programming (MINLP) problem, we propose a Q-weighted variational policy optimization-based joint AAV movement control, GD association, offloading decision, and bandwidth allocation (QAGOB) approach. Specifically, we reformulate the optimization problem as an action space-transformed Markov decision process to adapt the variable action dimensions and hybrid action space. Subsequently, QAGOB leverages the multi-modal generation capacities of diffusion models to optimize policies and can achieve better sample efficiency while controlling the diffusion costs during training. Simulation results show that QAGOB outperforms five other benchmarks, including traditional DRL and diffusion-based DRL algorithms. Furthermore, the MEC-DC joint optimization achieves significant advantages when compared to the separate optimization of MEC and DC.",
+    "identifiers": {
+      "arxiv": "2601.07307",
+      "doi": "10.48550/arXiv.2601.07307"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.07307"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2601.07307v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2601.07307"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2601.07307v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Shiwen Mao ID † † thanks: This work is supported in part by the National Natural Science Foundation of China (62272194, 62471200), in part by the Science and Technology Development Plan Project of Jilin Province (20250102210JC, 20250101027JJ), in part by the Seatrium New Energy Laboratory, Singapore Ministry of Education (MOE) Tier 1 (RT5/23 and RG24/24), the Nanyang Technological University (NTU) Centre for Computational Technologies in Finance (NTU-CCTF), and the Research Innovation and Enterprise (RIE) 2025 Industry Alignment Fund - Industry Collaboration Projects (IAF-ICP) (Award I2301E0026), administered by Agency for Science, Technology and Research (A*STAR), in part by the Postdoctoral Fellowship Program of China Postdoctoral Science Foundation (GZC20240592), in part by the China Postdoctoral Science Foundation General Fund (2024M761123), in part by the Scientific Research Project",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2601.07307v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2601-07307",
+    "updatedAt": "2026-12-08T11:50:50Z"
   },
   {
     "type": "preprint",
