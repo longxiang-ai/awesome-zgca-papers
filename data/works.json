@@ -10622,6 +10622,93 @@
   },
   {
     "type": "preprint",
+    "title": "Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models",
+    "authors": [
+      {
+        "name": "Shuo Nie"
+      },
+      {
+        "name": "Hexuan Deng"
+      },
+      {
+        "name": "Chao Wang"
+      },
+      {
+        "name": "Ruiyu Fang"
+      },
+      {
+        "name": "Xuebo Liu"
+      },
+      {
+        "name": "Shuangyong Song"
+      },
+      {
+        "name": "Yu Li"
+      },
+      {
+        "name": "Min Zhang"
+      },
+      {
+        "name": "Xuelong Li"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Hexuan Deng Affiliation: Institute of Computing and Intelligence, Harbin Institute of Technology, Shenzhen, China Affiliation: Zhongguancun Academy, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-02-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CL"
+    ],
+    "abstract": "As large language models become smaller and more efficient, small reasoning models (SRMs) are crucial for enabling chain-of-thought (CoT) reasoning in resource-constrained settings. However, they are prone to faithfulness hallucinations, especially in intermediate reasoning steps. Existing mitigation methods based on online reinforcement learning rely on outcome-based rewards or coarse-grained CoT evaluation, which can inadvertently reinforce unfaithful reasoning when the final answer is correct. To address these limitations, we propose Faithfulness-Aware Step-Level Reinforcement Learning (FaithRL), introducing step-level supervision via explicit faithfulness rewards from a process reward model, together with an implicit truncated resampling strategy that generates contrastive signals from faithful prefixes, while also mitigating reward hacking from step-level rewards. Experiments across multiple SRMs and Open-Book QA benchmarks demonstrate that FaithRL consistently reduces hallucinations in both the CoT and final answers, leading to more faithful and reliable reasoning. Code is available at https://github.com/Easy195/FaithRL.",
+    "identifiers": {
+      "arxiv": "2602.05897",
+      "doi": "10.48550/arXiv.2602.05897"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.05897"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2602.05897v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2602.05897"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2602.05897v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Hexuan Deng Affiliation: Institute of Computing and Intelligence, Harbin Institute of Technology, Shenzhen, China Affiliation: Zhongguancun Academy, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2602.05897v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2602-05897",
+    "updatedAt": "2026-12-09T12:32:33Z"
+  },
+  {
+    "type": "preprint",
     "title": "RC-GRPO: Reward-Conditioned Group Relative Policy Optimization for Multi-Turn Tool Calling Agents",
     "authors": [
       {
@@ -13403,7 +13490,8 @@
     "rawAffiliations": [
       "University of Science,Technology of China, Zhongguancun Academy",
       "Université Paris Cité",
-      "Zhongguancun Academy"
+      "Zhongguancun Academy",
+      "Lve Meng † † thanks: University of Science and Technology of China. Work done during an internship at Zhongguancun Academy. Email: ml130@mail.ustc.edu.cn"
     ],
     "relationType": "affiliation",
     "publishedAt": "2026-01-01",
@@ -13415,7 +13503,11 @@
       "Commutative Algebra (math.AC)",
       "Combinatorics (math.CO)",
       "Category Theory (math.CT)",
-      "FOS: Computer and information sciences"
+      "FOS: Computer and information sciences",
+      "cs.AI",
+      "math.AC",
+      "math.CO",
+      "math.CT"
     ],
     "abstract": "Large language models (LLMs) have recently achieved remarkable success in generating rigorous mathematical proofs, with \"AI for Math\" emerging as a vibrant field of research (Ju et al., 2026). While these models have mastered competition-level benchmarks like the International Mathematical Olympiad (Huang et al., 2025; Duan et al., 2025) and show promise in research applications through auto-formalization (Wang et al., 2025), their deployment via lightweight, natural-language pipelines for research problems remains underexplored. In this work, we demonstrate that next-generation models (e.g., Gemini 3 Pro, GPT-5.2 Pro), when integrated into a streamlined automated pipeline optimized for citation-based verification, can solve sophisticated research-grade problems. We evaluate our pipeline on two novel datasets: (1) the ICCM (2025) problem sets (comparable to the S.-T. Yau College Student Mathematics Contest) proposed by leading mathematicians (Shanghai Math Challenge, 2026), and (2) the \"First Proof\" problem set (Abouzaid et al., 2026), consisting of previously unpublished research questions. Our pipeline generated candidate proofs for all problems in the first two ICCM sets and the \"First Proof\" set. The solutions for the first two ICCM sets and Problem 4 of the \"First Proof\" set have been fully verified by our team. All generated proofs have been submitted to the official organization, and our generated results are publicly available at https://github.com/ml1301215/question_sets-test_results. We have open-sourced the code and developed a user-friendly UI for this workflow, accessible at https://github.com/ml1301215/research-math-assistant.",
     "identifiers": {
@@ -13425,9 +13517,30 @@
       {
         "label": "DOI",
         "url": "https://arxiv.org/abs/2602.13695"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.13695"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2602.13695v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2602.13695"
       }
     ],
-    "versions": [],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2602.13695v1"
+      },
+      {
+        "label": "DOI 10.48550/arXiv.2602.13695",
+        "url": "https://doi.org/10.48550/arXiv.2602.13695"
+      }
+    ],
     "evidence": [
       {
         "level": "structured",
@@ -13435,13 +13548,124 @@
         "matchedText": "University of Science,Technology of China, Zhongguancun Academy",
         "source": "DataCite",
         "sourceUrl": "https://arxiv.org/abs/2602.13695"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Lve Meng † † thanks: University of Science and Technology of China. Work done during an internship at Zhongguancun Academy. Email: ml130@mail.ustc.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2602.13695v1"
       }
     ],
     "sources": [
-      "DataCite"
+      "DataCite",
+      "arXiv",
+      "arXiv HTML"
     ],
     "id": "doi-10-48550-arxiv-2602-13695",
     "updatedAt": "2026-08-08T11:35:31Z"
+  },
+  {
+    "type": "preprint",
+    "title": "ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models",
+    "authors": [
+      {
+        "name": "Bowen Fang"
+      },
+      {
+        "name": "Wen Ye"
+      },
+      {
+        "name": "Yunyue Su"
+      },
+      {
+        "name": "Jinghao Zhang"
+      },
+      {
+        "name": "Qiang Liu"
+      },
+      {
+        "name": "Yesheng Liu"
+      },
+      {
+        "name": "Xin Sun"
+      },
+      {
+        "name": "Shu Wu"
+      },
+      {
+        "name": "Jiabing Yang"
+      },
+      {
+        "name": "Baole Wei"
+      },
+      {
+        "name": "Liang Wang"
+      }
+    ],
+    "institutions": [
+      "zgca",
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "Bowen Fang Affiliation: New Laboratory of Pattern Recognition (NLPR)Institute of Automation, Chinese Academy of Sciences (CASIA) Affiliation: School of Artificial Intelligence, University of Chinese Academy of Sciences Affiliation: Zhongguancun Academy Email: bwn.fang@gmail.com",
+      "Baole Wei † † thanks: Corresponding authors. Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI"
+    ],
+    "abstract": "Prevalent retrieval-based tool-use pipelines struggle with a dual semantic challenge: their retrievers often employ encoders that fail to capture complex semantics, while the Large Language Model (LLM) itself lacks intrinsic tool knowledge from its natural language pretraining. Generative methods offer a powerful alternative by unifying selection and execution, tasking the LLM to directly learn and generate tool identifiers. However, the common practice of mapping each tool to a unique new token introduces substantial limitations: it creates a scalability and generalization crisis, as the vocabulary size explodes and each tool is assigned a semantically isolated token. This approach also creates a semantic bottleneck that hinders the learning of collaborative tool relationships, as the model must infer them from sparse co-occurrences of monolithic tool IDs within a vast library. To address these limitations, we propose ToolWeaver, a novel generative tool learning framework that encodes tools into hierarchical sequences. This approach makes vocabulary expansion logarithmic to the number of tools. Crucially, it enables the model to learn collaborative patterns from the dense co-occurrence of shared codes, rather than the sparse co-occurrence of monolithic tool IDs. We generate these structured codes through a novel tokenization process designed to weave together a tool's intrinsic semantics with its extrinsic co-usage patterns. These structured codes are then integrated into the LLM through a generative alignment stage, where the model is fine-tuned to produce the hierarchical code sequences. Evaluation results with nearly 47,000 tools show that ToolWeaver significantly outperforms state-of-the-art methods, establishing a more scalable, generalizable, and semantically-aware foundation for advanced tool-augmented agents.",
+    "identifiers": {
+      "arxiv": "2601.21947",
+      "doi": "10.48550/arXiv.2601.21947"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.21947"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2601.21947v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2601.21947"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2601.21947v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Bowen Fang Affiliation: New Laboratory of Pattern Recognition (NLPR)Institute of Automation, Chinese Academy of Sciences (CASIA) Affiliation: School of Artificial Intelligence, University of Chinese Academy of Sciences Affiliation: Zhongguancun Academy Email: bwn.fang@gmail.com",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2601.21947v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Baole Wei † † thanks: Corresponding authors. Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2601.21947v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2601-21947",
+    "updatedAt": "2026-12-09T12:32:33Z"
   },
   {
     "type": "preprint",
