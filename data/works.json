@@ -9838,6 +9838,97 @@
   },
   {
     "type": "preprint",
+    "title": "Sim2Sea: Sim-to-Real Policy Transfer for Maritime Vessel Navigation in Congested Waters",
+    "authors": [
+      {
+        "name": "Xinyu Cui"
+      },
+      {
+        "name": "Xuanfa Jin"
+      },
+      {
+        "name": "Xue Yan"
+      },
+      {
+        "name": "Yongcheng Zeng"
+      },
+      {
+        "name": "Luoyang Sun"
+      },
+      {
+        "name": "Siying Wei"
+      },
+      {
+        "name": "Ruizhi Zhang"
+      },
+      {
+        "name": "Jian Zhao"
+      },
+      {
+        "name": "Haifeng Zhang"
+      },
+      {
+        "name": "Jun Wang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jian Zhao Affiliation: Zhongguancun Academy , Beijing , China email: jianzhao@zgci.ac.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-03-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract": "Autonomous navigation in congested maritime environments is a critical capability for a wide range of real-world applications. However, it remains an unresolved challenge due to complex vessel interactions and significant environmental uncertainties. Existing methods often fail in practical deployment due to a substantial sim-to-real gap, which stems from imprecise simulation, inadequate situational awareness, and unsafe exploration strategies. To address these, we propose \\textbf{Sim2Sea}, a comprehensive framework designed to bridge simulation and real-world execution. Sim2Sea advances in three key aspects. First, we develop a GPU-accelerated parallel simulator for scalable and accurate maritime scenario simulation. Second, we design a dual-stream spatiotemporal policy that handles complex dynamics and multi-modal perception, augmented with a velocity-obstacle-guided action masking mechanism to ensure safe and efficient exploration. Finally, a targeted domain randomization scheme helps bridge the sim-to-real gap. Simulation results demonstrate that our method achieves faster convergence and safer trajectories than established baselines. In addition, our policy trained purely in simulation successfully transfers zero-shot to a 17-ton unmanned vessel operating in real-world congested waters. These results validate the effectiveness of Sim2Sea in achieving reliable sim-to-real transfer for practical autonomous maritime navigation.",
+    "identifiers": {
+      "arxiv": "2603.04057",
+      "doi": "10.48550/arXiv.2603.04057"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.04057"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2603.04057v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2603.04057"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2603.04057v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Jian Zhao Affiliation: Zhongguancun Academy , Beijing , China email: jianzhao@zgci.ac.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2603.04057v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2603-04057",
+    "updatedAt": "2026-12-10T15:26:17Z"
+  },
+  {
+    "type": "preprint",
     "title": "SkillVLA: Tackling Combinatorial Diversity in Dual-Arm Manipulation via Skill Reuse",
     "authors": [
       {
