@@ -9142,6 +9142,94 @@
   },
   {
     "type": "preprint",
+    "title": "Fine-Grained Post-Training Quantization for Large Vision Language Models with Quantization-Aware Integrated Gradients",
+    "authors": [
+      {
+        "name": "Ziwei Xiang"
+      },
+      {
+        "name": "Fanhu Zeng"
+      },
+      {
+        "name": "Hongjian Fang"
+      },
+      {
+        "name": "Rui-Qi Wang"
+      },
+      {
+        "name": "Renxing Chen"
+      },
+      {
+        "name": "Yanan Zhu"
+      },
+      {
+        "name": "Yi Chen"
+      },
+      {
+        "name": "Peipei Yang"
+      },
+      {
+        "name": "Xu-Yao Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Yi Chen Affiliation: State Key Laboratory of Multimodal Artificial Intelligence Systems, CASIA School of Artificial Intelligence, UCAS Affiliation: School of Artificial Intelligence, Beihang University Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-03-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Large Vision Language Models (LVLMs) have achieved remarkable success in a range of downstream tasks that require multimodal interaction, but their capabilities come with substantial computational and memory overhead, which hinders practical deployment. Among numerous acceleration techniques, post-training quantization is a popular and effective strategy for reducing memory cost and accelerating inference. However, existing LVLM quantization methods typically measure token sensitivity at the modality level, which fails to capture the complex cross-token interactions and falls short in quantitatively measuring the quantization error at the token level. As tokens interact within the model, the distinction between modalities gradually diminishes, suggesting the need for fine-grained calibration. Inspired by axiomatic attribution in mechanistic interpretability, we introduce a fine-grained quantization strategy on Quantization-aware Integrated Gradients (QIG), which leverages integrated gradients to quantitatively evaluate token sensitivity and push the granularity from modality level to token level, reflecting both inter-modality and intra-modality dynamics. Extensive experiments on multiple LVLMs under both W4A8 and W3A16 settings show that our method improves accuracy across models and benchmarks with negligible latency overhead. For example, under 3-bit weight-only quantization, our method improves the average accuracy of LLaVA-onevision-7B by 1.60%, reducing the gap to its full-precision counterpart to only 1.33%. The code is available at https://github.com/ucas-xiang/QIG.",
+    "identifiers": {
+      "arxiv": "2603.17809",
+      "doi": "10.48550/arXiv.2603.17809"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.17809"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2603.17809v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2603.17809"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2603.17809v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yi Chen Affiliation: State Key Laboratory of Multimodal Artificial Intelligence Systems, CASIA School of Artificial Intelligence, UCAS Affiliation: School of Artificial Intelligence, Beihang University Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2603.17809v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2603-17809",
+    "updatedAt": "2026-12-11T16:15:49Z"
+  },
+  {
+    "type": "preprint",
     "title": "ContiGuard: A Framework for Continual Toxicity Detection Against Evolving Evasive Perturbations",
     "authors": [
       {
@@ -9391,6 +9479,458 @@
     ],
     "id": "doi-10-48550-arxiv-2603-14468",
     "updatedAt": "2026-09-03T05:34:18Z"
+  },
+  {
+    "type": "preprint",
+    "title": "The Python Simulations of Chemistry Framework: 10 years of an open-source quantum chemistry project",
+    "authors": [
+      {
+        "name": "Qiming Sun"
+      },
+      {
+        "name": "Matthew R Hermes"
+      },
+      {
+        "name": "Xiaojie Wu"
+      },
+      {
+        "name": "Huanchen Zhai"
+      },
+      {
+        "name": "Xing Zhang"
+      },
+      {
+        "name": "Abdelrahman M. Ahmed"
+      },
+      {
+        "name": "Juan José Aucar"
+      },
+      {
+        "name": "Oliver J. Backhouse"
+      },
+      {
+        "name": "Samragni Banerjee"
+      },
+      {
+        "name": "Peng Bao"
+      },
+      {
+        "name": "Nikolay A. Bogdanov"
+      },
+      {
+        "name": "Kyle Bystrom"
+      },
+      {
+        "name": "Frédéric Chapoton"
+      },
+      {
+        "name": "Ning-Yuan Chen"
+      },
+      {
+        "name": "Ivan Yu. Chernyshov"
+      },
+      {
+        "name": "Helen S. Clifford"
+      },
+      {
+        "name": "Sander Cohen-Janes"
+      },
+      {
+        "name": "Zhi-Hao Cui"
+      },
+      {
+        "name": "Yann D. Damour"
+      },
+      {
+        "name": "Nike Dattani"
+      },
+      {
+        "name": "Linus Bjarne Dittmer"
+      },
+      {
+        "name": "Sebastian Ehlert"
+      },
+      {
+        "name": "Janus Juul Eriksen"
+      },
+      {
+        "name": "Francesco A. Evangelista"
+      },
+      {
+        "name": "Simon A. Ewing"
+      },
+      {
+        "name": "Ardavan Farahvash"
+      },
+      {
+        "name": "Kevin Focke"
+      },
+      {
+        "name": "Yang Gao"
+      },
+      {
+        "name": "Kevin E. Gasperich"
+      },
+      {
+        "name": "Nathan Gillispie"
+      },
+      {
+        "name": "Jonas Greiner"
+      },
+      {
+        "name": "Matthew R. Hennefarth"
+      },
+      {
+        "name": "Jan Hermann"
+      },
+      {
+        "name": "Christopher Hillenbrand"
+      },
+      {
+        "name": "Joonatan Huhtasalo"
+      },
+      {
+        "name": "Basil Ibrahim"
+      },
+      {
+        "name": "Bhavnesh Jangid"
+      },
+      {
+        "name": "Alireza Nejati Javaremi"
+      },
+      {
+        "name": "Andrew J. Jenkins"
+      },
+      {
+        "name": "Yu Jin"
+      },
+      {
+        "name": "Daniel S. King"
+      },
+      {
+        "name": "Derk Pieter Kooi"
+      },
+      {
+        "name": "Jo S. Kurian"
+      },
+      {
+        "name": "Henrik R. Larsson"
+      },
+      {
+        "name": "Bryan Tak Gwong Lau"
+      },
+      {
+        "name": "Seunghoon Lee"
+      },
+      {
+        "name": "Susi Lehtola"
+      },
+      {
+        "name": "Chenghan Li"
+      },
+      {
+        "name": "Hao Li"
+      },
+      {
+        "name": "Jiachen Li"
+      },
+      {
+        "name": "Rui Li"
+      },
+      {
+        "name": "Shuhang Li"
+      },
+      {
+        "name": "Aleksandr O. Lykhin"
+      },
+      {
+        "name": "Ankit Mahajan"
+      },
+      {
+        "name": "Nastasia Mauger"
+      },
+      {
+        "name": "Pablo del Mazo-Sevillano"
+      },
+      {
+        "name": "Jonathan Moussa"
+      },
+      {
+        "name": "Kousuke Nakano"
+      },
+      {
+        "name": "Verena A. Neufeld"
+      },
+      {
+        "name": "Linqing Peng"
+      },
+      {
+        "name": "Hung Q. Pham"
+      },
+      {
+        "name": "Peter Pinski"
+      },
+      {
+        "name": "Pavel Pokhilko"
+      },
+      {
+        "name": "Zhichen Pu"
+      },
+      {
+        "name": "Yubing Qian"
+      },
+      {
+        "name": "Stephen Jon Quiton"
+      },
+      {
+        "name": "Wanja T. Schulze"
+      },
+      {
+        "name": "Thais R. Scott"
+      },
+      {
+        "name": "Aniruddha Seal"
+      },
+      {
+        "name": "James D. Serna"
+      },
+      {
+        "name": "James E. T. Smith"
+      },
+      {
+        "name": "Kori E. Smyser"
+      },
+      {
+        "name": "Terrence Stahl"
+      },
+      {
+        "name": "Chong Sun"
+      },
+      {
+        "name": "Kevin J. Sung"
+      },
+      {
+        "name": "Egor Trushin"
+      },
+      {
+        "name": "Shiv Upadhyay"
+      },
+      {
+        "name": "Ethan A. Vo"
+      },
+      {
+        "name": "Thijs Vogels"
+      },
+      {
+        "name": "Shirong Wang"
+      },
+      {
+        "name": "Tai Wang"
+      },
+      {
+        "name": "Xiao Wang"
+      },
+      {
+        "name": "Xubo Wang"
+      },
+      {
+        "name": "Yuanheng Wang"
+      },
+      {
+        "name": "Mark Williamson"
+      },
+      {
+        "name": "Junjie Yang"
+      },
+      {
+        "name": "Hong-Zhou Ye"
+      },
+      {
+        "name": "Chia-Nan Yeh"
+      },
+      {
+        "name": "Haiyang Yu"
+      },
+      {
+        "name": "Jincheng Yu"
+      },
+      {
+        "name": "Victor Wen-zhe Yu"
+      },
+      {
+        "name": "Chaoqun Zhang"
+      },
+      {
+        "name": "Dayou Zhang"
+      },
+      {
+        "name": "Yichi Zhang"
+      },
+      {
+        "name": "Zijun Zhao"
+      },
+      {
+        "name": "Zehao Zhou"
+      },
+      {
+        "name": "Andrew J. Zhu"
+      },
+      {
+        "name": "Tianyu Zhu"
+      },
+      {
+        "name": "Timothy C. Berkelbach"
+      },
+      {
+        "name": "Laura Gagliardi"
+      },
+      {
+        "name": "Sandeep Sharma"
+      },
+      {
+        "name": "Alexander Sokolov"
+      },
+      {
+        "name": "Garnet Kin-Lic Chan"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Zehao Zhou Affiliation: Zhongguancun Academy, Beijing 100190, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-03-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "physics.chem-ph",
+      "cond-mat.mtrl-sci",
+      "quant-ph"
+    ],
+    "abstract": "Over the past decade, the Python-based Simulations of Chemistry Framework (PySCF) has developed into a widely used open-source platform for electronic structure theory and quantum chemical method development. This article reviews the major advances since the previous overview in 2020, covering new modules and methodology, infrastructure changes, and performance benchmarks.",
+    "identifiers": {
+      "arxiv": "2603.14155",
+      "doi": "10.48550/arXiv.2603.14155"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.14155"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2603.14155v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2603.14155"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2603.14155v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zehao Zhou Affiliation: Zhongguancun Academy, Beijing 100190, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2603.14155v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2603-14155",
+    "updatedAt": "2026-12-11T16:15:49Z"
+  },
+  {
+    "type": "preprint",
+    "title": "VTEdit-Bench: A Comprehensive Benchmark for Multi-Reference Image Editing Models in Virtual Try-On",
+    "authors": [
+      {
+        "name": "Xiaoye Liang"
+      },
+      {
+        "name": "Zhiyuan Qu"
+      },
+      {
+        "name": "Mingye Zou"
+      },
+      {
+        "name": "Jiaxin Liu"
+      },
+      {
+        "name": "Lai Jiang"
+      },
+      {
+        "name": "Mai Xu"
+      },
+      {
+        "name": "Yiheng Zhu"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xiaoye Liang Affiliation: Beihang University, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-03-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "As virtual try-on (VTON) continues to advance, a growing number of real-world scenarios have emerged, pushing beyond the ability of the existing specialized VTON models. Meanwhile, universal multi-reference image editing models have progressed rapidly and exhibit strong generalization in visual editing, suggesting a promising route toward more flexible VTON systems. However, despite their strong capabilities, the strengths and limitations of universal editors for VTON remain insufficiently explored due to the lack of systematic evaluation benchmarks. To address this gap, we introduce VTEdit-Bench, a comprehensive benchmark designed to evaluate universal multi-reference image editing models across various realistic VTON scenarios. VTEdit-Bench contains 24,220 test image pairs spanning five representative VTON tasks with progressively increasing complexity, enabling systematic analysis of robustness and generalization. We further propose VTEdit-QA, a reference-aware VLM-based evaluator that assesses VTON performance from three key aspects: model consistency, cloth consistency, and overall image quality. Through this framework, we systematically evaluate eight universal editing models and compare them with seven specialized VTON models. Results show that top universal editors are competitive on conventional tasks and generalize more stably to harder scenarios, but remain challenged by complex reference configurations, particularly multi-cloth conditioning.",
+    "identifiers": {
+      "arxiv": "2603.11734",
+      "doi": "10.48550/arXiv.2603.11734"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.11734"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2603.11734v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2603.11734"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2603.11734v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xiaoye Liang Affiliation: Beihang University, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2603.11734v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2603-11734",
+    "updatedAt": "2026-12-11T16:15:49Z"
   },
   {
     "type": "preprint",
