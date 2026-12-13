@@ -13922,18 +13922,20 @@
       "Deep Robotics",
       "Institute of Automation",
       "Guangzhou Automobile Group Company, Ltd.",
-      "Zhongguancun Academy"
+      "Zhongguancun Academy",
+      "Yongen Zhao Affiliation: School of Mechanical Engineering, Tianjin University, Tianjin, China Affiliation: Beijing Zhongguancun Academy, Beijing, China"
     ],
     "relationType": "affiliation",
     "publishedAt": "2026-01-01",
     "year": 2026,
-    "venue": "IEEE Robotics and Automation Letters",
+    "venue": "IEEE Robotics and Automation Letters (RA-L) 2026",
     "status": "published",
     "topics": [
       "Robotics (cs.RO)",
-      "FOS: Computer and information sciences"
+      "FOS: Computer and information sciences",
+      "cs.RO"
     ],
-    "abstract": "Wheeled-legged robots combine the energy efficiency of wheeled locomotion with the terrain adaptability of legged systems, making them promising platforms for agile mobility in complex and dynamic environments. However, enabling high-dynamic reflexive evasion against fast-moving obstacles remains challenging due to the hybrid morphology, mode coupling, and non-holonomic constraints of such platforms. In this work, we propose AWARE, Adaptive Wheeled-Legged Avoidance and Reflexive Evasion, a hierarchical reinforcement learning framework for high-dynamic obstacle avoidance in wheeled-legged robots. The proposed system naturally exhibits diverse emergent gaits and evasive behaviors, including forward lunge and lateral dodge, thereby leveraging the robot's hybrid morphology to enhance agility under highly dynamic threats. Extensive experiments in Isaac Lab simulation and real-world deployment on the M20 platform across diverse dynamic scenarios demonstrate that AWARE achieves robust and agile obstacle avoidance while revealing behaviorally distinct evasive strategies. These results highlight both the practical effectiveness of AWARE and the intrinsic reflexive agility of wheeled-legged robots.",
+    "abstract": "Wheeled-legged robots combine the efficiency of rolling with the adaptability of legged locomotion, offering unique agility for dynamic environments. However, enabling rapid reflexive evasion remains challenging due to the coexistence of heterogeneous wheel-leg dynamics, hybrid locomotion modes, and non-holonomic constraints. In this work, we investigate how wheeled-legged robots can exploit their hybrid morphology for high-dynamic obstacle avoidance. We propose AWARE, a hierarchical reinforcement learning framework that decomposes avoidance into navigation-avoidance and reflexive-evasion regimes coordinated by a threat-conditioned high-level policy. By learning specialized low-level experts, AWARE autonomously discovers distinct rolling-, stepping-, and hybrid-dominated evasive behaviors, including forward lunges and lateral dodges. Simulation experiments across different reaction times and approach directions, together with real-robot evaluations on the M20 platform, demonstrate improved evasion capability and effective online transition between locomotion regimes. These results highlight the potential of exploiting hybrid wheel-leg actuation for agile and reactive mobility in dynamic environments. Paper homepage: https://aware-ral-2026.github.io/.",
     "identifiers": {
       "doi": "10.1109/lra.2026.3741790"
     },
@@ -13941,6 +13943,18 @@
       {
         "label": "DOI",
         "url": "https://arxiv.org/abs/2604.23761"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2604.23761"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2604.23761v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2604.23761"
       }
     ],
     "versions": [
@@ -13951,6 +13965,14 @@
       {
         "label": "DOI 10.1109/lra.2026.3741790",
         "url": "https://doi.org/10.1109/lra.2026.3741790"
+      },
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2604.23761v1"
+      },
+      {
+        "label": "DOI 10.48550/arXiv.2604.23761",
+        "url": "https://doi.org/10.48550/arXiv.2604.23761"
       }
     ],
     "evidence": [
@@ -13967,11 +13989,20 @@
         "matchedText": "Zhongguancun Academy",
         "source": "Crossref",
         "sourceUrl": "https://doi.org/10.1109/lra.2026.3741790"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yongen Zhao Affiliation: School of Mechanical Engineering, Tianjin University, Tianjin, China Affiliation: Beijing Zhongguancun Academy, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2604.23761v1"
       }
     ],
     "sources": [
       "DataCite",
-      "Crossref"
+      "Crossref",
+      "arXiv",
+      "arXiv HTML"
     ],
     "id": "doi-10-48550-arxiv-2604-23761",
     "updatedAt": "2026-08-08T11:35:31Z"
@@ -19496,6 +19527,94 @@
     ],
     "id": "doi-10-1109-jiot-2026-3739320",
     "updatedAt": "2026-10-19T05:01:37Z"
+  },
+  {
+    "type": "article",
+    "title": "SemanticST: Semantics-enhanced Spatio-Temporal Modeling for Ejection Fraction Estimation in Echocardiography",
+    "authors": [
+      {
+        "name": "Dashun Zheng"
+      },
+      {
+        "name": "Jiaxuan Li"
+      },
+      {
+        "name": "Mingyuan Meng",
+        "institutions": [
+          "zgca",
+          "zgci"
+        ]
+      },
+      {
+        "name": "Tengfei Ma"
+      },
+      {
+        "name": "Wei Li"
+      },
+      {
+        "name": "Zhifan Gao"
+      },
+      {
+        "name": "Patrick Pang"
+      },
+      {
+        "name": "Tao Tan"
+      }
+    ],
+    "institutions": [
+      "zgca",
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "Faculty of Applied Sciences, Macao Polytechnic University, Macau, China",
+      "Zhongguancun Academy & Zhongguancun Institute of Artificial Intelligence, Beijing, China",
+      "School of Computer Science and Engineering, Hunan University, Changsha, China",
+      "Department of Medical Ultrasonics, Institute of Diagnostic and Interventional Ultrasound, Hospital of Sun Yat-sen University, Guangzhou, China",
+      "School of Biomedical Engineering, Sun Yat-Sen University, Shenzhen, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/jbhi.2026.3703643"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/jbhi.2026.3703643"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/jbhi.2026.3703643"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy & Zhongguancun Institute of Artificial Intelligence, Beijing, China",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/jbhi.2026.3703643"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Zhongguancun Academy & Zhongguancun Institute of Artificial Intelligence, Beijing, China",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/jbhi.2026.3703643"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-jbhi-2026-3703643",
+    "updatedAt": "2026-12-13T13:43:28Z"
   },
   {
     "type": "article",
