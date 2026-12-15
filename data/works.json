@@ -3497,6 +3497,81 @@
   },
   {
     "type": "preprint",
+    "title": "FDM-MFVT: Few-step Sampling Diffusion Model for Mask-Free Virtual Try-On",
+    "authors": [
+      {
+        "name": "Jiaxin Liu"
+      },
+      {
+        "name": "Xiaoye Liang"
+      },
+      {
+        "name": "Lai Jiang"
+      },
+      {
+        "name": "Mai Xu"
+      },
+      {
+        "name": "Jun Liu"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xiaoye Liang Affiliation: School of Electronic Information Engineering, Beihang University, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-06-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "Image-based Virtual Try-On (IVTON) has greatly advanced through diffusion models, yet existing methods require many sampling steps and depend on masks with costly auxiliary networks. In addition, the absence of large-scale mask-free paired datasets further limits the development of mask-free IVTON. We propose FDM-MFVT, a few-step diffusion model for mask-free IVTON, integrating an Outfit-aware Noise Optimization Module (OANO) and an Instruction-driven Try-on Module (IDT) to enhance efficiency and flexibility.The OANO module initializes the alignment space with noise using the input image and only needs 6 steps to generate a higher-fidelity try-on image compared to 30 steps.The IDT module uses virtual try-on prompts and efficient adaptation to generate high-quality results from garment and person images alone. We further introduce MFVT, a 30,000-pair mask-free IVTON dataset. Experiments show that FDM-MFVT achieves superior quantitative and qualitative results with fewer inference steps than mask-based and mask-free baseline methods.",
+    "identifiers": {
+      "arxiv": "2606.29319",
+      "doi": "10.48550/arXiv.2606.29319"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2606.29319"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2606.29319v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2606.29319"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2606.29319v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xiaoye Liang Affiliation: School of Electronic Information Engineering, Beihang University, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2606.29319v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2606-29319",
+    "updatedAt": "2026-12-15T20:28:42Z"
+  },
+  {
+    "type": "preprint",
     "title": "Decoding in Order-Agnostic Language Models: Chain-Rule Deviation and Uniform Spreading",
     "authors": [
       {

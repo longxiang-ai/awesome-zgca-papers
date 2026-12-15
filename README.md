@@ -30,10 +30,10 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (åŒ
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 46402/55241; 176 exact affiliation matches; 5963 pending; 2876 retry; last check 2026-12-14T14:41:13Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 46702/55241; 177 exact affiliation matches; 5663 pending; 2876 retry; last check 2026-12-15T19:46:06Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (11 matched) |
+| crossref | unavailable (HTTPError) |
 | datacite | ok (36 matched) |
 | europe_pmc | unavailable (TimeoutError) |
 | github_projects | ok (9 matched) |
