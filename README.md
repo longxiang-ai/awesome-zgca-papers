@@ -29,14 +29,14 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (åŒ
 
 | Source | Status |
 | --- | --- |
-| arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 46702/55241; 177 exact affiliation matches; 5663 pending; 2876 retry; last check 2026-12-15T19:46:06Z; discovery unavailable (HTTPError) |
-| bza_official | ok (24 matched) |
+| arxiv | unavailable (HTTPError) |
+| arxiv_html_backfill | checked 47002/55243; 177 exact affiliation matches; 5365 pending; 2876 retry; last check 2026-12-16T11:53:58Z; discovery unavailable (HTTPError) |
+| bza_official | unavailable (HTTPError) |
 | core | optional key |
-| crossref | unavailable (HTTPError) |
-| datacite | ok (36 matched) |
-| europe_pmc | unavailable (TimeoutError) |
-| github_projects | ok (9 matched) |
+| crossref | ok (12 matched) |
+| datacite | unavailable (TimeoutError) |
+| europe_pmc | unavailable (HTTPError) |
+| github_projects | unavailable (HTTPError) |
 | lens | optional key |
 | openalex | ok (0 matched) |
 | semantic_scholar | optional key |
