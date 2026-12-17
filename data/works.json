@@ -648,6 +648,87 @@
   },
   {
     "type": "preprint",
+    "title": "Ultra: Unsupervised Cross-Task Optimization for Reliable Restoration Segmentation Collaboration under Adverse Weather",
+    "authors": [
+      {
+        "name": "Shiqin Wang"
+      },
+      {
+        "name": "Zhiqian Li"
+      },
+      {
+        "name": "Haoyuan Du"
+      },
+      {
+        "name": "Junming Chen"
+      },
+      {
+        "name": "Jiayuan Li"
+      },
+      {
+        "name": "Tianrun Xu"
+      },
+      {
+        "name": "Haoyang Chen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jiayuan Li Affiliation: Beijing Institute of Technology Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-08-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "Unsupervised Domain Adaptation for Adverse Weather Semantic Segmentation (UDA-ASS) aims to transfer semantic knowledge from labeled normal-weather images to unlabeled adverse environments. Existing approaches implicitly assume that restoration and segmentation provide mutually beneficial guidance. However, under severe degradation and without target-domain supervision, the validity of cross-task optimization directions becomes fundamentally unidentifiable, leading to hallucination-driven error propagation. In this work, we propose a novel Unsupervised Restoration-Segmentation Collaborative Learning Framework (Ultra), which reframes cross-task interaction as direction selection under uncertainty and causal effect estimation, enabling reliable collaboration through candidate direction generation and intervention-based filtering. In detail, we propose CTDN and CMIL. The former exploits complementary visual structures and semantic information to generate candidate optimization directions and performs cooperative direction selection between restoration and segmentation. The latter reformulates cross-task information transfer from correlation-based propagation into causal effect assessment, suppressing hallucination propagation. Extensive experiments on three widely used UDA-ASS benchmarks demonstrate state-of-the-art segmentation performance. Beyond segmentation, our framework achieves better unsupervised restoration results than existing UDA-ASS restoration methods and generalizes to unsupervised restoration and object detection collaboration tasks. Code and models will be available at https://github.com/Wang-Shiqin/Ultra.",
+    "identifiers": {
+      "arxiv": "2608.16589",
+      "doi": "10.48550/arXiv.2608.16589"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.16589"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2608.16589v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2608.16589"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2608.16589v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Jiayuan Li Affiliation: Beijing Institute of Technology Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2608.16589v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2608-16589",
+    "updatedAt": "2026-12-17T07:02:03Z"
+  },
+  {
+    "type": "preprint",
     "title": "CLBench-V: Evaluating Multimodal Context Learning from Grounding to Knowledge Acquisition",
     "authors": [
       {
