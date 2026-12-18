@@ -4,7 +4,7 @@
   "sources": {
     "crossref": "ok (12 matched)",
     "openalex": "ok (0 matched)",
-    "europe_pmc": "unavailable (HTTPError)",
+    "europe_pmc": "ok (0 matched)",
     "arxiv": "ok (0 matched)",
     "datacite": "ok (36 matched)",
     "bza_official": "ok (24 matched)",
@@ -12,6 +12,6 @@
     "semantic_scholar": "optional key",
     "core": "optional key",
     "lens": "optional key",
-    "arxiv_html_backfill": "checked 47302/55243; 178 exact affiliation matches; 5065 pending; 2876 retry; last check 2026-12-17T06:19:39Z; discovery unavailable (HTTPError)"
+    "arxiv_html_backfill": "checked 47308/55243; 178 exact affiliation matches; 4765 pending; 3170 retry; last check 2026-12-18T05:44:26Z; discovery unavailable (HTTPError)"
   }
 }
