@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T07:02:03Z",
+  "generatedAt": "2026-12-19T06:16:42Z",
   "mode": "automatic",
   "sources": {
-    "crossref": "ok (12 matched)",
+    "crossref": "unavailable (HTTPError)",
     "openalex": "ok (0 matched)",
     "europe_pmc": "ok (0 matched)",
     "arxiv": "ok (0 matched)",
@@ -12,6 +12,6 @@
     "semantic_scholar": "optional key",
     "core": "optional key",
     "lens": "optional key",
-    "arxiv_html_backfill": "checked 47308/55243; 178 exact affiliation matches; 4765 pending; 3170 retry; last check 2026-12-18T05:44:26Z; discovery unavailable (HTTPError)"
+    "arxiv_html_backfill": "checked 47607/55243; 181 exact affiliation matches; 4465 pending; 3171 retry; last check 2026-12-19T05:33:45Z; discovery unavailable (HTTPError)"
   }
 }

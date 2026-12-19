@@ -648,6 +648,240 @@
   },
   {
     "type": "preprint",
+    "title": "ReproAgent: Contract-Guided Paper-to-Code Reproduction",
+    "authors": [
+      {
+        "name": "Xue Hu"
+      },
+      {
+        "name": "Zewei Pan"
+      },
+      {
+        "name": "Zhongyuan Wang"
+      },
+      {
+        "name": "Zhou Liu"
+      },
+      {
+        "name": "Zeli Su"
+      },
+      {
+        "name": "Wentao Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Wentao Zhang † Email: zhouliu25@stu.pku.edu.cn , rickamorty@muc.edu.cn , wentao.zhang@pku.edu.cn * Equal contribution. † Corresponding author. Affiliation: Peking University Affiliation: Zhongguancun Academy Affiliation: Beijing Key Laboratory of Data Intelligence and Security (Peking University)"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-08-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "abstract": "Paper-to-code reproduction asks scientific AI agents to turn research papers into executable repositories that preserve the paper's method, protocol and artifacts. This is difficult because the specification is split: explicit paper content such as algorithms, metrics and artifacts is often lost across long agent trajectories, while implicit details such as framework defaults and conventions inherited from related work are absent from the paper. We introduce ReproAgent, a four-stage Prepare--Plan--Generate--Repair pipeline built around a persistent implementation contract with two channels: an implementation-requirement channel that turns paper snippets into code obligations, and a reference-evidence channel that retrieves content and structure evidence from related repositories. Both are bound to work packages, projected into file-level contracts, and consumed across generation and repair. On PaperBench Code-Dev, ReproAgent reaches the highest mean score among same-backbone scaffolds under both Claude-Sonnet-4.5 and Gemini-3-Flash. End-to-end channel ablations and per-paper cases support the contribution of both channels. Code and experimental artifacts are publicly available.",
+    "identifiers": {
+      "arxiv": "2608.24291",
+      "doi": "10.48550/arXiv.2608.24291"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.24291"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2608.24291v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2608.24291"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2608.24291v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Wentao Zhang † Email: zhouliu25@stu.pku.edu.cn , rickamorty@muc.edu.cn , wentao.zhang@pku.edu.cn * Equal contribution. † Corresponding author. Affiliation: Peking University Affiliation: Zhongguancun Academy Affiliation: Beijing Key Laboratory of Data Intelligence and Security (Peking University)",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2608.24291v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2608-24291",
+    "updatedAt": "2026-12-19T06:16:42Z"
+  },
+  {
+    "type": "preprint",
+    "title": "RePolicy: Learning to Select and Apply Safety Policies for Agent Safeguards",
+    "authors": [
+      {
+        "name": "Houcheng Jiang"
+      },
+      {
+        "name": "Boxuan Zhang"
+      },
+      {
+        "name": "Qiyong Zhong"
+      },
+      {
+        "name": "Junfeng Fang"
+      },
+      {
+        "name": "Xiang Wang"
+      },
+      {
+        "name": "Xiangnan He"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Houcheng Jiang Affiliation: Zhejiang University,Zhongguancun Academy Email: jianghc@mail.ustc.edu.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-08-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "abstract": "Agent safeguards must determine whether an agent's behavior violates the safety rules of the current task, environment, and user. Because these rules vary across contexts, a safeguard needs to select the relevant policy before judging the behavior. Existing policy-aware safeguards can apply a supplied policy, but generally assume that the correct policy is already known. They therefore do not learn how to select a policy from a library, even though an incorrect choice can lead to an incorrect safety judgment. We introduce RePolicy, a safeguard that jointly learns policy selection and safety assessment. Given an agent trajectory and a set of candidate policies, RePolicy selects the policy that best matches the situation, applies its requirements, and predicts whether the behavior is safe. We construct PolicyTraj-20K, a dataset of more than 20,000 agent trajectories annotated with applicable policies, safety labels, and explanations. We train RePolicy with supervised demonstrations followed by reinforcement learning, while randomizing policy order, identifiers, and distractors to reduce shortcut learning. Across six agent-safety benchmarks and 19 baselines, RePolicy-4B achieves leading overall safety-detection performance and improves policy-selection accuracy. These results show that safeguards can learn which safety requirements to use for assessing agent behavior.",
+    "identifiers": {
+      "arxiv": "2608.24275",
+      "doi": "10.48550/arXiv.2608.24275"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.24275"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2608.24275v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2608.24275"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2608.24275v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Houcheng Jiang Affiliation: Zhejiang University,Zhongguancun Academy Email: jianghc@mail.ustc.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2608.24275v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2608-24275",
+    "updatedAt": "2026-12-19T06:16:42Z"
+  },
+  {
+    "type": "preprint",
+    "title": "SA-Bench: Evaluating Semantic Alignment in LLM-Based Paper Reproduction",
+    "authors": [
+      {
+        "name": "Xue Hu"
+      },
+      {
+        "name": "Zewei Pan"
+      },
+      {
+        "name": "Zeli Su"
+      },
+      {
+        "name": "Zhou Liu"
+      },
+      {
+        "name": "Wentao Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Wentao Zhang † Email: zhouliu25@stu.pku.edu.cn , wentao.zhang@pku.edu.cn * Equal contribution. † Corresponding author. Affiliation: Peking University Affiliation: Zhongguancun Academy Affiliation: Beijing Key Laboratory of Data Intelligence and Security (Peking University)"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-08-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "abstract": "LLM agents can generate paper reproduction code, yet often produce scientifically unfaithful implementations. We define this failure mode as semantic drift, where generated code silently diverges from the paper's specifications. We introduce SemanticAlign-Bench(SA-Bench), a diagnostic benchmark covering 30 papers from ICLR, ICML and NeurIPS 2025. For each paper, we decompose its specifications into atomic and verifiable implementation claims, which we call Semantic Alignment Units (SAUs) and evaluate repositories along four diagnostic dimensions spanning numerical, methodological, protocol and ordering drift. In total, we construct 1,491 SAUs across five ML domains and evaluate 12 generator configurations (4 models $\\times$ 3 scaffolds). Even the strongest configuration (Claude+PaperCoder) achieves a mean SAU score of only 0.301 out of 1.0, with an overall mean of 0.221 across 360 evaluations. A failure taxonomy reveals that agents attempt most requirements but implement them incorrectly, with implementation mismatch and stubs accounting for the majority of zero-scored claims. Our analysis further indicates that scaffolds optimized for executability provide limited leverage for scientific reproduction; narrowing the gap requires scaffolds that prioritize semantic specification verification. The benchmark, annotations and evaluation pipeline are publicly available.",
+    "identifiers": {
+      "arxiv": "2608.24252",
+      "doi": "10.48550/arXiv.2608.24252"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2608.24252"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2608.24252v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2608.24252"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2608.24252v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Wentao Zhang † Email: zhouliu25@stu.pku.edu.cn , wentao.zhang@pku.edu.cn * Equal contribution. † Corresponding author. Affiliation: Peking University Affiliation: Zhongguancun Academy Affiliation: Beijing Key Laboratory of Data Intelligence and Security (Peking University)",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2608.24252v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2608-24252",
+    "updatedAt": "2026-12-19T06:16:42Z"
+  },
+  {
+    "type": "preprint",
     "title": "Ultra: Unsupervised Cross-Task Optimization for Reliable Restoration Segmentation Collaboration under Adverse Weather",
     "authors": [
       {
