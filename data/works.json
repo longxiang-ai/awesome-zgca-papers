@@ -9030,12 +9030,15 @@
       "zgca"
     ],
     "rawAffiliations": [
-      "北京中关村学院官网科研创新页面"
+      "北京中关村学院官网科研创新页面",
+      "Tsinghua University",
+      "Beijing Normal University",
+      "Zhongguancun Academy"
     ],
     "relationType": "official-output",
     "publishedAt": "2026-03-21",
     "year": 2026,
-    "venue": "CVPR 2026",
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
     "status": "published",
     "topics": [
       "cs.CV"
@@ -9057,12 +9060,24 @@
       {
         "label": "Official",
         "url": "https://www.bza.edu.cn/detail/inews_o1swjxxaebea2eanmwv6830gh976rgp9"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.01775"
       }
     ],
     "versions": [
       {
         "label": "arXiv v1",
         "url": "https://arxiv.org/abs/2603.20611v1"
+      },
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.01775"
+      },
+      {
+        "label": "DOI 10.1109/cvpr54509.2026.01775",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.01775"
       }
     ],
     "evidence": [
@@ -9072,11 +9087,19 @@
         "matchedText": "北京中关村学院官网科研创新页面",
         "source": "北京中关村学院官网",
         "sourceUrl": "https://www.bza.edu.cn/detail/inews_o1swjxxaebea2eanmwv6830gh976rgp9"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.01775"
       }
     ],
     "sources": [
       "arXiv",
-      "北京中关村学院官网"
+      "北京中关村学院官网",
+      "Crossref"
     ],
     "id": "doi-10-48550-arxiv-2603-20611",
     "updatedAt": "2026-08-08T11:59:38Z"
@@ -9352,93 +9375,6 @@
   },
   {
     "type": "preprint",
-    "title": "Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions",
-    "authors": [
-      {
-        "name": "Shiqin Wang"
-      },
-      {
-        "name": "Haoyang Chen"
-      },
-      {
-        "name": "Huaizhou Huang"
-      },
-      {
-        "name": "Yinkan He"
-      },
-      {
-        "name": "Dongfang Sun"
-      },
-      {
-        "name": "Xiaoqing Chen"
-      },
-      {
-        "name": "Xingyu Liu"
-      },
-      {
-        "name": "Zheng Wang"
-      },
-      {
-        "name": "Kaiyan Zhao"
-      }
-    ],
-    "institutions": [
-      "zgca"
-    ],
-    "rawAffiliations": [
-      "Shiqin Wang † † thanks: These authors contributed equally to this work. Affiliation: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, School of Affiliation: Zhongguancun Academy, Beijing, China. 100094 School of Computer Science, Wuhan University, Wuhan, China"
-    ],
-    "relationType": "affiliation",
-    "publishedAt": "2026-03-01",
-    "year": 2026,
-    "venue": "arXiv",
-    "status": "preprint",
-    "topics": [
-      "cs.CV"
-    ],
-    "abstract": "The learning order of semantic classes significantly impacts unsupervised domain adaptation for semantic segmentation, especially under adverse weather conditions. Most existing curricula rely on handcrafted heuristics (e.g., fixed uncertainty metrics) and follow a static schedule, which fails to adapt to a model's evolving, high-dimensional training dynamics, leading to category bias. Inspired by Reinforcement Learning, we cast curriculum learning as a sequential decision problem and propose an autonomous class scheduler. This scheduler consists of two components: (i) a high-dimensional state encoder that maps the model's training status into a latent space and distills key features indicative of progress, and (ii) a category-fair policy-gradient objective that ensures balanced improvement across classes. Coupled with mixed source-target supervision, the learned class rankings direct the network's focus to the most informative classes at each stage, enabling more adaptive and dynamic learning. It is worth noting that our method achieves state-of-the-art performance on three widely used benchmarks (e.g., ACDC, Dark Zurich, and Nighttime Driving) and shows generalization ability in synthetic-to-real semantic segmentation.",
-    "identifiers": {
-      "arxiv": "2603.24322",
-      "doi": "10.48550/arXiv.2603.24322"
-    },
-    "links": [
-      {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2603.24322"
-      },
-      {
-        "label": "HTML",
-        "url": "https://arxiv.org/html/2603.24322v1"
-      },
-      {
-        "label": "PDF",
-        "url": "https://arxiv.org/pdf/2603.24322"
-      }
-    ],
-    "versions": [
-      {
-        "label": "arXiv v1",
-        "url": "https://arxiv.org/abs/2603.24322v1"
-      }
-    ],
-    "evidence": [
-      {
-        "level": "exact-affiliation",
-        "institution": "zgca",
-        "matchedText": "Shiqin Wang † † thanks: These authors contributed equally to this work. Affiliation: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, School of Affiliation: Zhongguancun Academy, Beijing, China. 100094 School of Computer Science, Wuhan University, Wuhan, China",
-        "source": "arXiv HTML v1",
-        "sourceUrl": "https://arxiv.org/html/2603.24322v1"
-      }
-    ],
-    "sources": [
-      "arXiv",
-      "arXiv HTML"
-    ],
-    "id": "doi-10-48550-arxiv-2603-24322",
-    "updatedAt": "2026-09-05T05:30:31Z"
-  },
-  {
-    "type": "preprint",
     "title": "PEARL: Personalized Streaming Video Understanding Model",
     "authors": [
       {
@@ -9622,88 +9558,6 @@
       "arXiv HTML"
     ],
     "id": "doi-10-48550-arxiv-2603-20262",
-    "updatedAt": "2026-09-04T05:36:47Z"
-  },
-  {
-    "type": "preprint",
-    "title": "Semantic Audio-Visual Navigation in Continuous Environments",
-    "authors": [
-      {
-        "name": "Yichen Zeng"
-      },
-      {
-        "name": "Hebaixu Wang"
-      },
-      {
-        "name": "Meng Liu"
-      },
-      {
-        "name": "Yu Zhou"
-      },
-      {
-        "name": "Chen Gao"
-      },
-      {
-        "name": "Kehan Chen"
-      },
-      {
-        "name": "Gongping Huang"
-      }
-    ],
-    "institutions": [
-      "zgca"
-    ],
-    "rawAffiliations": [
-      "Yichen Zeng Hebaixu Wang Meng Liu Yu Zhou Chen Gao Kehan Chen Gongping Huang Affiliation: Wuhan University Affiliation: Zhongguancun Academy Affiliation: Shandong Jianzhu University Affiliation: Nankai University Affiliation: Tsinghua University Affiliation: CASIA Affiliation: UCAS"
-    ],
-    "relationType": "affiliation",
-    "publishedAt": "2026-03-01",
-    "year": 2026,
-    "venue": "arXiv",
-    "status": "preprint",
-    "topics": [
-      "cs.CV",
-      "cs.SD"
-    ],
-    "abstract": "Audio-visual navigation enables embodied agents to navigate toward sound-emitting targets by leveraging both auditory and visual cues. However, most existing approaches rely on precomputed room impulse responses (RIRs) for binaural audio rendering, restricting agents to discrete grid positions and leading to spatially discontinuous observations. To establish a more realistic setting, we introduce Semantic Audio-Visual Navigation in Continuous Environments (SAVN-CE), where agents can move freely in 3D spaces and perceive temporally and spatially coherent audio-visual streams. In this setting, targets may intermittently become silent or stop emitting sound entirely, causing agents to lose goal information. To tackle this challenge, we propose MAGNet, a multimodal transformer-based model that jointly encodes spatial and semantic goal representations and integrates historical context with self-motion cues to enable memory-augmented goal reasoning. Comprehensive experiments demonstrate that MAGNet significantly outperforms state-of-the-art methods, achieving up to a 12.1\\% absolute improvement in success rate. These results also highlight its robustness to short-duration sounds and long-distance navigation scenarios. The code is available at https://github.com/yichenzeng24/SAVN-CE.",
-    "identifiers": {
-      "arxiv": "2603.19660",
-      "doi": "10.48550/arXiv.2603.19660"
-    },
-    "links": [
-      {
-        "label": "arXiv",
-        "url": "https://arxiv.org/abs/2603.19660"
-      },
-      {
-        "label": "HTML",
-        "url": "https://arxiv.org/html/2603.19660v1"
-      },
-      {
-        "label": "PDF",
-        "url": "https://arxiv.org/pdf/2603.19660"
-      }
-    ],
-    "versions": [
-      {
-        "label": "arXiv v1",
-        "url": "https://arxiv.org/abs/2603.19660v1"
-      }
-    ],
-    "evidence": [
-      {
-        "level": "exact-affiliation",
-        "institution": "zgca",
-        "matchedText": "Yichen Zeng Hebaixu Wang Meng Liu Yu Zhou Chen Gao Kehan Chen Gongping Huang Affiliation: Wuhan University Affiliation: Zhongguancun Academy Affiliation: Shandong Jianzhu University Affiliation: Nankai University Affiliation: Tsinghua University Affiliation: CASIA Affiliation: UCAS",
-        "source": "arXiv HTML v1",
-        "sourceUrl": "https://arxiv.org/html/2603.19660v1"
-      }
-    ],
-    "sources": [
-      "arXiv",
-      "arXiv HTML"
-    ],
-    "id": "doi-10-48550-arxiv-2603-19660",
     "updatedAt": "2026-09-04T05:36:47Z"
   },
   {
@@ -14659,6 +14513,219 @@
     ],
     "id": "doi-10-48550-arxiv-2604-23761",
     "updatedAt": "2026-08-08T11:35:31Z"
+  },
+  {
+    "type": "conference",
+    "title": "Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions",
+    "authors": [
+      {
+        "name": "Shiqin Wang"
+      },
+      {
+        "name": "Haoyang Chen"
+      },
+      {
+        "name": "Huaizhou Huang"
+      },
+      {
+        "name": "Yinkan He"
+      },
+      {
+        "name": "Dongfang Sun"
+      },
+      {
+        "name": "Xiaoqing Chen"
+      },
+      {
+        "name": "Xingyu Liu"
+      },
+      {
+        "name": "Zheng Wang"
+      },
+      {
+        "name": "Kaiyan Zhao"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Shiqin Wang † † thanks: These authors contributed equally to this work. Affiliation: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, School of Affiliation: Zhongguancun Academy, Beijing, China. 100094 School of Computer Science, Wuhan University, Wuhan, China",
+      "Wuhan University",
+      "Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "The learning order of semantic classes significantly impacts unsupervised domain adaptation for semantic segmentation, especially under adverse weather conditions. Most existing curricula rely on handcrafted heuristics (e.g., fixed uncertainty metrics) and follow a static schedule, which fails to adapt to a model's evolving, high-dimensional training dynamics, leading to category bias. Inspired by Reinforcement Learning, we cast curriculum learning as a sequential decision problem and propose an autonomous class scheduler. This scheduler consists of two components: (i) a high-dimensional state encoder that maps the model's training status into a latent space and distills key features indicative of progress, and (ii) a category-fair policy-gradient objective that ensures balanced improvement across classes. Coupled with mixed source-target supervision, the learned class rankings direct the network's focus to the most informative classes at each stage, enabling more adaptive and dynamic learning. It is worth noting that our method achieves state-of-the-art performance on three widely used benchmarks (e.g., ACDC, Dark Zurich, and Nighttime Driving) and shows generalization ability in synthetic-to-real semantic segmentation.",
+    "identifiers": {
+      "doi": "10.1109/cvpr54509.2026.00360"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.24322"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2603.24322v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2603.24322"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00360"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2603.24322v1"
+      },
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00360"
+      },
+      {
+        "label": "DOI 10.1109/cvpr54509.2026.00360",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00360"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Shiqin Wang † † thanks: These authors contributed equally to this work. Affiliation: National Engineering Research Center for Multimedia Software, Institute of Artificial Intelligence, School of Affiliation: Zhongguancun Academy, Beijing, China. 100094 School of Computer Science, Wuhan University, Wuhan, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2603.24322v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.00360"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML",
+      "Crossref"
+    ],
+    "id": "doi-10-48550-arxiv-2603-24322",
+    "updatedAt": "2026-09-05T05:30:31Z"
+  },
+  {
+    "type": "conference",
+    "title": "Semantic Audio-Visual Navigation in Continuous Environments",
+    "authors": [
+      {
+        "name": "Yichen Zeng"
+      },
+      {
+        "name": "Hebaixu Wang"
+      },
+      {
+        "name": "Meng Liu"
+      },
+      {
+        "name": "Yu Zhou"
+      },
+      {
+        "name": "Chen Gao"
+      },
+      {
+        "name": "Kehan Chen"
+      },
+      {
+        "name": "Gongping Huang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Yichen Zeng Hebaixu Wang Meng Liu Yu Zhou Chen Gao Kehan Chen Gongping Huang Affiliation: Wuhan University Affiliation: Zhongguancun Academy Affiliation: Shandong Jianzhu University Affiliation: Nankai University Affiliation: Tsinghua University Affiliation: CASIA Affiliation: UCAS",
+      "Wuhan University",
+      "Zhongguancun Academy",
+      "Nankai University",
+      "CASIA"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "topics": [
+      "cs.CV",
+      "cs.SD"
+    ],
+    "abstract": "Audio-visual navigation enables embodied agents to navigate toward sound-emitting targets by leveraging both auditory and visual cues. However, most existing approaches rely on precomputed room impulse responses (RIRs) for binaural audio rendering, restricting agents to discrete grid positions and leading to spatially discontinuous observations. To establish a more realistic setting, we introduce Semantic Audio-Visual Navigation in Continuous Environments (SAVN-CE), where agents can move freely in 3D spaces and perceive temporally and spatially coherent audio-visual streams. In this setting, targets may intermittently become silent or stop emitting sound entirely, causing agents to lose goal information. To tackle this challenge, we propose MAGNet, a multimodal transformer-based model that jointly encodes spatial and semantic goal representations and integrates historical context with self-motion cues to enable memory-augmented goal reasoning. Comprehensive experiments demonstrate that MAGNet significantly outperforms state-of-the-art methods, achieving up to a 12.1\\% absolute improvement in success rate. These results also highlight its robustness to short-duration sounds and long-distance navigation scenarios. The code is available at https://github.com/yichenzeng24/SAVN-CE.",
+    "identifiers": {
+      "doi": "10.1109/cvpr54509.2026.02087"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.19660"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2603.19660v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2603.19660"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.02087"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2603.19660v1"
+      },
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.02087"
+      },
+      {
+        "label": "DOI 10.1109/cvpr54509.2026.02087",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.02087"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yichen Zeng Hebaixu Wang Meng Liu Yu Zhou Chen Gao Kehan Chen Gongping Huang Affiliation: Wuhan University Affiliation: Zhongguancun Academy Affiliation: Shandong Jianzhu University Affiliation: Nankai University Affiliation: Tsinghua University Affiliation: CASIA Affiliation: UCAS",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2603.19660v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.02087"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML",
+      "Crossref"
+    ],
+    "id": "doi-10-48550-arxiv-2603-19660",
+    "updatedAt": "2026-09-04T05:36:47Z"
   },
   {
     "type": "conference",
@@ -20618,6 +20685,310 @@
     ],
     "id": "doi-10-1109-cvprf71909-2026-00270",
     "updatedAt": "2026-10-23T05:09:40Z"
+  },
+  {
+    "type": "conference",
+    "title": "UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes",
+    "authors": [
+      {
+        "name": "Shuo Ni"
+      },
+      {
+        "name": "Di Wang"
+      },
+      {
+        "name": "He Chen"
+      },
+      {
+        "name": "Haonan Guo",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Ning Zhang"
+      },
+      {
+        "name": "Jing Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Beijing Institute of Technology",
+      "Wuhan University",
+      "Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/cvpr54509.2026.03252"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.03252"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.03252"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.03252"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-cvpr54509-2026-03252",
+    "updatedAt": "2026-12-20T05:29:21Z"
+  },
+  {
+    "type": "conference",
+    "title": "GeoBridge: A Semantic-Anchored Multi-View Foundation Model Bridging Images and Text for Geo-Localization",
+    "authors": [
+      {
+        "name": "Zixuan Song"
+      },
+      {
+        "name": "Jing Zhang"
+      },
+      {
+        "name": "Di Wang"
+      },
+      {
+        "name": "Zidie Zhou"
+      },
+      {
+        "name": "Wenbin Liu"
+      },
+      {
+        "name": "Haonan Guo",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "En Wang"
+      },
+      {
+        "name": "Bo Du"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jilin University",
+      "Wuhan University",
+      "Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/cvpr54509.2026.02594"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.02594"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.02594"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.02594"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-cvpr54509-2026-02594",
+    "updatedAt": "2026-12-20T05:29:21Z"
+  },
+  {
+    "type": "conference",
+    "title": "Residual Diffusion Bridge Model for Image Restoration",
+    "authors": [
+      {
+        "name": "Hebaixu Wang"
+      },
+      {
+        "name": "Jing Zhang"
+      },
+      {
+        "name": "Haoyang Chen"
+      },
+      {
+        "name": "Haonan Guo",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Di Wang"
+      },
+      {
+        "name": "Jiayi Ma"
+      },
+      {
+        "name": "Bo Du"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Wuhan University",
+      "Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/cvpr54509.2026.00785"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00785"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00785"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.00785"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-cvpr54509-2026-00785",
+    "updatedAt": "2026-12-20T05:29:21Z"
+  },
+  {
+    "type": "conference",
+    "title": "SARMAE: Masked Autoencoder for SAR Representation Learning",
+    "authors": [
+      {
+        "name": "Danxu Liu"
+      },
+      {
+        "name": "Di Wang"
+      },
+      {
+        "name": "Hebaixu Wang"
+      },
+      {
+        "name": "Haoyang Chen"
+      },
+      {
+        "name": "Wentao Jiang"
+      },
+      {
+        "name": "Yilin Cheng",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Haonan Guo",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Wei Cui"
+      },
+      {
+        "name": "Jing Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Beijing Institute of Technology",
+      "Wuhan University",
+      "Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/cvpr54509.2026.00610"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00610"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/cvpr54509.2026.00610"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/cvpr54509.2026.00610"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-cvpr54509-2026-00610",
+    "updatedAt": "2026-12-20T05:29:21Z"
   },
   {
     "type": "conference",
