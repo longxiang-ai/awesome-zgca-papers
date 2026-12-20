@@ -340,6 +340,187 @@
   },
   {
     "type": "preprint",
+    "title": "SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models",
+    "authors": [
+      {
+        "name": "Cheng Yin"
+      },
+      {
+        "name": "Wang Xu"
+      },
+      {
+        "name": "Junpeng Yang"
+      },
+      {
+        "name": "Sikyuen Tam"
+      },
+      {
+        "name": "Hanyu Liu"
+      },
+      {
+        "name": "Yuan Yao"
+      },
+      {
+        "name": "Xiangrui Zeng"
+      },
+      {
+        "name": "Junbo Cui"
+      },
+      {
+        "name": "Yequan Wang"
+      },
+      {
+        "name": "Zhouping Yin"
+      },
+      {
+        "name": "Yankai Lin"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Cheng Yin Affiliation: Research Center for Advanced Electronics Manufacturing, MSE, HUST Affiliation: Zhongguancun Academy, Beijing, China Email: yinchenghust@hust.edu.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "abstract": "Long-horizon manipulation is partially observable: the information needed to choose the next action may appear only in observations from minutes earlier. Existing memory mechanisms for VLAs, such as retrieval banks, learned compressors and recurrent states, must decide what to keep from the past before knowing what a future decision will require. They were motivated by the assumption that minute-scale history is too large to process directly, which no longer holds for modern VLM backbones. We propose SimpleMemVLA, a VLA without a dedicated memory module that uses the backbone's native video context directly as memory. It keeps the sampled history intact in the timestamped video format the backbone was pretrained to process, routes the evidence it finds to a standard flow-matching action head through the hidden states of a generated sub-task, and prefills the history shared by consecutive decisions during action execution, keeping latency close to that of a single-frame VLA. SimpleMemVLA achieves state-of-the-art results on four memory benchmarks without loss on general-purpose control, and with the same backbone and training setup it outperforms retrieval, compression and recurrent-state methods by a wide margin. History interventions show that the policy reads specific evidence from its past and follows edited histories without parameter updates, a visual form of in-context learning. On a physical dual-arm robot, it completes two tasks whose decisive evidence disappears before the robot acts. Code available at https://github.com/OpenBMB/SimpleMemVLA",
+    "identifiers": {
+      "arxiv": "2609.05533",
+      "doi": "10.48550/arXiv.2609.05533"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.05533"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.05533v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.05533"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.05533v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Cheng Yin Affiliation: Research Center for Advanced Electronics Manufacturing, MSE, HUST Affiliation: Zhongguancun Academy, Beijing, China Email: yinchenghust@hust.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.05533v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-05533",
+    "updatedAt": "2026-12-20T06:57:25Z"
+  },
+  {
+    "type": "preprint",
+    "title": "CoMLP: Cooperatively-Gated MLPs for Fine-Grained Cross-Modal Information Fusion in Medical Image Segmentation",
+    "authors": [
+      {
+        "name": "Mingyuan Meng"
+      },
+      {
+        "name": "Shuchang Ye"
+      },
+      {
+        "name": "Mingjian Li"
+      },
+      {
+        "name": "Zhenyu Zhao"
+      },
+      {
+        "name": "Jinman Kim"
+      },
+      {
+        "name": "Lei Bi"
+      }
+    ],
+    "institutions": [
+      "zgca",
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "Lei Bi † † thanks: This work was supported by the National Natural Science Foundation of China under Grant No. 82595964, the Fundamental Research Funds for the Central Universities under Grants No. YG2025ZD26/JC202622, and the Zhongguancun Academy under Grant XTS0071. (Corresponding authors: Jinman Kim and Lei Bi.) † † thanks: Mingyuan Meng is with the Institute of Translational Medicine, Shanghai Jiao Tong University, Shanghai, China, and also with the Zhongguancun Academy & Zhongguancun Institute of Artificial Intelligence, Beijing, China (mengmingyuan@bza.edu.cn). † † thanks: Shuchang Ye, Mingjian Li, and Jinman Kim are with the School of Computer Science, the University of Sydney, Sydney, NSW, Australia (shuchang.ye@sydney.edu.au; limingjianbd@gmail.com; jinman.kim@ sydney.edu.au). † † thanks: Zhenyu Zhao is with China United Network Communications Group Co., Ltd., Beijing, China (zh"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "Multi-modal medical images and clinical reports provide complementary anatomical, functional, and semantic information for medical image segmentation. Effectively exploiting these heterogeneous sources requires fine-grained cross-modal information fusion that preserves subtle spatial details while capturing semantic dependencies across modalities. Existing fusion approaches frequently rely on cross-attention, whose computational burden increases rapidly with spatial resolution, making dense cross-modal interaction difficult on high-resolution feature maps, particularly for volumetric medical images. In this work, we propose CoMLP, a cooperatively-gated MLP module for fine-grained cross-modal information fusion in medical image segmentation. CoMLP models cross-modal dependencies through cooperative cross-gating, built upon complementary regional and dilated MLP interactions, to capture local and global cross-modal dependencies. We further develop a multi-source fusion architecture in which CoMLP performs both inter-image fusion across imaging modalities and vision-language fusion between visual features and textual reports, enabling heterogeneous information to be integrated without relying on dense cross-attention. Extensive experiments on five medical segmentation benchmarks, covering 2D/3D images, clinical reports, multiple imaging modalities, and diverse anatomical regions, demonstrate consistent improvements over state-of-the-art multi-modal and language-guided segmentation methods. Ablation studies further show that fine-grained interaction at high spatial resolutions and complementary local-global fusion are critical to the performance gains. These results demonstrate the potential of MLP-based interaction as an effective alternative for fine-grained cross-modal information fusion in medical image segmentation.",
+    "identifiers": {
+      "arxiv": "2609.04781",
+      "doi": "10.48550/arXiv.2609.04781"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.04781"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.04781v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.04781"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.04781v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Lei Bi † † thanks: This work was supported by the National Natural Science Foundation of China under Grant No. 82595964, the Fundamental Research Funds for the Central Universities under Grants No. YG2025ZD26/JC202622, and the Zhongguancun Academy under Grant XTS0071. (Corresponding authors: Jinman Kim and Lei Bi.) † † thanks: Mingyuan Meng is with the Institute of Translational Medicine, Shanghai Jiao Tong University, Shanghai, China, and also with the Zhongguancun Academy & Zhongguancun Institute of Artificial Intelligence, Beijing, China (mengmingyuan@bza.edu.cn). † † thanks: Shuchang Ye, Mingjian Li, and Jinman Kim are with the School of Computer Science, the University of Sydney, Sydney, NSW, Australia (shuchang.ye@sydney.edu.au; limingjianbd@gmail.com; jinman.kim@ sydney.edu.au). † † thanks: Zhenyu Zhao is with China United Network Communications Group Co., Ltd., Beijing, China (zh",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.04781v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Lei Bi † † thanks: This work was supported by the National Natural Science Foundation of China under Grant No. 82595964, the Fundamental Research Funds for the Central Universities under Grants No. YG2025ZD26/JC202622, and the Zhongguancun Academy under Grant XTS0071. (Corresponding authors: Jinman Kim and Lei Bi.) † † thanks: Mingyuan Meng is with the Institute of Translational Medicine, Shanghai Jiao Tong University, Shanghai, China, and also with the Zhongguancun Academy & Zhongguancun Institute of Artificial Intelligence, Beijing, China (mengmingyuan@bza.edu.cn). † † thanks: Shuchang Ye, Mingjian Li, and Jinman Kim are with the School of Computer Science, the University of Sydney, Sydney, NSW, Australia (shuchang.ye@sydney.edu.au; limingjianbd@gmail.com; jinman.kim@ sydney.edu.au). † † thanks: Zhenyu Zhao is with China United Network Communications Group Co., Ltd., Beijing, China (zh",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.04781v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-04781",
+    "updatedAt": "2026-12-20T06:57:25Z"
+  },
+  {
+    "type": "preprint",
     "title": "NeuPAT: Neuron-aware Plasticity Allocation Tuning for Language-Preserving MLLMs",
     "authors": [
       {
