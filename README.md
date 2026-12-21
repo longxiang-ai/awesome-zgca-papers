@@ -20,23 +20,23 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
 - [How Many Thoughts Can a Vector Hold? The Capacity of Reasoning by Superposition](https://arxiv.org/abs/2609.13747) — arXiv (2026)
+- [A Ticket from Marginals to Joints: Coupled-Noise Distillation for One-Step Block Generation in Diffusion Language Models](https://arxiv.org/abs/2609.06324) — arXiv (2026)
 - [SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533) — arXiv (2026)
 - [CoMLP: Cooperatively-Gated MLPs for Fine-Grained Cross-Modal Information Fusion in Medical Image Segmentation](https://arxiv.org/abs/2609.04781) — arXiv (2026)
 - [NeuPAT: Neuron-aware Plasticity Allocation Tuning for Language-Preserving MLLMs](https://arxiv.org/abs/2608.08107) — arXiv (2026)
-- [Trace, Verify, and Correct: A Training-Free Framework for Spatial Reasoning in Multimodal LLMs](https://arxiv.org/abs/2608.04759) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
-| arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 48206/55254; 183 exact affiliation matches; 3876 pending; 3172 retry; last check 2026-12-20T06:15:21Z; discovery unavailable (HTTPError) |
-| bza_official | ok (24 matched) |
+| arxiv | unavailable (TimeoutError) |
+| arxiv_html_backfill | checked 48506/55254; 184 exact affiliation matches; 3576 pending; 3172 retry; last check 2026-12-21T06:02:53Z; discovery unavailable (HTTPError) |
+| bza_official | unavailable (HTTPError) |
 | core | optional key |
-| crossref | unavailable (HTTPError) |
+| crossref | ok (29 matched) |
 | datacite | ok (36 matched) |
 | europe_pmc | ok (0 matched) |
-| github_projects | ok (9 matched) |
+| github_projects | unavailable (TimeoutError) |
 | lens | optional key |
 | openalex | ok (0 matched) |
 | semantic_scholar | optional key |
