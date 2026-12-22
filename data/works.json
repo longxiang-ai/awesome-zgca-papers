@@ -20355,6 +20355,83 @@
   },
   {
     "type": "article",
+    "title": "A MoE–Based Multi-Task Learning VLA Framework for Quadruped Robot",
+    "authors": [
+      {
+        "name": "Zilang Cen"
+      },
+      {
+        "name": "Xiaoyuan Zhang",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Xiaohui Cui"
+      },
+      {
+        "name": "Dehao Huang",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Chenkun Qi"
+      },
+      {
+        "name": "Yong Li",
+        "institutions": [
+          "zgca"
+        ]
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Wuhan University",
+      "Zhongguancun Academy",
+      "Shanghai Jiao Tong University"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "IEEE Robotics and Automation Letters",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/lra.2026.3766335"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/lra.2026.3766335"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/lra.2026.3766335"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/lra.2026.3766335"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-lra-2026-3766335",
+    "updatedAt": "2026-12-22T06:56:21Z"
+  },
+  {
+    "type": "article",
     "title": "Efficient Discrete Position Design for Movable Antenna Systems: Low Complexity and Robustness",
     "authors": [
       {
