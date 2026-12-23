@@ -271,6 +271,175 @@
   },
   {
     "type": "preprint",
+    "title": "HAP: A Hand-Driven Active Perception Framework for Egocentric Head Motion Prediction",
+    "authors": [
+      {
+        "name": "Yunji Feng"
+      },
+      {
+        "name": "Junyi Ma"
+      },
+      {
+        "name": "Guanzhong Sun"
+      },
+      {
+        "name": "Chenyang Xu"
+      },
+      {
+        "name": "Hesheng Wang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Yunji Feng Affiliation: Yunji Feng, Junyi Ma, Chenyang Xu, and Hesheng Wang are with the IRMV Lab, School of Automation and Intelligent Sensing, Shanghai Jiao Tong University, Shanghai 200240, China. yunji.feng, junyi.ma, chenyang_xu, wanghesheng@sjtu.edu.cn . Affiliation: Yunji Feng is also with Zhongguancun Academy, Beijing 100094, China."
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract": "Egocentric motion forecasting has primarily focused on hands and manipulated objects, leaving future human head motion comparatively underexplored. During manipulation, the head both redirects perception toward the target to acquire task-relevant evidence and coordinates with body and hand motion. We therefore formulate future six Degree of Freedom (6-DoF) head-motion prediction conditioned on observed hand motion and inferred target context, and propose HAP, a Hand-Driven Active Perception framework. HAP infers confidence for each target object from observed hand motion and object geometry. Then constructs a dynamic Predictive Target-Centric Amodal Occlusion Graph (P-TAOG) representing current and potential occlusion among candidate objects. Directed graph and causal temporal reasoning encode the evolving target conditioned perceptual state, which is fused with hand and head motion history. A horizon-wise gate then blends the learned trajectory with a constant velocity prior. We further introduce Bottle, an egocentric RGB-D dataset of object manipulation toward specified targets, with coordinated head and hand motion under changing target visibility. Experiments on the public dataset and Bottle show that HAP achieves lower head motion prediction errors than representative baselines, supporting the value of hand driven intention and dynamic occlusion reasoning for anticipating human head motion. Code will be released at https://HAP-ego.github.io/HAP.",
+    "identifiers": {
+      "arxiv": "2609.18548",
+      "doi": "10.48550/arXiv.2609.18548"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.18548"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.18548v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.18548"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.18548v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yunji Feng Affiliation: Yunji Feng, Junyi Ma, Chenyang Xu, and Hesheng Wang are with the IRMV Lab, School of Automation and Intelligent Sensing, Shanghai Jiao Tong University, Shanghai 200240, China. yunji.feng, junyi.ma, chenyang_xu, wanghesheng@sjtu.edu.cn . Affiliation: Yunji Feng is also with Zhongguancun Academy, Beijing 100094, China.",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.18548v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-18548",
+    "updatedAt": "2026-12-23T07:07:59Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Func-R1: Incentivizing Mathematical Function Reasoning in Multimodal Large Language Models",
+    "authors": [
+      {
+        "name": "Mingze Yin"
+      },
+      {
+        "name": "Xiaohan Wang"
+      },
+      {
+        "name": "Dian Li"
+      },
+      {
+        "name": "Haichao Yao"
+      },
+      {
+        "name": "Yilin Zhao"
+      },
+      {
+        "name": "Youjun Chen"
+      },
+      {
+        "name": "Gang Liu"
+      },
+      {
+        "name": "Jintai Chen"
+      },
+      {
+        "name": "Yiheng Zhu"
+      },
+      {
+        "name": "Chang-Yu Hsieh"
+      },
+      {
+        "name": "Aimin Pan"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Yiheng Zhu Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CL"
+    ],
+    "abstract": "Performing deliberate mathematical reasoning in visual contexts is a hallmark of advanced Multimodal Large Language Models (MLLMs) and requires a sophisticated synthesis of perceptual grounding and symbolic logic. However, in the realm of mathematical functions, our investigation reveals a critical modality interference phenomenon: even advanced models, while performing textual computational reasoning, tend to disregard or misinterpret essential visual cues. To address this challenge, we propose Func-R1, which synergistically harmonizes precise visual perception and rigorous logical reasoning. Concretely, built upon an explicitly decoupled architecture, we employ a hierarchical post-training framework to progressively identify critical visual evidence and conduct in-depth theoretical reasoning. Furthermore, the Perception-Aligned Theoretic Optimization (PATO) strategy is proposed to steer policy updating towards internalizing fundamental theoretical properties while dynamically rectifying heterogeneous visual information throughout the reasoning process. Extensive experiments across diverse benchmarks demonstrate that Func-R1 delivers the optimal performance among open-source MLLMs, even surpassing GPT-5 with an 8.4% improvement on MathVerse's function-oriented tasks.",
+    "identifiers": {
+      "arxiv": "2609.14779",
+      "doi": "10.48550/arXiv.2609.14779"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.14779"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.14779v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.14779"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.14779v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Yiheng Zhu Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.14779v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-14779",
+    "updatedAt": "2026-12-23T07:07:59Z"
+  },
+  {
+    "type": "preprint",
     "title": "How Many Thoughts Can a Vector Hold? The Capacity of Reasoning by Superposition",
     "authors": [
       {
@@ -14487,6 +14656,90 @@
   },
   {
     "type": "preprint",
+    "title": "EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction",
+    "authors": [
+      {
+        "name": "Lin, Xiaopeng"
+      },
+      {
+        "name": "Dai, Aobotao"
+      },
+      {
+        "name": "Yang, Ruoqi"
+      },
+      {
+        "name": "Lian, Shijie"
+      },
+      {
+        "name": "Yu, Bin"
+      },
+      {
+        "name": "Shen, Zhaolong"
+      },
+      {
+        "name": "Zhang, Weiming"
+      },
+      {
+        "name": "Zhang, Zhirui"
+      },
+      {
+        "name": "Chen, Kai"
+      },
+      {
+        "name": "Xie, Zeke"
+      },
+      {
+        "name": "Cheng, Bojun"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "The Hong Kong University of Science and Technology",
+      "DeepCybo",
+      "Zhongguancun Academy",
+      "Beihang University",
+      "Huazhong University of Science and Technology",
+      "Harbin Institute of Technology"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "Computer Vision and Pattern Recognition (cs.CV)",
+      "FOS: Computer and information sciences"
+    ],
+    "abstract": "Extracting precise human manipulation trajectories from video is critical for scaling embodied robot learning. While sparse RGB frames frequently miss high-frequency kinematics and suffer from motion blur, event streams have emerged as a powerful modality to capture asynchronous dynamic changes. However, existing event-based paradigms are overwhelmingly restricted to isolated hand motion, failing to account for the macro upper-body movements that induce complex, ambiguous event patterns across the hand during real-world manipulation. A joint upper-body and hand representation is therefore important for capturing coordinated manipulation motion, yet it has been severely bottlenecked by a fundamental data collection conflict: obtaining precise, continuous 3D joint annotations typically requires invasive wearable sensors or dense optical markers, which destroy the natural visual appearance of the human and suffer from severe occlusion during hand-object interaction. Furthermore, merging separated body and hand tracking systems introduces persistent spatial discontinuities at the wrist. To solve this, we introduce EvUBody, the first comprehensive dataset and benchmark that successfully balances natural RGB-Event visual observation with high-fidelity, spatially aligned 3D kinematic references for the coupled arm-and-hand system. Comprising both simulated and real-world subsets, EvUBody enables our proposed causal reconstruction framework, which fuses sparse RGB spatial anchors with continuous event streams via joint spatio-temporal modeling. Experiments demonstrate the effectiveness of our framework for joint upper-body and hand reconstruction. Under the sparse-RGB protocol, incorporating events reduces overall reconstruction error relative to an RGB-only baseline on both the simulated and real-world subsets. Project details and videos are demonstrated in https://xplin13.github.io/EvUBody/.",
+    "identifiers": {
+      "doi": "10.48550/arxiv.2612.33069"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://arxiv.org/abs/2612.33069"
+      }
+    ],
+    "versions": [],
+    "evidence": [
+      {
+        "level": "structured",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "DataCite",
+        "sourceUrl": "https://arxiv.org/abs/2612.33069"
+      }
+    ],
+    "sources": [
+      "DataCite"
+    ],
+    "id": "doi-10-48550-arxiv-2612-33069",
+    "updatedAt": "2026-12-23T06:25:32Z"
+  },
+  {
+    "type": "preprint",
     "title": "MIDAS: Mutual Information Disentanglement With Uncertainty-Aware Fusion for Incomplete Multimodal Sentiment Analysis",
     "authors": [
       {
@@ -16585,7 +16838,8 @@
     "rawAffiliations": [
       "School of Computer Science, Beijing University of Posts and Telecommunications",
       "Beijing University of Posts and Telecommunications",
-      "Beijing University of Posts and Telecommunications; Zhongguancun Academy, Beijing"
+      "Beijing University of Posts and Telecommunications; Zhongguancun Academy, Beijing",
+      "Gengxian Zhou Affiliation: Beijing University of Posts and Telecommunications Affiliation: Zhongguancun Academy, Beijing Email: liucl@nlpr.ia.ac.cn"
     ],
     "relationType": "affiliation",
     "publishedAt": "2026-01-01",
@@ -16596,7 +16850,10 @@
       "Artificial Intelligence",
       "Natural Language Processing",
       "Computational Linguistics",
-      "Question-Answering Systems"
+      "Question-Answering Systems",
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
     ],
     "abstract": "Retrieval-Augmented Generation (RAG) has empowered Large Language Models (LLMs) to tackle knowledge-intensive tasks. However, navigating global, heterogeneous knowledge bases (large-scale knowledge graphs and text corpora) for complex reasoning remains a challenge. Existing methods typically employ reactive, graph-driven exploration strategies, which blindly follow graph topology without adapting to the question context or evolving exploration progress, and lack deep bidirectional synergy between graph and text. To address these limitations, we propose CoG (Cognition on Graph), a cognitive-inspired, training-free framework for adaptive knowledge exploration. Drawing inspiration from human problem-solving, CoG performs a continuous plan-explore-reflect cycle, where it proactively formulates investigation plans, performs dual-source retrieval, and dynamically reflects on progress to adjust strategies. Crucially, it establishes deep bidirectional synergy between structured graph and unstructured text, where entities extracted from text dynamically guide graph exploration to bridge knowledge gaps. Extensive experiments on seven multi-hop QA benchmarks demonstrate that CoG significantly outperforms state-of-the-art methods while achieving superior exploration efficiency. Our code and datasets are available at https://github.com/zhougengxian/CoG.",
     "identifiers": {
@@ -16606,9 +16863,30 @@
       {
         "label": "DOI",
         "url": "https://underline.io/lecture/165849-cognition-on-graph-navigating-massive-knowledge-space-via-cognitive-cycles-and-bidirectional-graph-text-synergy"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.12791"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.12791v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.12791"
       }
     ],
-    "versions": [],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.12791v1"
+      },
+      {
+        "label": "DOI 10.48550/arXiv.2609.12791",
+        "url": "https://doi.org/10.48550/arXiv.2609.12791"
+      }
+    ],
     "evidence": [
       {
         "level": "structured",
@@ -16616,10 +16894,19 @@
         "matchedText": "Beijing University of Posts and Telecommunications; Zhongguancun Academy, Beijing",
         "source": "DataCite",
         "sourceUrl": "https://underline.io/lecture/165849-cognition-on-graph-navigating-massive-knowledge-space-via-cognitive-cycles-and-bidirectional-graph-text-synergy"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Gengxian Zhou Affiliation: Beijing University of Posts and Telecommunications Affiliation: Zhongguancun Academy, Beijing Email: liucl@nlpr.ia.ac.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.12791v1"
       }
     ],
     "sources": [
-      "DataCite"
+      "DataCite",
+      "arXiv",
+      "arXiv HTML"
     ],
     "id": "doi-10-48448-ne1a-pe35",
     "updatedAt": "2026-11-22T07:13:15Z"
