@@ -271,6 +271,293 @@
   },
   {
     "type": "preprint",
+    "title": "Information-Time Proximal Policy Optimization",
+    "authors": [
+      {
+        "name": "Yongcheng Zeng"
+      },
+      {
+        "name": "Xinyu Cui"
+      },
+      {
+        "name": "Yan Song"
+      },
+      {
+        "name": "Guoqing Liu"
+      },
+      {
+        "name": "Hongsheng Xin"
+      },
+      {
+        "name": "Kaike Zhang"
+      },
+      {
+        "name": "Cheng Deng"
+      },
+      {
+        "name": "Kun Zhan"
+      },
+      {
+        "name": "Jian Ying"
+      },
+      {
+        "name": "Jian Zhao"
+      },
+      {
+        "name": "Haifeng Zhang"
+      },
+      {
+        "name": "Jun Wang"
+      }
+    ],
+    "institutions": [
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "Jian Zhao Affiliation: Zhongguancun Institute of Artificial Intelligence"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "RLVR has substantially improved the reasoning capabilities of LLMs. However, existing methods typically parameterize temporal progression in the Markov Decision Process by token-by-token generation, despite the highly non-uniform information flow along autoregressive trajectories. In this paper, we propose InfoPPO, which reparameterizes temporal progression using information density rather than raw token count. This reparameterization induces a common state-dependent structure for both temporal credit propagation and policy updates. InfoPPO restores the effectiveness of non-trivial discounting in long-horizon reasoning, retaining effective-horizon contraction while avoiding excessive attenuation of terminal supervision over long token sequences. Moreover, the information-time policy-improvement analysis naturally leads to a state-dependent update constraint, which we implement through adaptive clipping. By adapting the clipping threshold at each token position to the information density of its corresponding state, this mechanism enables more targeted policy updates while preserving proximal control. Theoretically, we extend performance-difference and policy-improvement analyses to the information-time MDP, deriving a policy-improvement lower bound when policy changes are regulated by information density. We further connect the general information-time analysis to practical LLM policy optimization by relating state-wise information density to local policy movement, while also providing theoretical grounding for the adaptive update mechanism. Experiments on Qwen3 models demonstrate consistent gains over competitive baselines across five challenging competition-style mathematical reasoning benchmarks. InfoPPO also maintains stable accuracy and response length across non-trivial discount settings under which token-time PPO deteriorates.",
+    "identifiers": {
+      "arxiv": "2609.24380",
+      "doi": "10.48550/arXiv.2609.24380"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.24380"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.24380v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.24380"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.24380v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Jian Zhao Affiliation: Zhongguancun Institute of Artificial Intelligence",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.24380v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-24380",
+    "updatedAt": "2026-12-25T07:26:36Z"
+  },
+  {
+    "type": "preprint",
+    "title": "What Matters in Designing World Action Models: An Empirical Study",
+    "authors": [
+      {
+        "name": "Chao Tang"
+      },
+      {
+        "name": "Haoqing Wang"
+      },
+      {
+        "name": "Zilang Cen"
+      },
+      {
+        "name": "Weishi Mi"
+      },
+      {
+        "name": "Wei Xia"
+      },
+      {
+        "name": "Fangcheng Liu"
+      },
+      {
+        "name": "Anda Cheng"
+      },
+      {
+        "name": "Yeqing Shen"
+      },
+      {
+        "name": "Xiaohui Cui"
+      },
+      {
+        "name": "Xiaoyuan Zhang"
+      },
+      {
+        "name": "Yehui Tang"
+      },
+      {
+        "name": "Tingguang Li"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Zilang Cen Affiliation: Samsung Robotics eXperience Affiliation: Zhongguancun Academy Affiliation: Wuhan University"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.RO"
+    ],
+    "abstract": "World Action Models (WAMs) have emerged as a promising paradigm for generalizable robot control. Despite the growing number of WAM systems, existing works often introduce unified systems that bundle together multiple design choices, such as architecture and training strategy, making it difficult to isolate individual contributions and systematically compare alternative designs. In this work, we present a controlled study that disentangles these design choices and analyzes not only their empirical effects, but also how and why they shape WAMs. More specifically, we focus on three fundamental questions in building WAMs: (1) what causal structure should govern the interaction between world modeling and action generation? (2) in which latent space should world modeling be performed? and (3) how do different world-action modeling objectives affect model behavior and performance? Through structurally controlled experiments on three representative benchmarks, RoboCasa-GR1, LIBERO, and LIBERO-Plus, we systematically compare six causal structures, eight latent representations, and four training objectives, covering popular design choices in existing WAMs. We further validate our key findings on real-robot data from the DROID dataset. We hope to provide a systematic understanding of how core design choices affect world-action modeling and what principles can guide the development of future WAM systems.",
+    "identifiers": {
+      "arxiv": "2609.24048",
+      "doi": "10.48550/arXiv.2609.24048"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.24048"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.24048v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.24048"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.24048v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zilang Cen Affiliation: Samsung Robotics eXperience Affiliation: Zhongguancun Academy Affiliation: Wuhan University",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.24048v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-24048",
+    "updatedAt": "2026-12-25T07:26:36Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Distill What You Trust: Reliability-Aware Multi-Teacher On-Policy Distillation",
+    "authors": [
+      {
+        "name": "Jie Sun"
+      },
+      {
+        "name": "Mao Zheng"
+      },
+      {
+        "name": "Mingyang Song"
+      },
+      {
+        "name": "Zeyuan Liu"
+      },
+      {
+        "name": "Gengsheng Li"
+      },
+      {
+        "name": "Houcheng Jiang"
+      },
+      {
+        "name": "Yilin Cheng"
+      },
+      {
+        "name": "Bichuan Feng"
+      },
+      {
+        "name": "Yuchen Cai"
+      },
+      {
+        "name": "Junfeng Fang"
+      },
+      {
+        "name": "Xiang Wang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Junfeng Fang Affiliation: Zhongguancun Academy Nankai University National University of Singapore * Equal Contribution † \\dagger Corresponding authors"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "Multi-teacher on-policy distillation allows a student to learn from complementary specialists on its own trajectories. Domain-routed approaches, however, select one teacher per example and keep it fixed throughout the response. This design both depends on domain labels that mixed training corpora often lack and cannot adapt teacher selection when the expertise required changes within a trajectory. We observe that each specialist deviates more from a shared reference on in-domain prompts than on out-of-domain prompts, on average. Based on this observation, we propose \\textbf{TrustMOPD}, which replaces example-level teacher selection with label-free, token-level supervision allocation. At each student-generated prefix, TrustMOPD measures this displacement in next-token preferences, calibrates its magnitude across teachers, and uses the resulting scores as proxies for local reliability to weight teacher-specific distillation losses. Evaluated across mathematics, code, and instruction following, TrustMOPD closes 91.5\\% and 98.0\\% of the overall-score gap between the initial student and oracle-routed teachers when trained on \\textsc{SingleCap} and \\textsc{MultiCap}, respectively, compared with 54.4\\% and 54.5\\% for the strongest label-free baseline in each setting. On \\textsc{SingleCap}, it approaches label-based MOPD without using domain labels. Our code is available at https://github.com/sunjie279/TrustMOPD-.",
+    "identifiers": {
+      "arxiv": "2609.23697",
+      "doi": "10.48550/arXiv.2609.23697"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.23697"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.23697v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.23697"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.23697v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Junfeng Fang Affiliation: Zhongguancun Academy Nankai University National University of Singapore * Equal Contribution † \\dagger Corresponding authors",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.23697v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-23697",
+    "updatedAt": "2026-12-25T07:26:36Z"
+  },
+  {
+    "type": "preprint",
     "title": "HAP: A Hand-Driven Active Perception Framework for Egocentric Head Motion Prediction",
     "authors": [
       {

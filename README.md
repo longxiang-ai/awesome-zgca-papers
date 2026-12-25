@@ -19,21 +19,21 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 - [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
+- [Information-Time Proximal Policy Optimization](https://arxiv.org/abs/2609.24380) — arXiv (2026)
+- [What Matters in Designing World Action Models: An Empirical Study](https://arxiv.org/abs/2609.24048) — arXiv (2026)
+- [Distill What You Trust: Reliability-Aware Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2609.23697) — arXiv (2026)
 - [HAP: A Hand-Driven Active Perception Framework for Egocentric Head Motion Prediction](https://arxiv.org/abs/2609.18548) — arXiv (2026)
 - [Func-R1: Incentivizing Mathematical Function Reasoning in Multimodal Large Language Models](https://arxiv.org/abs/2609.14779) — arXiv (2026)
-- [How Many Thoughts Can a Vector Hold? The Capacity of Reasoning by Superposition](https://arxiv.org/abs/2609.13747) — arXiv (2026)
-- [A Ticket from Marginals to Joints: Coupled-Noise Distillation for One-Step Block Generation in Diffusion Language Models](https://arxiv.org/abs/2609.06324) — arXiv (2026)
-- [SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models](https://arxiv.org/abs/2609.05533) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 49406/55258; 187 exact affiliation matches; 2680 pending; 3172 retry; last check 2026-12-24T06:33:16Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 49706/55259; 190 exact affiliation matches; 2381 pending; 3172 retry; last check 2026-12-25T06:44:11Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (25 matched) |
+| crossref | ok (26 matched) |
 | datacite | ok (37 matched) |
 | europe_pmc | ok (0 matched) |
 | github_projects | ok (9 matched) |
