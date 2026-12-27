@@ -271,6 +271,178 @@
   },
   {
     "type": "preprint",
+    "title": "CoDrive: Cross-Vehicle World-Consistent Video Generation with Precise Trajectory Control for Cooperative Driving",
+    "authors": [
+      {
+        "name": "Yu Meng"
+      },
+      {
+        "name": "Baining Zhao"
+      },
+      {
+        "name": "Junta Wu"
+      },
+      {
+        "name": "Tengfei Wang"
+      },
+      {
+        "name": "Rongze Tang"
+      },
+      {
+        "name": "Haiyu Zhang"
+      },
+      {
+        "name": "Wenqiang Sun"
+      },
+      {
+        "name": "Chen Gao"
+      },
+      {
+        "name": "Zhibo Chen"
+      },
+      {
+        "name": "Xinlei Chen"
+      },
+      {
+        "name": "Yong Li"
+      },
+      {
+        "name": "Xiao-Ping Zhang"
+      },
+      {
+        "name": "Chunchao Guo"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Rongze Tang Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Real-world driving is inherently multi-agent, yet most existing driving world models generate observations from a single ego vehicle. Independently extending them to multiple vehicles does not ensure that different agents observe a consistent shared world. We present CoDrive, a cross-vehicle, multi-view driving video generation framework that jointly generates observations of vehicles sharing the same dynamic scene with precise camera-trajectory control. CoDrive interleaves local self-attention, which models spatiotemporal dependencies among the views of each vehicle, with global self-attention, which enables information exchange and consistency modeling across vehicles. To explicitly encode their spatial relationships, all camera trajectories are represented in a shared world coordinate system and injected into the attention layers through projective relative positional encoding. We further adopt a progressive mixed-task training strategy that combines large-scale real-world single-agent data with synthetic cross-agent interaction data, allowing the model to benefit from real-world appearance distributions while learning cross-agent consistency from simulation. For systematic evaluation, we introduce CoDrive-Bench, a benchmark covering real and synthetic multi-vehicle scenarios and evaluating trajectory controllability, scene geometry consistency, and instance-level consistency. Experiments show that CoDrive improves trajectory controllability and cross-agent geometric and instance consistency while maintaining competitive visual quality.",
+    "identifiers": {
+      "arxiv": "2609.34749",
+      "doi": "10.48550/arXiv.2609.34749"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.34749"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.34749v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.34749"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.34749v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Rongze Tang Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.34749v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-34749",
+    "updatedAt": "2026-12-27T07:51:59Z"
+  },
+  {
+    "type": "preprint",
+    "title": "GLF-Q: Global-Local Feature-based Quantization for Vision Transformers",
+    "authors": [
+      {
+        "name": "Peilin Sun"
+      },
+      {
+        "name": "Guang Liang"
+      },
+      {
+        "name": "Jin Tong"
+      },
+      {
+        "name": "Jianxin Wu"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Guang Liang Affiliation: State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing 210023, China Affiliation: School of Artificial Intelligence, Nanjing University, Nanjing 210023, China Affiliation: Zhongguancun Academy, Beijing 100094, China {sunpl, liangg, tongj}@lamda.nju.edu.cn, wujx2001@nju.edu.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "Post-training quantization (PTQ) efficiently compresses Vision Transformers (ViTs) without retraining, yet suffers severe accuracy degradation at low bit-widths. Existing optimization-based PTQ methods guide block reconstruction via either soft logits or second-order Hessian proxies. Logit supervision is prone to overfitting on limited calibration data, while Hessian approximations incur structural truncation errors. To address these limitations, we propose \\textbf{GLF-Q}, a novel PTQ framework guided by Global-Local Feature alignment. GLF-Q propagates quantized block outputs through downstream full-precision layers to align penultimate-layer representations under local output regularization, providing downstream feature supervision without explicitly approximating the Hessian or using a Taylor expansion. Furthermore, offline Hadamard transformations are introduced with zero runtime overhead to disperse activation outliers across channels, effectively contracting dynamic ranges and reducing quantization errors. Meanwhile, optimizing this loss via a Straight-Through Estimator (STE) achieves rapid convergence, bypassing continuous relaxation rounding formulations such as AdaRound. Extensive experiments across representative ViT architectures demonstrate that GLF-Q with standard uniform quantizers substantially outperforms state-of-the-art methods under 3-bit quantization on image classification. In addition, GLF-Q exhibits strong out-of-domain calibration robustness and achieves speedups under 8-bit GPU deployment.",
+    "identifiers": {
+      "arxiv": "2609.34564",
+      "doi": "10.48550/arXiv.2609.34564"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.34564"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.34564v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.34564"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.34564v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Guang Liang Affiliation: State Key Laboratory of Novel Software Technology, Nanjing University, Nanjing 210023, China Affiliation: School of Artificial Intelligence, Nanjing University, Nanjing 210023, China Affiliation: Zhongguancun Academy, Beijing 100094, China {sunpl, liangg, tongj}@lamda.nju.edu.cn, wujx2001@nju.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.34564v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-34564",
+    "updatedAt": "2026-12-27T07:51:59Z"
+  },
+  {
+    "type": "preprint",
     "title": "Shared Worlds, Private Minds: Structured Memory for Long-Form Writing as World Creation",
     "authors": [
       {
