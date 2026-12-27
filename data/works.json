@@ -271,6 +271,178 @@
   },
   {
     "type": "preprint",
+    "title": "Shared Worlds, Private Minds: Structured Memory for Long-Form Writing as World Creation",
+    "authors": [
+      {
+        "name": "Qiuyu Tian"
+      },
+      {
+        "name": "Xiaowen Gu"
+      },
+      {
+        "name": "Hang Su"
+      },
+      {
+        "name": "Jianghan Chao"
+      },
+      {
+        "name": "Haojie Yin"
+      },
+      {
+        "name": "Fan Guo"
+      },
+      {
+        "name": "Xin Zhang"
+      },
+      {
+        "name": "Jinjing Shen"
+      },
+      {
+        "name": "Ewing Luo"
+      },
+      {
+        "name": "Youyong Kong"
+      },
+      {
+        "name": "Yingce Xia"
+      },
+      {
+        "name": "Zequn Liu"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Qiuyu Tian 1,2 Xiaowen Gu 6,7 Hang Su 2,4 Jianghan Chao 2,5 Haojie Yin 3 Fan Guo 8 Xin Zhang 8 Jinjing Shen 8 Ewing Luo 8 Youyong Kong 1 Yingce Xia 2 Zequn Liu 2,∗ 1 Southeast University, Nanjing, China 2 Beijing Zhongguancun Academy, Beijing, China 3 Medical Physics, Duke University 4 East China Normal University 5 Gaoling School of Artificial Intelligence, Renmin University of China 6 School of Animation and Digital Arts, Communication University of China 7 Jiangsu Second Normal University 8 ZhuiWen Technology Co., Ltd., Beijing, China * Corresponding author."
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "abstract": "LLM agents that write long-form fiction need an explicit memory of the evolving storyworld to keep new events consistent with established facts. Such memory must keep heterogeneous narrative information distinct, integrate story developments across granularities, and recover dependencies that a writing request leaves implicit. We present NarraWorld, a structured memory system for long-form writing that treats memory construction as world creation. From a shared evidence-grounded graph, NarraWorld derives four connected views: world facts, per-character beliefs, open developments, and hypothetical branches (possible-world continuations). Hierarchical aggregation with atomic closure consolidates events into scenes, plotlines, and plots, keeping each higher-level node traceable to its constituent source spans. For retrieval, planned reconstruction infers a query's dependencies from the current narrative situation and a preview of memory, then assembles the relevant records within a token budget. Across three writing benchmarks, NarraWorld achieves the strongest aggregate results. Its memory also transfers to situated role-playing and largely preserves recall on a general-purpose long-term memory benchmark, paving the way for agents that sustain coherent storyworlds across diverse narrative tasks.",
+    "identifiers": {
+      "arxiv": "2609.32401",
+      "doi": "10.48550/arXiv.2609.32401"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.32401"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.32401v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.32401"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.32401v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Qiuyu Tian 1,2 Xiaowen Gu 6,7 Hang Su 2,4 Jianghan Chao 2,5 Haojie Yin 3 Fan Guo 8 Xin Zhang 8 Jinjing Shen 8 Ewing Luo 8 Youyong Kong 1 Yingce Xia 2 Zequn Liu 2,∗ 1 Southeast University, Nanjing, China 2 Beijing Zhongguancun Academy, Beijing, China 3 Medical Physics, Duke University 4 East China Normal University 5 Gaoling School of Artificial Intelligence, Renmin University of China 6 School of Animation and Digital Arts, Communication University of China 7 Jiangsu Second Normal University 8 ZhuiWen Technology Co., Ltd., Beijing, China * Corresponding author.",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.32401v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-32401",
+    "updatedAt": "2026-12-27T06:58:08Z"
+  },
+  {
+    "type": "preprint",
+    "title": "When Does a Skill Add Value? Task-Conditional Gain Prediction for Selective Skill Use",
+    "authors": [
+      {
+        "name": "Anjie Xu"
+      },
+      {
+        "name": "Zhiyu Zhang"
+      },
+      {
+        "name": "Ruiqing Ding"
+      },
+      {
+        "name": "Fengli Xu"
+      },
+      {
+        "name": "Leye Wang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Anjie Xu Affiliation: Key Lab of High Confidence Software Technologies (Peking University), Ministry of Education, China Affiliation: School of Computer Science, Peking University, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI"
+    ],
+    "abstract": "Agent skills are expected to improve task performance. Yet we find that they often provide no benefit, and can even hurt performance while incurring additional token costs. Can we predict whether a skill will help before the agent acts? We introduce SkillDelta, a framework for predicting task-conditional skill gains from paired executions of the same agent with and without the skill. A local predictor transfers these historical gains to new tasks without retraining the agent. Under explicit transfer assumptions, our analysis links support coverage, representation mismatch, and execution noise to prediction error and decision regret. Across five benchmarks and three target agents, paired history improves observed-gain ranking over skill-assisted outcomes alone in 12 of 15 settings. At matched expected skill-use rates, SkillDelta improves success over random activation in all 15 settings, with an average absolute gain of 4.3%. Most of this advantage comes from allocation across task groups. Evidence for additional within-group selection value is strongest on ToolQA and weaker elsewhere. Code is available at https://github.com/TankTechnology/skilldelta.",
+    "identifiers": {
+      "arxiv": "2609.32274",
+      "doi": "10.48550/arXiv.2609.32274"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.32274"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.32274v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.32274"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.32274v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Anjie Xu Affiliation: Key Lab of High Confidence Software Technologies (Peking University), Ministry of Education, China Affiliation: School of Computer Science, Peking University, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.32274v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-32274",
+    "updatedAt": "2026-12-27T06:58:08Z"
+  },
+  {
+    "type": "preprint",
     "title": "Information-Time Proximal Policy Optimization",
     "authors": [
       {
