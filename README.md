@@ -19,22 +19,22 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 - [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
-- [CoDrive: Cross-Vehicle World-Consistent Video Generation with Precise Trajectory Control for Cooperative Driving](https://arxiv.org/abs/2609.34749) — arXiv (2026)
-- [GLF-Q: Global-Local Feature-based Quantization for Vision Transformers](https://arxiv.org/abs/2609.34564) — arXiv (2026)
-- [Shared Worlds, Private Minds: Structured Memory for Long-Form Writing as World Creation](https://arxiv.org/abs/2609.32401) — arXiv (2026)
-- [When Does a Skill Add Value? Task-Conditional Gain Prediction for Selective Skill Use](https://arxiv.org/abs/2609.32274) — arXiv (2026)
-- [Information-Time Proximal Policy Optimization](https://arxiv.org/abs/2609.24380) — arXiv (2026)
+- [More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses](https://arxiv.org/abs/2609.35873) — arXiv (2026)
+- [MechBench: Can AI Scientific Agents Discover Mechanisms Beyond Phenomenal Laws?](https://arxiv.org/abs/2609.35515) — arXiv (2026)
+- [Do Coding Agents Reuse Existing Code or Reinvent the Wheel?](https://arxiv.org/abs/2609.35357) — arXiv (2026)
+- [Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models](https://arxiv.org/abs/2609.35294) — arXiv (2026)
+- [GraphHCA: Closed-Form Hindsight Credit Assignment for Long-Horizon LLM Agents](https://arxiv.org/abs/2609.35084) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 50606/55264; 194 exact affiliation matches; 1486 pending; 3172 retry; last check 2026-12-27T07:09:41Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 50906/55264; 201 exact affiliation matches; 1186 pending; 3172 retry; last check 2026-12-28T07:10:38Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (80 matched) |
-| datacite | ok (37 matched) |
+| crossref | ok (26 matched) |
+| datacite | unavailable (TimeoutError) |
 | europe_pmc | ok (0 matched) |
 | github_projects | ok (9 matched) |
 | lens | optional key |
