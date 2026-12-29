@@ -271,6 +271,344 @@
   },
   {
     "type": "preprint",
+    "title": "Learning Process Rewards via Reasoning State Propagation",
+    "authors": [
+      {
+        "name": "Kai Gan"
+      },
+      {
+        "name": "Zi-Hao Zhou"
+      },
+      {
+        "name": "Bo Ye"
+      },
+      {
+        "name": "Jian Zhao"
+      },
+      {
+        "name": "Min-Ling Zhang"
+      },
+      {
+        "name": "Tong Wei"
+      }
+    ],
+    "institutions": [
+      "zgca",
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "Bo Ye Affiliation: School of Computer Science and Engineering, Southeast University, Nanjing 210096, China Affiliation: Key Laboratory of Computer Network and Information Integration (Southeast University) Affiliation: Ministry of Education, China Affiliation: Zhongguancun Academy",
+      "Jian Zhao Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Process reward models (PRMs) have demonstrated notable effectiveness in test-time scaling and reinforcement learning by providing fine-grained signals for evaluating intermediate reasoning states, but their training relies heavily on costly process annotations. A natural way to alleviate this dependence is to complement limited process supervision with scalable outcome supervision. However, existing PRMs often model reasoning prefixes independently, providing no explicit mechanism for effectively using final outcome to guide the learning of intermediate reasoning states. We introduce Reasoning State Propagation (RSP), which represents each reasoning prefix with a binary validity state and models transitions between successive states across the reasoning trajectory. Specifically, RSP predicts a break probability that a valid state becomes invalid and a repair probability that an invalid state returns to valid. By propagating these transitions, RSP connects intermediate states to the final state, allowing process annotations to supervise intermediate states while outcome labels supervise the final state and can provide learning signals to preceding steps. Across reasoning search, response selection, and reinforcement learning, RSP consistently outperforms representative PRM baselines, with average improvements over Qwen2.5-Math-PRM of 5.6% in beam search and 2.1% in reinforcement learning.",
+    "identifiers": {
+      "arxiv": "2609.39220",
+      "doi": "10.48550/arXiv.2609.39220"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.39220"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.39220v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.39220"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.39220v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Bo Ye Affiliation: School of Computer Science and Engineering, Southeast University, Nanjing 210096, China Affiliation: Key Laboratory of Computer Network and Information Integration (Southeast University) Affiliation: Ministry of Education, China Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.39220v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Jian Zhao Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.39220v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-39220",
+    "updatedAt": "2026-12-29T08:16:17Z"
+  },
+  {
+    "type": "preprint",
+    "title": "GRC-Pose: Generation-Reconstruction Correspondence for Prior-Free 6D Object Pose Tracking",
+    "authors": [
+      {
+        "name": "Shiyang Liu"
+      },
+      {
+        "name": "Weiquan Lin"
+      },
+      {
+        "name": "Luping Xiao"
+      },
+      {
+        "name": "Jiadong Tang"
+      },
+      {
+        "name": "Yi Yang"
+      },
+      {
+        "name": "Yu Gao"
+      },
+      {
+        "name": "Xingyu Chen"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Shiyang Liu Affiliation: School of Automation, Beijing Institute of Technology Affiliation: Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "Prior-free 6D object pose tracking seeks to recover the trajectory of an unseen object from a single RGB video without object-specific CAD models, posed reference images, or pose annotations. Geometric foundation models provide complementary object-centric and scene-centric cues, yet SAM3D CAD is indexed by an arbitrary object-local surface parameterization, whereas reconstructed evidence is expressed in a sequence-specific world frame with partial surface coverage. To exploit this complementarity, we formulate tracking as generation-reconstruction correspondence and introduce GRC-Pose, a correspondence-based framework that combines learned correspondence prediction with robust pose estimation. Concretely, GeoCorr-Matcher estimates weighted object-scene correspondences and per-match uncertainty for each pose candidate. FGH-Solver integrates these matches through multiple robust geometric estimators and sequence-level posterior inference, while a posterior-gated memory retains only inlier-supported observations through occlusion and viewpoint change. Extensive evaluation shows that with SAM3D CAD, GRC-Pose achieves state-of-the-art Average Recall and motion retention on HOT3D, improving the latter by 58% over prior art. On classical benchmarks including YCBInEOAT and LINEMOD, it remains highly competitive.",
+    "identifiers": {
+      "arxiv": "2609.39116",
+      "doi": "10.48550/arXiv.2609.39116"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.39116"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.39116v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.39116"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.39116v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Shiyang Liu Affiliation: School of Automation, Beijing Institute of Technology Affiliation: Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.39116v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-39116",
+    "updatedAt": "2026-12-29T08:16:17Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Optimal Design for Active Preference Learning with Biased LLM Judges",
+    "authors": [
+      {
+        "name": "Zhongman Du"
+      },
+      {
+        "name": "Huiming Zhang"
+      },
+      {
+        "name": "Haodong Zhu"
+      },
+      {
+        "name": "Baochang Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Haodong Zhu Affiliation: Beihang University Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "abstract": "Learning from human preferences is central to large language model (LLM) alignment, but human preference annotation is costly. Active preference learning reduces this cost by selecting informative comparisons, and LLM judges can provide additional scalable feedback. However, the preferences of the judges may deviate from those of the target human population. Even after calibration on trusted reference data, active acquisition can shift the comparison distribution and expose residual judge bias. We therefore incorporate judge deviations into the acquisition design rather than relying on a separate calibration stage. Under joint estimation, comparisons that appear highly informative about the reward may also reflect judge bias and therefore provide less information about human preferences. To address this issue, we propose Nuisance-Adjusted Optimal Design (NAOD), a comparison-selection strategy that prioritizes policy-relevant target information after nuisance adjustment and uses the Frank-Wolfe algorithm for optimization. Theoretically, we establish a sharp conditional local asymptotic minimax lower bound on policy risk and construct an estimator that attains it. We further characterize the finite-sample cost of learning the nuisance representation and show that representation error can reverse an oracle design advantage. Finally, we validate these predictions experimentally and evaluate NAOD on Chatbot Arena data across 17 judges, 15 budget configurations, and 15 random cluster-level splits. NAOD reduces the mean regret of proxy policy by 29.1% relative to a matched target-information design, outperforms existing methods, and improves human-preference prediction on held-out data.",
+    "identifiers": {
+      "arxiv": "2609.38860",
+      "doi": "10.48550/arXiv.2609.38860"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.38860"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.38860v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.38860"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.38860v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Haodong Zhu Affiliation: Beihang University Zhongguancun Academy",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.38860v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-38860",
+    "updatedAt": "2026-12-29T08:16:17Z"
+  },
+  {
+    "type": "preprint",
+    "title": "APM-Bench: Benchmarking Cross-session Persistent Memory for Egocentric Streaming Video Assistants",
+    "authors": [
+      {
+        "name": "Jianguo Huang"
+      },
+      {
+        "name": "Jinming Liu"
+      },
+      {
+        "name": "Qiyao Wang"
+      },
+      {
+        "name": "Liang Xu"
+      },
+      {
+        "name": "Jianhang Li"
+      },
+      {
+        "name": "Zhimian Wen"
+      },
+      {
+        "name": "Mingda Li"
+      },
+      {
+        "name": "Shule Lu"
+      },
+      {
+        "name": "Zhicheng Wang"
+      },
+      {
+        "name": "Yuhan Guo"
+      },
+      {
+        "name": "Xin Jin"
+      },
+      {
+        "name": "Wenjun Zeng"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jianguo Huang 1,2 Jinming Liu 1,2 1 1 footnotemark: 1 Qiyao Wang 3 Liang Xu 4 Jianhang Li 5 Zhimian Wen 2 Mingda Li 5 Shule Lu 6 Zhicheng Wang 2,7 Yuhan Guo 1,2 Xin Jin 2 Wenjun Zeng 2 1 Shanghai Jiao Tong University 2 Eastern Institute of Technology, Ningbo 3 Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences 4 Zhongguancun Academy, Beijing, China 5 Dalian University of Technology 6 Beihang University 7 Hong Kong Polytechnic University Code Website † † thanks: Equal contribution. † † thanks: Corresponding author."
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-09-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.CV"
+    ],
+    "abstract": "To serve as real-world personal assistants, streaming video models need persistent memory that retains past experiences for later use. Yet existing streaming benchmarks and methods often focus on individual continuous videos or short clips, overlooking that real-world interactions are often intermittent and require memory to persist across interruptions. To fill this gap, we introduce APM-Bench, which reformulates real-world streaming interaction as multi-session life trajectories. It contains 549 sessions, 104 trajectories, and 2,719 candidates, spanning both objective and open-ended questions. Each session is a video with fine-grained annotations, and sessions within a trajectory revolve around related activities. Models then use persistent memory to answer questions about past sessions and provide proactive responses while maintaining real-time interaction. This raises challenges: persistent memory must be storable, selectively retain information, be injected at the right time, and remain efficient. Moreover, finite storage may leave required evidence unavailable, so assistants should recognize missing evidence. Therefore, we systematically evaluate general video models under different memory protocols and diverse specialized streaming memory systems, and test whether models acknowledge insufficient evidence. Our evaluation reveals a clear utility--latency--storage trade-off: existing methods still struggle to simultaneously achieve reliable long-term recall, low overhead, and effective proactive assistance across sessions. APM-Bench provides a comprehensive testbed for developing and comparing persistent memory systems under realistic streaming conditions. We hope it encourages future work that jointly considers utility, latency, and storage toward more practical persistent memory for real-world streaming assistants.",
+    "identifiers": {
+      "arxiv": "2609.37559",
+      "doi": "10.48550/arXiv.2609.37559"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.37559"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.37559v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.37559"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.37559v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Jianguo Huang 1,2 Jinming Liu 1,2 1 1 footnotemark: 1 Qiyao Wang 3 Liang Xu 4 Jianhang Li 5 Zhimian Wen 2 Mingda Li 5 Shule Lu 6 Zhicheng Wang 2,7 Yuhan Guo 1,2 Xin Jin 2 Wenjun Zeng 2 1 Shanghai Jiao Tong University 2 Eastern Institute of Technology, Ningbo 3 Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences 4 Zhongguancun Academy, Beijing, China 5 Dalian University of Technology 6 Beihang University 7 Hong Kong Polytechnic University Code Website † † thanks: Equal contribution. † † thanks: Corresponding author.",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.37559v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2609-37559",
+    "updatedAt": "2026-12-29T08:16:17Z"
+  },
+  {
+    "type": "preprint",
     "title": "More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses",
     "authors": [
       {
@@ -15851,6 +16189,64 @@
   },
   {
     "type": "preprint",
+    "title": "GPUMD-Wizard: A Python package for atomistic modeling and material-property evaluation",
+    "authors": [
+      {
+        "name": "Liu, Jiahui"
+      }
+    ],
+    "institutions": [
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "Zhongguancun Institute of Artificial Intelligence, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "Zenodo",
+    "status": "preprint",
+    "topics": [],
+    "abstract": "This release packages the software revision evaluated in the JOSS review. Changes Corrects the periodic bulk reference for surface-energy calculations and uses ASE's Fréchet cell filter for variable-cell relaxation. Refreshes the EAM_Zhou and MoNbTaVW tutorial results and retires the Wnep2 example that used a legacy potential format. Adds the core API reference and tutorial READMEs, and includes CPU validation with a Cu surface-energy regression test. Constrains phonopy to >=2.43.6,<3.0. Compatibility MaterialProperties.out now groups results by input structure. The report headings and row layout also changed in the text returned by methods such as lattice_constant(), isolate_atom_energy(), and elastic_constant(). Update scripts that parse these reports or return strings. Installation Install from the tagged source with python -m pip install \"git+https://github.com/Jonsnow-willow/GPUMD-Wizard.git@v3.0.0\". Download the source archive below for the tutorial inputs and validation examples.",
+    "identifiers": {
+      "doi": "10.5281/zenodo.13948627"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.13948627"
+      }
+    ],
+    "versions": [
+      {
+        "label": "DOI 10.5281/zenodo.25701522",
+        "url": "https://doi.org/10.5281/zenodo.25701522"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "structured",
+        "institution": "zgci",
+        "matchedText": "Zhongguancun Institute of Artificial Intelligence, Beijing, China",
+        "source": "DataCite",
+        "sourceUrl": "https://zenodo.org/doi/10.5281/zenodo.13948627"
+      },
+      {
+        "level": "structured",
+        "institution": "zgci",
+        "matchedText": "Zhongguancun Institute of Artificial Intelligence, Beijing, China",
+        "source": "DataCite",
+        "sourceUrl": "https://zenodo.org/doi/10.5281/zenodo.25701522"
+      }
+    ],
+    "sources": [
+      "DataCite"
+    ],
+    "id": "doi-10-5281-zenodo-13948627",
+    "updatedAt": "2026-12-29T07:34:01Z"
+  },
+  {
+    "type": "preprint",
     "title": "EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction",
     "authors": [
       {
@@ -17962,7 +18358,8 @@
     ],
     "rawAffiliations": [
       "Tsinghua University",
-      "Zhongguancun Academy ; Shandong University"
+      "Zhongguancun Academy ; Shandong University",
+      "Min Yang Affiliation: Shandong University Affiliation: Zhongguancun Academy Email: minyang@mail.sdu.edu.cn"
     ],
     "relationType": "affiliation",
     "publishedAt": "2026-01-01",
@@ -17973,7 +18370,8 @@
       "Artificial Intelligence",
       "Natural Language Processing",
       "Computational Linguistics",
-      "Software Intelligent Agents"
+      "Software Intelligent Agents",
+      "cs.AI"
     ],
     "abstract": "LLM agents are increasingly expected to support enterprise workflows, where tasks often involve missing information, uncertainty, feedback, and long-term trade-offs. However, existing enterprise and financial benchmarks mainly test static capabilities such as information extraction, numerical calculation, domain knowledge, and financial QA, leaving interactive and long-horizon decision-making underexplored. To bridge this gap, we introduce EnterpriseBench, a benchmark that evaluates LLM agents across this spectrum, from static question answering to dynamic decision-making. Specifically, EnterpriseBench reorganizes existing enterprise and financial QA datasets into a unified foundational suite annotated by capability and difficulty, and introduces three professional interactive settings: Consulting, based on management-consulting-style business cases for client problem diagnosis through multi-turn information seeking; the Beer Game, adapted from a classic supply-chain management simulation for inventory control under delayed feedback; and Enterprise Digital Twin, a project-based business simulator for workforce, risk, and project planning. Experiments with nine agent methods under two backbone models show that current agents have not yet achieved stable, comprehensive, and cross-task reliability in enterprise scenarios. These results show that EnterpriseBench provides a practical benchmark for evaluating LLM agents in realistic enterprise strategic reasoning and decision-making. Our codes and benchmark implementation are publicly available at https://github.com/sduyangmin/FirmBench.",
     "identifiers": {
@@ -17983,9 +18381,30 @@
       {
         "label": "DOI",
         "url": "https://underline.io/lecture/164447-enterprisebench-benchmarking-llm-agents-on-enterprise-level-strategic-reasoning-and-decision-making"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2609.37658"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2609.37658v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2609.37658"
       }
     ],
-    "versions": [],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2609.37658v1"
+      },
+      {
+        "label": "DOI 10.48550/arXiv.2609.37658",
+        "url": "https://doi.org/10.48550/arXiv.2609.37658"
+      }
+    ],
     "evidence": [
       {
         "level": "structured",
@@ -17993,10 +18412,19 @@
         "matchedText": "Zhongguancun Academy ; Shandong University",
         "source": "DataCite",
         "sourceUrl": "https://underline.io/lecture/164447-enterprisebench-benchmarking-llm-agents-on-enterprise-level-strategic-reasoning-and-decision-making"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Min Yang Affiliation: Shandong University Affiliation: Zhongguancun Academy Email: minyang@mail.sdu.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2609.37658v1"
       }
     ],
     "sources": [
-      "DataCite"
+      "DataCite",
+      "arXiv",
+      "arXiv HTML"
     ],
     "id": "doi-10-48448-qjhd-4x96",
     "updatedAt": "2026-11-22T07:13:15Z"
@@ -28136,7 +28564,7 @@
     "updatedAt": "2026-08-08T18:30:46Z"
   },
   {
-    "type": "preprint",
+    "type": "conference",
     "title": "STEP: A Unified Spiking Transformer Evaluation Platform for Fair and Reproducible Benchmarking",
     "authors": [
       {
@@ -28168,19 +28596,24 @@
       "zgca"
     ],
     "rawAffiliations": [
-      "4 Zhongguancun Academy 5 Beihang University"
+      "4 Zhongguancun Academy 5 Beihang University",
+      "Institute of Automation, Chinese Academy of Sciences; Zhongguancun Academy",
+      "CAS Center for Excellence in Brain Science and Intelligence Technology",
+      "Beijing University of Aeronautics and Astronautics",
+      "Institute of automation, Chinese academy of science, Chinese Academy of Sciences",
+      "Institute of automation, Chinese Academy of Sciences",
+      "Institute of Automation, Chinese Academy of Sciences",
+      "ByteDance Inc."
     ],
     "relationType": "affiliation",
     "publishedAt": "2025-01-01",
     "year": 2025,
-    "venue": "arXiv",
-    "status": "preprint",
+    "venue": "Advances in Neural Information Processing Systems 38",
+    "status": "published",
     "topics": [],
     "abstract": "Spiking Transformers have recently emerged as promising architectures for combining the efficiency of spiking neural networks with the representational power of self-attention. However, the lack of standardized implementations, evaluation pipelines, and consistent design choices has hindered fair comparison and principled analysis. In this paper, we introduce STEP a unified benchmark framework for Spiking Transformers that supports a wide range of tasks, including classification, segmentation, and detection across static, event-based, and sequential datasets. STEP provides modular support for diverse components such as spiking neurons, input encodings, surrogate gradients, and multiple backends (e.g., SpikingJelly, BrainCog). Using STEP, we reproduce and evaluate several representative models, and conduct systematic ablation studies on attention design, neuron types, encoding schemes, and temporal modeling capabilities. We also propose a unified analytical model for energy estimation, accounting for spike sparsity, bitwidth, and memory access, and show that quantized ANNs may offer comparable or better energy efficiency. Our results suggest that current Spiking Transformers rely heavily on convolutional frontends and lack strong temporal modeling, underscoring the need for spike-native architectural innovations. The full code is available at: https://github.com/Fancyssc/STEP",
     "identifiers": {
-      "arxiv": "2505.11151",
-      "doi": "10.48550/arXiv.2505.11151",
-      "publishedDoi": "10.52202/085713-5334"
+      "doi": "10.52202/085713-5334"
     },
     "links": [
       {
@@ -28194,12 +28627,24 @@
       {
         "label": "PDF",
         "url": "https://arxiv.org/pdf/2505.11151"
+      },
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.52202/085713-5334"
       }
     ],
     "versions": [
       {
         "label": "arXiv v1",
         "url": "https://arxiv.org/abs/2505.11151v1"
+      },
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.52202/085713-5334"
+      },
+      {
+        "label": "DOI 10.52202/085713-5334",
+        "url": "https://doi.org/10.52202/085713-5334"
       }
     ],
     "evidence": [
@@ -28209,11 +28654,19 @@
         "matchedText": "4 Zhongguancun Academy 5 Beihang University",
         "source": "arXiv HTML v1",
         "sourceUrl": "https://arxiv.org/html/2505.11151v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Institute of Automation, Chinese Academy of Sciences; Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.52202/085713-5334"
       }
     ],
     "sources": [
       "arXiv",
-      "arXiv HTML"
+      "arXiv HTML",
+      "Crossref"
     ],
     "id": "doi-10-48550-arxiv-2505-11151",
     "updatedAt": "2026-08-08T17:52:29Z"

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-28T07:52:55Z",
+  "generatedAt": "2026-12-29T08:16:17Z",
   "mode": "automatic",
   "sources": {
-    "crossref": "ok (26 matched)",
+    "crossref": "ok (12 matched)",
     "openalex": "ok (0 matched)",
     "europe_pmc": "ok (0 matched)",
     "arxiv": "ok (0 matched)",
-    "datacite": "unavailable (TimeoutError)",
+    "datacite": "ok (39 matched)",
     "bza_official": "ok (24 matched)",
     "github_projects": "ok (9 matched)",
     "semantic_scholar": "optional key",
     "core": "optional key",
     "lens": "optional key",
-    "arxiv_html_backfill": "checked 50906/55264; 201 exact affiliation matches; 1186 pending; 3172 retry; last check 2026-12-28T07:10:38Z; discovery unavailable (HTTPError)"
+    "arxiv_html_backfill": "checked 51206/55264; 206 exact affiliation matches; 886 pending; 3172 retry; last check 2026-12-29T07:34:05Z; discovery unavailable (HTTPError)"
   }
 }

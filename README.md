@@ -19,22 +19,22 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 - [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
+- [Learning Process Rewards via Reasoning State Propagation](https://arxiv.org/abs/2609.39220) — arXiv (2026)
+- [GRC-Pose: Generation-Reconstruction Correspondence for Prior-Free 6D Object Pose Tracking](https://arxiv.org/abs/2609.39116) — arXiv (2026)
+- [Optimal Design for Active Preference Learning with Biased LLM Judges](https://arxiv.org/abs/2609.38860) — arXiv (2026)
+- [APM-Bench: Benchmarking Cross-session Persistent Memory for Egocentric Streaming Video Assistants](https://arxiv.org/abs/2609.37559) — arXiv (2026)
 - [More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses](https://arxiv.org/abs/2609.35873) — arXiv (2026)
-- [MechBench: Can AI Scientific Agents Discover Mechanisms Beyond Phenomenal Laws?](https://arxiv.org/abs/2609.35515) — arXiv (2026)
-- [Do Coding Agents Reuse Existing Code or Reinvent the Wheel?](https://arxiv.org/abs/2609.35357) — arXiv (2026)
-- [Beyond Saying Less: Fine-Grained Alignment for Informative and Faithful Vision-Language Models](https://arxiv.org/abs/2609.35294) — arXiv (2026)
-- [GraphHCA: Closed-Form Hindsight Credit Assignment for Long-Horizon LLM Agents](https://arxiv.org/abs/2609.35084) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 50906/55264; 201 exact affiliation matches; 1186 pending; 3172 retry; last check 2026-12-28T07:10:38Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 51206/55264; 206 exact affiliation matches; 886 pending; 3172 retry; last check 2026-12-29T07:34:05Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (26 matched) |
-| datacite | unavailable (TimeoutError) |
+| crossref | ok (12 matched) |
+| datacite | ok (39 matched) |
 | europe_pmc | ok (0 matched) |
 | github_projects | ok (9 matched) |
 | lens | optional key |
