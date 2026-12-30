@@ -18,22 +18,22 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 
 - [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
+- [eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing](https://arxiv.org/abs/2610.00913) — arXiv (2026)
+- [ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs](https://arxiv.org/abs/2610.00431) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
 - [Learning Process Rewards via Reasoning State Propagation](https://arxiv.org/abs/2609.39220) — arXiv (2026)
 - [GRC-Pose: Generation-Reconstruction Correspondence for Prior-Free 6D Object Pose Tracking](https://arxiv.org/abs/2609.39116) — arXiv (2026)
 - [Optimal Design for Active Preference Learning with Biased LLM Judges](https://arxiv.org/abs/2609.38860) — arXiv (2026)
-- [APM-Bench: Benchmarking Cross-session Persistent Memory for Egocentric Streaming Video Assistants](https://arxiv.org/abs/2609.37559) — arXiv (2026)
-- [More Programs or More Rolls? Separating Coverage from Specialization in LLM Harnesses](https://arxiv.org/abs/2609.35873) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 51206/55264; 206 exact affiliation matches; 886 pending; 3172 retry; last check 2026-12-29T07:34:05Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 51506/55264; 208 exact affiliation matches; 586 pending; 3172 retry; last check 2026-12-30T06:59:59Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (12 matched) |
+| crossref | ok (13 matched) |
 | datacite | ok (39 matched) |
 | europe_pmc | ok (0 matched) |
 | github_projects | ok (9 matched) |

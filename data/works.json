@@ -185,6 +185,175 @@
     "updatedAt": "2026-10-10T06:08:45Z"
   },
   {
+    "type": "preprint",
+    "title": "eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing",
+    "authors": [
+      {
+        "name": "Dehao Huang"
+      },
+      {
+        "name": "Jianbang Liu"
+      },
+      {
+        "name": "Jianpan Gao"
+      },
+      {
+        "name": "Chao Tang"
+      },
+      {
+        "name": "Zilang Cen"
+      },
+      {
+        "name": "Zedong Dan"
+      },
+      {
+        "name": "Jiaheng Wang"
+      },
+      {
+        "name": "Tingguang Li"
+      },
+      {
+        "name": "Yue Wang"
+      },
+      {
+        "name": "Hong Zhang"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Dehao Huang Jianbang Liu Jianpan Gao Chao Tang Zilang Cen Zedong Dan Jiaheng Wang Tingguang Li Yue Wang Hong Zhang Southern University of Science and Technology, Shenzhen, China. Beijing Zhongguancun Academy, Beijing, China. Samsung Robotics eXperience. Wuhan University, Wuhan, China. Sun Yat-sen University, Guangzhou, China."
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-10-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.RO"
+    ],
+    "abstract": "Vision-Language-Action (VLA) models provide strong behavioral priors for robotic manipulation, yet efficiently adapting them to downstream tasks remains challenging. Recent work addresses this challenge by adapting frozen VLAs through online reinforcement learning (RL), whose sample efficiency depends on the quality of the state representation used by the actor and critic. Existing methods construct such representations either with VLA-independent visual encoders or through fixed compression of internal VLA representations. Neither design explicitly extracts the task-specific action-relevant VLA features most useful for downstream action refinement and action-value estimation, therefore limiting sample efficiency. To address this limitation, we introduce eRLT, which constructs an effective state representation by routing task-specific action-relevant information across both tokens and layers of the frozen VLA. Specifically, learned routing tokens dynamically aggregate visual-language features at multiple depths, while a lightweight layer router combines these summaries into a fixed-dimensional RL token. The routing module is initialized using expert demonstrations to capture features predictive of expert actions and then refined using critic feedback from online interactions for action-value estimation. Across seven LIBERO and RoboTwin tasks, eRLT improves mean normalized learning-curve AUC by up to 23.7% over representative baselines. Real-robot experiments on USB connector insertion and motherboard ribbon-cable insertion further show AUC improvements of 108.9% and 46.7%, respectively, over the strongest baseline. Project page: https://red0orange.github.io/eRLT_site/.",
+    "identifiers": {
+      "arxiv": "2610.00913",
+      "doi": "10.48550/arXiv.2610.00913"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.00913"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2610.00913v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.00913"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2610.00913v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Dehao Huang Jianbang Liu Jianpan Gao Chao Tang Zilang Cen Zedong Dan Jiaheng Wang Tingguang Li Yue Wang Hong Zhang Southern University of Science and Technology, Shenzhen, China. Beijing Zhongguancun Academy, Beijing, China. Samsung Robotics eXperience. Wuhan University, Wuhan, China. Sun Yat-sen University, Guangzhou, China.",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.00913v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2610-00913",
+    "updatedAt": "2026-12-30T07:42:18Z"
+  },
+  {
+    "type": "preprint",
+    "title": "ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs",
+    "authors": [
+      {
+        "name": "Hang Yin"
+      },
+      {
+        "name": "Haozhe Wang"
+      },
+      {
+        "name": "Yuhua Luo"
+      },
+      {
+        "name": "Zhangqi Pan"
+      },
+      {
+        "name": "Xiaoxing Wang"
+      },
+      {
+        "name": "Junchi Yan"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Hang Yin, Haozhe Wang, Yuhua Luo, Zhangqi Pan, Xiaoxing Wang, Junchi Yan Shanghai Jiao Tong University, Shanghai Innovation Institute, Beijing Zhongguancun Academy, StepFun, Huazhong University of Science and Technology, IAAR Corresponding author"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-10-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "abstract": "Continual parameter-efficient fine-tuning for large language models (LLMs) must balance retention of previously acquired knowledge, adaptation to new tasks, and strict parameter budgets. We present \\textbf{ChainLoRA}, a replay-free continual merging framework built on chain-updated task-vector geometry. From a parameter-merging perspective, we formulate a geometric view of forgetting through a measurable interaction between task updates, separating directional overlap from coefficient coupling. Building on this view, ChainLoRA combines chain-updated training with post-stream adaptive SVD merging. During training, initialization and a one-sided orthogonality proxy use only the last carrier, keeping their historical-state footprint and regularization overhead constant as the task stream grows. At merging time, Adaptive SVD extracts a shared carrier and aligns it to the latest task through Procrustes adaptation. Our theoretical analysis shows that Procrustes adaptation facilitates geometric approximate separation of shared and task-specific components. The one-sided proxy further bounds inter-task interference. An effective-rank penalty additionally promotes efficient utilization of the task subspace during continual learning. Experiments show that ChainLoRA achieves state-of-the-art performance among the evaluated replay-free methods on the Large and SuperNI benchmarks, while remaining competitive on Standard CL and attaining almost the closest average scores to the evaluated replay-based method across all three benchmarks.",
+    "identifiers": {
+      "arxiv": "2610.00431",
+      "doi": "10.48550/arXiv.2610.00431"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.00431"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2610.00431v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.00431"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2610.00431v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Hang Yin, Haozhe Wang, Yuhua Luo, Zhangqi Pan, Xiaoxing Wang, Junchi Yan Shanghai Jiao Tong University, Shanghai Innovation Institute, Beijing Zhongguancun Academy, StepFun, Huazhong University of Science and Technology, IAAR Corresponding author",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.00431v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2610-00431",
+    "updatedAt": "2026-12-30T07:42:18Z"
+  },
+  {
     "type": "conference",
     "title": "TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation",
     "authors": [
@@ -18943,6 +19112,117 @@
     ],
     "id": "doi-10-3390-systems14091144",
     "updatedAt": "2026-09-16T05:02:31Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Learning Electronic Structure through the Intrinsic Geometry of Quantum States",
+    "authors": [
+      {
+        "name": "Yifei Wang"
+      },
+      {
+        "name": "Pei Liu",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Yuheng He"
+      },
+      {
+        "name": "Jingwen Fu",
+        "institutions": [
+          "zgca",
+          "zgci"
+        ]
+      },
+      {
+        "name": "Yongqiang Ma"
+      },
+      {
+        "name": "Miao Kang"
+      },
+      {
+        "name": "Jianji Wang"
+      },
+      {
+        "name": "Tianlun Chen"
+      },
+      {
+        "name": "He Zhang",
+        "institutions": [
+          "zgca",
+          "zgci"
+        ]
+      },
+      {
+        "name": "Yucheng Zhang"
+      },
+      {
+        "name": "Chang Liu",
+        "institutions": [
+          "zgca",
+          "zgci"
+        ]
+      },
+      {
+        "name": "Nanning Zheng"
+      }
+    ],
+    "institutions": [
+      "zgca",
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "State Key Laboratory of Human-Machine Hybrid Augmented Intelligence",
+      "Institute of Artificial Intelligence and Robotics, Xi’an Jiaotong University",
+      "Zhongguancun Academy",
+      "Zhongguancun Institute of Artificial Intelligence",
+      "Huawei Technologies. Co. Ltd."
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "Crossref",
+    "status": "published",
+    "topics": [],
+    "abstract": "Learning electronic states rather than individual molecular properties offers a route to accelerating a wide range of quantum chemical calculations. Yet the matrices commonly used as learning targets do not directly reflect the intrinsic degrees of freedom of the electronic state. The Kohn--Sham Hamiltonian contains degrees of freedom that leave the occupied state unchanged, whereas the density matrix, despite uniquely specifying the occupied state, is constrained to a lower-dimensional manifold. These observations motivate a reconsideration of the variables through which electronic states are learned. Drawing on the natural variational coordinates of electronic structure theory, we introduce ORIG (Orbital Rotations in Intrinsic Geometry), which parametrizes the intrinsic Grassmann manifold of electronic states through rotations between occupied and virtual orbitals. This parametrization reduces the representational dimension to its intrinsic limit without sacrificing physical expressivity, while preserving the defining constraints of electronic states by construction. Crucially, it also preserves the variational structure of electronic states, whereby small deviations from a stationary state contribute to the energy error only at second and higher orders. Controlled comparisons under a shared neural network backbone reveal nearly two orders of magnitude lower density matrix errors than Hamiltonian regression and a reduction in total energy errors from 14.06 to 0.18 kcal/mol relative to direct density matrix regression at comparable density matrix accuracy. ORIG achieves chemical accuracy with only 100 training geometries of ethanol and generalizes without retraining from molecules containing at most 27 heavy atoms to those containing up to 100. The learned electronic states further support diverse quantum chemical applications, including molecular dynamics, reproducing the DFT vibrational density of states with a spectral overlap of 98.8% in a 20-ps simulation. These findings demonstrate the value of intrinsic electronic state geometry as a physical foundation for electronic structure learning.",
+    "identifiers": {
+      "doi": "10.26434/chemrxiv.15010691/v2"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.26434/chemrxiv.15010691/v2"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.26434/chemrxiv.15010691/v2"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.26434/chemrxiv.15010691/v2"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "Zhongguancun Institute of Artificial Intelligence",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.26434/chemrxiv.15010691/v2"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-26434-chemrxiv-15010691-v2",
+    "updatedAt": "2026-12-30T06:59:55Z"
   },
   {
     "type": "preprint",
