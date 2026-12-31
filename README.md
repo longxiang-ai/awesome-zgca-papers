@@ -17,24 +17,24 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 ## Latest outputs
 
 - [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
+- [STOCK-JEPA: Prior-Anchored Latent Revision Representation Learning in Equity Markets](https://arxiv.org/abs/2610.07006) — arXiv (2026)
+- [Outcome-Guided On-Policy Self-Distillation](https://arxiv.org/abs/2610.05070) — arXiv (2026)
+- [What Will Post-Training Fix? Per-Problem Gains Are Shared Across Independent RL Runs, and Existing Checkpoints Predict Them Better Than A Priori Signals](https://arxiv.org/abs/2610.04978) — arXiv (2026)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing](https://arxiv.org/abs/2610.00913) — arXiv (2026)
 - [ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs](https://arxiv.org/abs/2610.00431) — arXiv (2026)
 - [TransNormal-2: Geometry-Grounded Rectified Flow with Edge-Aware Decoding for Precise Normal Estimation](https://arxiv.org/abs/2609.06665) — ICML 2026 (2026)
-- [Learning Process Rewards via Reasoning State Propagation](https://arxiv.org/abs/2609.39220) — arXiv (2026)
-- [GRC-Pose: Generation-Reconstruction Correspondence for Prior-Free 6D Object Pose Tracking](https://arxiv.org/abs/2609.39116) — arXiv (2026)
-- [Optimal Design for Active Preference Learning with Biased LLM Judges](https://arxiv.org/abs/2609.38860) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 51506/55264; 208 exact affiliation matches; 586 pending; 3172 retry; last check 2026-12-30T06:59:59Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 51806/55267; 211 exact affiliation matches; 289 pending; 3172 retry; last check 2026-12-31T07:03:07Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
-| crossref | ok (13 matched) |
-| datacite | ok (39 matched) |
+| crossref | ok (9 matched) |
+| datacite | ok (36 matched) |
 | europe_pmc | ok (0 matched) |
 | github_projects | ok (9 matched) |
 | lens | optional key |

@@ -85,6 +85,237 @@
   },
   {
     "type": "preprint",
+    "title": "STOCK-JEPA: Prior-Anchored Latent Revision Representation Learning in Equity Markets",
+    "authors": [
+      {
+        "name": "Yizhi Luo"
+      },
+      {
+        "name": "Jiahe Yi"
+      },
+      {
+        "name": "Jianhui Zhang"
+      },
+      {
+        "name": "Shuo Sun"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jianhui Zhang Affiliation: Shanghai Jiaotong University (sjtu.edu.cn) Affiliation: Beijing Zhongguancun Academy (bza.edu.cn)"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-10-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG",
+      "q-fin.ST"
+    ],
+    "abstract": "Learning effective representations helps characterize the structure and dynamics of equity markets from financial data with a low signal-to-noise ratio. Black-box deep models can capture complex patterns but may overfit sample noise and lack explicit economic structure. Meanwhile, classic linear financial models provide interpretable references, but their oversimplified assumptions leave non-linear signals uncaptured. To combine the strengths of these two directions, we propose Stock-JEPA, a joint-embedding predictive framework that learns predictable incremental revisions relative to a point-in-time financial prior. First, we leverage a low-complexity financial model to produce fixed statistics summarizing multi-horizon return and risk. A prior projector then maps these statistics into the target encoder's latent space as an anchor. Second, we design a context-conditioned revision predictor to estimate the future representation's predictable displacement from the anchor. Separate losses update the two branches: the anchor learns from prior statistics, while the revision captures additional predictable information from historical context. Third, we freeze all representation modules and train a downstream readout, evaluating its forecasts through cross-sectional ranking and portfolio performance. Theoretically, we prove that optimal revision reduces the prior anchor's expected squared error for the same future representation by exactly $\\mathbb{E}[\\|\\boldsymbolΔ\\|_2^2]$. This non-negative gain is the expected squared magnitude of the additional signal predictable from historical context. Experimentally, Stock-JEPA outperforms 13 strong baselines across large-scale China and U.S. equity universes on 5 key evaluation metrics. Ablation studies and representation analysis further demonstrate the value of the learned revisions for representation learning in equity markets.",
+    "identifiers": {
+      "arxiv": "2610.07006",
+      "doi": "10.48550/arXiv.2610.07006"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.07006"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2610.07006v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.07006"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2610.07006v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Jianhui Zhang Affiliation: Shanghai Jiaotong University (sjtu.edu.cn) Affiliation: Beijing Zhongguancun Academy (bza.edu.cn)",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.07006v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2610-07006",
+    "updatedAt": "2026-12-31T07:45:39Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Outcome-Guided On-Policy Self-Distillation",
+    "authors": [
+      {
+        "name": "ZheXu Wang"
+      },
+      {
+        "name": "Mao-Lin Luo"
+      },
+      {
+        "name": "Yankun Hong"
+      },
+      {
+        "name": "Zi-Hao Zhou"
+      },
+      {
+        "name": "Bo Ye"
+      },
+      {
+        "name": "Jian Zhao"
+      },
+      {
+        "name": "Xialiang Tong"
+      },
+      {
+        "name": "Min-Ling Zhang"
+      },
+      {
+        "name": "Tong Wei"
+      }
+    ],
+    "institutions": [
+      "zgca",
+      "zgci"
+    ],
+    "rawAffiliations": [
+      "ZheXu Wang, Mao-Lin Luo, Yankun Hong, Zi-Hao Zhou, Bo Ye, Jian Zhao Affiliation: School of Computer Science and Engineering, Southeast University, Nanjing 210096, China Affiliation: Key Laboratory of Computer Network and Information Integration (Southeast University) Ministry of Education, China Affiliation: Huawei Noah’s Ark Lab Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-10-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG"
+    ],
+    "abstract": "On-policy self-distillation (OPSD) provides denser token-level supervision and better computational efficiency than Reinforcement Learning with Verifiable Rewards (RLVR). However, this denser supervision may introduce substantial noise and training instability. Existing improvements often rely on high-variance per-token statistics and introduce extra hyperparameters and trade-offs. Based on the advantage formulation in RLVR, we analyze the OPSD objective from the same perspective, incorporating outcome correctness signals. We find that vanilla OPSD imposes insufficient penalties and excessive rewards on incorrect trajectories because it applies a fixed divergence objective regardless of outcome correctness. Furthermore, the reliability of teacher supervision is associated with both trajectory outcome and the cumulative average teacher entropy along the rollout. Based on these observations, we propose Outcome-Guided On-Policy Self-Distillation (OG-OPSD), which dynamically adapts both the divergence objective and distillation position according to binary outcome rewards and the cumulative average teacher entropy. Extensive experiments show that OG-OPSD consistently improves the performance of vanilla OPSD and multiple strong baselines in mathematical reasoning, multimodal reasoning, and out-of-distribution tasks across Qwen3 models at 1.7B, 4B, and 8B scales, as well as Qwen3-VL-2B.",
+    "identifiers": {
+      "arxiv": "2610.05070",
+      "doi": "10.48550/arXiv.2610.05070"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.05070"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2610.05070v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.05070"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2610.05070v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "ZheXu Wang, Mao-Lin Luo, Yankun Hong, Zi-Hao Zhou, Bo Ye, Jian Zhao Affiliation: School of Computer Science and Engineering, Southeast University, Nanjing 210096, China Affiliation: Key Laboratory of Computer Network and Information Integration (Southeast University) Ministry of Education, China Affiliation: Huawei Noah’s Ark Lab Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.05070v1"
+      },
+      {
+        "level": "exact-affiliation",
+        "institution": "zgci",
+        "matchedText": "ZheXu Wang, Mao-Lin Luo, Yankun Hong, Zi-Hao Zhou, Bo Ye, Jian Zhao Affiliation: School of Computer Science and Engineering, Southeast University, Nanjing 210096, China Affiliation: Key Laboratory of Computer Network and Information Integration (Southeast University) Ministry of Education, China Affiliation: Huawei Noah’s Ark Lab Affiliation: Zhongguancun Academy Affiliation: Zhongguancun Institute of Artificial Intelligence",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.05070v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2610-05070",
+    "updatedAt": "2026-12-31T07:45:39Z"
+  },
+  {
+    "type": "preprint",
+    "title": "What Will Post-Training Fix? Per-Problem Gains Are Shared Across Independent RL Runs, and Existing Checkpoints Predict Them Better Than A Priori Signals",
+    "authors": [
+      {
+        "name": "Xiaoxian Duan"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xiaoxian Duan Affiliation: Institute of Automation, Chinese Academy of Sciences, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China Affiliation: Z.ai Email: duanxiaoxian2026@ia.ac.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-10-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG"
+    ],
+    "abstract": "Data selection, curricula and the evaluation of post-training recipes all assume that we can tell, before training, which problems a model will improve on. We test this assumption directly. For two base models, DeepSeek-R1-Distill-Qwen-1.5B and Qwen2.5-Math-1.5B, we evaluate eighteen post-training runs on up to 1532 competition math problems with many samples per problem, and compare signals available before training against a noise ceiling derived from the agreement between disjoint subsets of runs. Three findings hold on both base models. What post-training fixes is shared: independent runs agree on which rarely solved problems improve, with a noise ceiling of about 0.9, yet the two base models agree with each other only at rho=0.25 - the shared component belongs to the base model, not to the problem. A priori signals capture a minority of it: base pass rate, the likelihood of a correct solution, a larger model's pass rate and their combinations explain only 0.30 and 0.24 of the explainable variance in gains. Existing checkpoints are the better predictor: the per-problem gains of a single checkpoint from another family predict a new run better than every a priori signal, alone or combined (0.52 vs. 0.33 and 0.34 vs. 0.17 against the combined signals). The conclusions hold on problems from 2025-2026 competitions and when the baselines on the two sides of every comparison are estimated independently. We propose the noise ceiling as a standard companion to per-problem signals.",
+    "identifiers": {
+      "arxiv": "2610.04978",
+      "doi": "10.48550/arXiv.2610.04978"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.04978"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2610.04978v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.04978"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2610.04978v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xiaoxian Duan Affiliation: Institute of Automation, Chinese Academy of Sciences, Beijing, China Affiliation: Zhongguancun Academy, Beijing, China Affiliation: Z.ai Email: duanxiaoxian2026@ia.ac.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.04978v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2610-04978",
+    "updatedAt": "2026-12-31T07:45:39Z"
+  },
+  {
+    "type": "preprint",
     "title": "Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models",
     "authors": [
       {
@@ -14285,6 +14516,81 @@
       "arXiv HTML"
     ],
     "updatedAt": "2026-08-08T00:00:00Z"
+  },
+  {
+    "type": "preprint",
+    "title": "Why Summary-Statistic-Based Models Lead in Perturbation Prediction: Data Heterogeneity and Cross-Context Similarity",
+    "authors": [
+      {
+        "name": "Shuyu Guo"
+      },
+      {
+        "name": "Xiaoning Qi"
+      },
+      {
+        "name": "Haoran Wang"
+      },
+      {
+        "name": "Wenxuan Tong"
+      },
+      {
+        "name": "Haijing Jin"
+      },
+      {
+        "name": "Qiuyi Li",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "xin li"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Institute of Zoology, Chinese Academy of Sciences;",
+      "Beijing Institute of Technology;",
+      "Vitaura (Beijing) Technology Co., Ltd., Beijing, China;",
+      "Zhongguancun Academy, Beijing, China"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "Crossref",
+    "status": "published",
+    "topics": [],
+    "abstract": "Predicting cellular responses to perturbations across diverse cellular contexts is a central goal of AI virtual cell modelling. Scaling training data and model capacity is expected to help these models capture underlying regulatory mechanisms. However, the models that currently lead perturbation-prediction benchmarks and the Virtual Cell Challenge follow a different strategy, taking summary statistics of measured responses in other cellular contexts, namely pseudobulk expression changes and differential-expression statistics, directly as inputs. To examine the basis of this advantage, we analysed the heterogeneity and the similarity of the data, and what these models learn from them. Perturbations measured on different sequencing platforms shared few differentially expressed genes within the same cell line (mean Jaccard index &lt; 0.1), and cross-platform data reduced predictive performance when introduced at either evaluation or training. Decomposing responses in held-out cell lines showed that existing models recover the component shared across cell lines well (r up to 0.95) but predict the cell-line-specific residual poorly (partial correlation ≤ 0.18). When both cell lines and perturbations were unseen, a similarity-based transfer method with eight learnable parameters matched state-of-the-art models across 13 evaluation metrics. Together, these findings suggest that similarities in perturbation responses across cellular contexts can largely account for high benchmark performance on current leading models, whereas data heterogeneity and batch effect may constrain the learning of context-specific effects. Advancing virtual cell models beyond this limitation require more consistent perturbation measurements and the integration of multimodal biological information.",
+    "identifiers": {
+      "doi": "10.64898/2026.12.25.776748"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.64898/2026.12.25.776748"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.64898/2026.12.25.776748"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy, Beijing, China",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.64898/2026.12.25.776748"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-64898-2026-12-25-776748",
+    "updatedAt": "2026-12-31T07:03:03Z"
   },
   {
     "type": "preprint",
