@@ -85,6 +85,87 @@
   },
   {
     "type": "preprint",
+    "title": "VETTA: Coordinating Turn- and Token-Level Credit Assignment for Multi-Turn LLM Agents",
+    "authors": [
+      {
+        "name": "Jiaju Chen"
+      },
+      {
+        "name": "Min Yang"
+      },
+      {
+        "name": "Jinghua Piao"
+      },
+      {
+        "name": "Xiaochong Lan"
+      },
+      {
+        "name": "Xu Xia"
+      },
+      {
+        "name": "Xiangnan He"
+      },
+      {
+        "name": "Yong Li"
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Jiaju Chen Affiliation: University of Science and Technology of China Affiliation: Zhongguancun Academy Email: cjj01@mail.ustc.edu.cn"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-10-01",
+    "year": 2026,
+    "venue": "arXiv",
+    "status": "preprint",
+    "topics": [
+      "cs.LG"
+    ],
+    "abstract": "Multi-turn LLM agents often receive sparse task feedback across several interactions, while generating each response token by token. This creates two related credit-assignment questions: which responses helped achieve the outcome, and which generation decisions mattered within each response? Existing methods typically focus on only one level: turn-level methods evaluate complete responses but do not distinguish the decisions within them; token-level methods can propagate feedback across turns but do not explicitly model credit for each response. These complementary limitations motivate learning credit at both levels and coordinating it in a single policy update. We introduce VETTA, a credit assignment method that jointly learns turn- and token-level values through separate heads on a shared lightweight critic. VETTA computes advantages along both temporal sequences and combines each turn advantage with a within-response-centered token residual for PPO updates. Furthermore, to reduce value-learning cost, the critic retains only early Transformer blocks from the pretrained checkpoint used to initialize the actor. Experiments on four agent benchmarks demonstrate VETTA's strong performance. With Qwen2.5-7B-Instruct, VETTA achieves success rates of 95.5% on ALFWorld, 76.0% on WebShop, and 52.2% on ScienceWorld. With Qwen2.5-VL-3B-Instruct, it reaches 84.9% and 80.7% success on Sokoban under sparse and dense rewards, respectively. Critic-depth comparisons further show strong task performance with substantially lower critic-side computation. These results demonstrate that coordinating turn- and token-level credit with a lightweight shared critic improves agent performance while keeping value estimation efficient. Code is available at https://github.com/Jiaju-Chen/VETTA-official.",
+    "identifiers": {
+      "arxiv": "2610.08402",
+      "doi": "10.48550/arXiv.2610.08402"
+    },
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.08402"
+      },
+      {
+        "label": "HTML",
+        "url": "https://arxiv.org/html/2610.08402v1"
+      },
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2610.08402"
+      }
+    ],
+    "versions": [
+      {
+        "label": "arXiv v1",
+        "url": "https://arxiv.org/abs/2610.08402v1"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Jiaju Chen Affiliation: University of Science and Technology of China Affiliation: Zhongguancun Academy Email: cjj01@mail.ustc.edu.cn",
+        "source": "arXiv HTML v1",
+        "sourceUrl": "https://arxiv.org/html/2610.08402v1"
+      }
+    ],
+    "sources": [
+      "arXiv",
+      "arXiv HTML"
+    ],
+    "id": "doi-10-48550-arxiv-2610-08402",
+    "updatedAt": "2027-01-01T08:08:54Z"
+  },
+  {
+    "type": "preprint",
     "title": "STOCK-JEPA: Prior-Anchored Latent Revision Representation Learning in Equity Markets",
     "authors": [
       {
@@ -14516,6 +14597,89 @@
       "arXiv HTML"
     ],
     "updatedAt": "2026-08-08T00:00:00Z"
+  },
+  {
+    "type": "preprint",
+    "title": "GeneLACE predicts inter-individual expression variation at held-out genes by modeling local linkage disequilibrium",
+    "authors": [
+      {
+        "name": "Zongyong Hu",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Jie Hong",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Lichang Dai",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Shengjie Wang",
+        "institutions": [
+          "zgca"
+        ]
+      },
+      {
+        "name": "Da Zhou"
+      },
+      {
+        "name": "Chuan Cao",
+        "institutions": [
+          "zgca"
+        ]
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xiamen University; Zhongguancun Academy;",
+      "Zhongguancun Academy;",
+      "Xiamen University"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2026-01-01",
+    "year": 2026,
+    "venue": "Crossref",
+    "status": "published",
+    "topics": [],
+    "abstract": "Predicting inter-individual variation in gene expression remains challenging for genes not seen during training. We introduce GeneLACE, which combines personal sequence embeddings, local linkage disequilibrium (LD) and regulatory annotations to learn a shared rule for weighting cis variants across genes. On genes selected for genetic predictability, GeneLACE outperformed six sequence-based models in GEUVADIS and retained this advantage in an independent cohort, MAGE. Our results suggest that accounting for local LD can improve the ability of sequence-based models to predict expression variation at previously unseen genes.",
+    "identifiers": {
+      "doi": "10.64898/2026.12.30.777298"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.64898/2026.12.30.777298"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.64898/2026.12.30.777298"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Xiamen University; Zhongguancun Academy;",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.64898/2026.12.30.777298"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-64898-2026-12-30-777298",
+    "updatedAt": "2027-01-01T07:27:29Z"
   },
   {
     "type": "preprint",
