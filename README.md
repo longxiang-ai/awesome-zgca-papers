@@ -17,24 +17,24 @@ A bilingual, traceable index of research outputs from **Zhongguancun Academy (�
 ## Latest outputs
 
 - [VLingNav: Embodied Navigation With Adaptive Reasoning and Visual-Assisted Linguistic Memory](https://doi.org/10.1109/tro.2026.3747248) — IEEE Transactions on Robotics (2027)
+- [HiL-OBIC: A Human-in-the-Loop Online Behavior Inference and Cloning Framework for Active Defense in Autonomous Driving](https://doi.org/10.1109/tase.2026.3770202) — IEEE Transactions on Automation Science and Engineering (2027)
 - [VETTA: Coordinating Turn- and Token-Level Credit Assignment for Multi-Turn LLM Agents](https://arxiv.org/abs/2610.08402) — arXiv (2026)
 - [STOCK-JEPA: Prior-Anchored Latent Revision Representation Learning in Equity Markets](https://arxiv.org/abs/2610.07006) — arXiv (2026)
 - [Outcome-Guided On-Policy Self-Distillation](https://arxiv.org/abs/2610.05070) — arXiv (2026)
 - [What Will Post-Training Fix? Per-Problem Gains Are Shared Across Independent RL Runs, and Existing Checkpoints Predict Them Better Than A Priori Signals](https://arxiv.org/abs/2610.04978) — arXiv (2026)
 - [Train for Accuracy, Execute at Scale: Architecture-Preserving Inference for Equivariant Atomistic Foundation Models](https://arxiv.org/abs/2610.01036) — arXiv (2026)
 - [eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing](https://arxiv.org/abs/2610.00913) — arXiv (2026)
-- [ChainLoRA: Geometry-Preserving Task Vector Merging for Continual Learning in LLMs](https://arxiv.org/abs/2610.00431) — arXiv (2026)
 
 ## Data sources
 
 | Source | Status |
 | --- | --- |
 | arxiv | ok (0 matched) |
-| arxiv_html_backfill | checked 52106/55268; 212 exact affiliation matches; 0 pending; 3162 retry; last check 2027-01-01T07:27:33Z; discovery unavailable (HTTPError) |
+| arxiv_html_backfill | checked 52406/55268; 212 exact affiliation matches; 0 pending; 2862 retry; last check 2027-01-02T06:56:27Z; discovery unavailable (HTTPError) |
 | bza_official | ok (24 matched) |
 | core | optional key |
 | crossref | ok (14 matched) |
-| datacite | ok (39 matched) |
+| datacite | unavailable (TimeoutError) |
 | europe_pmc | ok (0 matched) |
 | github_projects | ok (9 matched) |
 | lens | optional key |

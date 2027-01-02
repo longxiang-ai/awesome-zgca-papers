@@ -84,6 +84,80 @@
     "updatedAt": "2026-12-07T08:45:28Z"
   },
   {
+    "type": "article",
+    "title": "HiL-OBIC: A Human-in-the-Loop Online Behavior Inference and Cloning Framework for Active Defense in Autonomous Driving",
+    "authors": [
+      {
+        "name": "Yuhong Shi"
+      },
+      {
+        "name": "Jianyi Liu"
+      },
+      {
+        "name": "Lihang Sun"
+      },
+      {
+        "name": "Hao Chen"
+      },
+      {
+        "name": "Xiao Yun"
+      },
+      {
+        "name": "Xinhu Zheng"
+      },
+      {
+        "name": "Jingwen Fu",
+        "institutions": [
+          "zgca"
+        ]
+      }
+    ],
+    "institutions": [
+      "zgca"
+    ],
+    "rawAffiliations": [
+      "Xi’an Jiaotong University",
+      "Hong Kong University of Science and Technology (Guangzhou)",
+      "Zhongguancun Academy"
+    ],
+    "relationType": "affiliation",
+    "publishedAt": "2027-01-01",
+    "year": 2027,
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "status": "published",
+    "topics": [],
+    "abstract": "",
+    "identifiers": {
+      "doi": "10.1109/tase.2026.3770202"
+    },
+    "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/tase.2026.3770202"
+      }
+    ],
+    "versions": [
+      {
+        "label": "Publisher version",
+        "url": "https://doi.org/10.1109/tase.2026.3770202"
+      }
+    ],
+    "evidence": [
+      {
+        "level": "exact-affiliation",
+        "institution": "zgca",
+        "matchedText": "Zhongguancun Academy",
+        "source": "Crossref",
+        "sourceUrl": "https://doi.org/10.1109/tase.2026.3770202"
+      }
+    ],
+    "sources": [
+      "Crossref"
+    ],
+    "id": "doi-10-1109-tase-2026-3770202",
+    "updatedAt": "2027-01-02T06:56:24Z"
+  },
+  {
     "type": "preprint",
     "title": "VETTA: Coordinating Turn- and Token-Level Credit Assignment for Multi-Turn LLM Agents",
     "authors": [
